@@ -24,3 +24,5 @@ Collar y panel de alertas; ilustraciones generadas con Gemini.<br>
 `report/assets/images/iot/`
 
 Las capturas y fuentes locales indicadas en este anexo están versionadas en el repositorio. Los enlaces de Figma, Miro, UXPressia, Drive y SharePoint llevan a los espacios externos donde se elaboran o almacenan artefactos editables.
+
+<div style="break-after: page; page-break-after: always;"></div>

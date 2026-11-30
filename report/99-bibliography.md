@@ -55,3 +55,5 @@ Wokwi. (s. f.). *Wokwi documentation*. [https://docs.wokwi.com/](https://docs.wo
 World Wide Web Consortium. (2023). *Web Content Accessibility Guidelines (WCAG) 2.2*. [https://www.w3.org/TR/WCAG22/](https://www.w3.org/TR/WCAG22/)
 
 World Wide Web Consortium. (s. f.). *Internationalization quick tips for the Web*. [https://tinyurl.com/27w6r5hd](https://tinyurl.com/27w6r5hd)
+
+<div style="break-after: page; page-break-after: always;"></div>

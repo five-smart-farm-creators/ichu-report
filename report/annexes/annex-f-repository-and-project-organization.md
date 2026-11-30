@@ -28,3 +28,5 @@ Versión utilizada para la rama de auditoría, con los Capítulos V y VI integra
 **Convenciones de contribución**<br>
 Flujo de ramas, commits, revisión y organización de archivos.<br>
 CONTRIBUTING.md ([https://tinyurl.com/2yusurh6](https://tinyurl.com/2yusurh6))
+
+<div style="break-after: page; page-break-after: always;"></div>

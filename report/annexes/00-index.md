@@ -12,3 +12,5 @@ Los anexos reúnen evidencias externas, material de investigación y fuentes de 
 - [Anexo H. Recursos digitales y artefactos de TB1](annex-h-tb1-deliverables.md)
 - [Anexo I. Cobertura y trazabilidad de requisitos](annex-i-requirements-traceability.md)
 - [Anexo J. Especificaciones de dispositivos IoT y sus conexiones](annex-j-iot-device-specifications.md)
+
+<div style="break-after: page; page-break-after: always;"></div>

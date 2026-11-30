@@ -36,3 +36,5 @@ Preview público: [https://smartfarm-ichu-preview.fpm.it.com/](https://smartfarm
 [https://tinyurl.com/2xk4fprg](https://tinyurl.com/2xk4fprg)
 
 Los diseños conceptuales y circuitos de dispositivos IoT se encuentran en el Anexo G ([https://tinyurl.com/23ctd3vg](https://tinyurl.com/23ctd3vg)).
+
+<div style="break-after: page; page-break-after: always;"></div>

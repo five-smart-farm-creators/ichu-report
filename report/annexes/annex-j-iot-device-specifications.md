@@ -319,3 +319,5 @@ El ESP32-S3 calcula el índice de actividad a partir de la ventana local y entre
 **JCGM. Guía para expresar la incertidumbre de medición**
 
 <https://www.bipm.org/documents/20126/2071204/JCGM_100_2008_E.pdf>
+
+<div style="break-after: page; page-break-after: always;"></div>

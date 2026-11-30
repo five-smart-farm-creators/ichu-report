@@ -9,3 +9,5 @@ Encuesta extensa del segmento profesional.<br>
 Abrir encuesta de profesionales en Google Drive ([https://tinyurl.com/28t73nqb](https://tinyurl.com/28t73nqb))
 
 Estas evidencias complementan los resúmenes, análisis de entrevistas, User Personas y mapas incluidos en el Capítulo II.
+
+<div style="break-after: page; page-break-after: always;"></div>

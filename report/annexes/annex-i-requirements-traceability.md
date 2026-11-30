@@ -124,3 +124,5 @@ La tabla remite al registro y análisis de entrevistas del Capítulo II ([https:
 | Justificación de tratamientos ante el dueño de la estancia mediante reportes (Eliseo) | US-47, US-48 |
 | Análisis epidemiológico por lote y decisión de cuarentena (Darwin) | US-49, US-52 |
 | Atención de múltiples establos con visitas programadas y de emergencia (Darwin, Eliseo, Dionisio) | US-39, US-50, US-53 |
+
+<div style="break-after: page; page-break-after: always;"></div>
