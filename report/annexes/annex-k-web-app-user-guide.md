@@ -120,6 +120,26 @@ En **Animales → Lotes**, **Crear lote** agrupa animales para su manejo. Al abr
 
 El veterinario ingresa con su propia cuenta y solo ve las unidades productivas que el ganadero le autorizó. Usa las mismas pantallas de monitoreo, alertas e historial clínico, y registra hallazgos e intervenciones sobre los animales.
 
-*Pendiente: capturas de la sesión de veterinario, que el equipo toma desde una cuenta con ese rol.*
+1. Junto a la unidad productiva aparece el rol **Médico veterinario**. En **Alertas** ve las mismas alertas de la unidad y las atiende con su hallazgo.
+2. **Abrir** muestra el valor detectado frente al rango normal, por ejemplo un índice de metano de 88.6 cuando el rango es de 0 a 80.
+3. **Historial clínico** reúne, por animal, el resumen de salud (etapa productiva, últimos valores y alertas pendientes) y la línea de tiempo de eventos de campo e intervenciones clínicas.
+
+<p align="center">
+  <img src="../assets/images/user-guide/web/13-vet-alerts.jpg" alt="Alertas vistas desde la cuenta del médico veterinario" width="720">
+</p>
+
+<p align="center"><em>Figura K.13. Alertas en la sesión del veterinario.</em></p>
+
+<p align="center">
+  <img src="../assets/images/user-guide/web/14-vet-alert-detail.jpg" alt="Detalle de una alerta de metano con su rango normal" width="720">
+</p>
+
+<p align="center"><em>Figura K.14. Detalle de una alerta.</em></p>
+
+<p align="center">
+  <img src="../assets/images/user-guide/web/15-vet-clinical-history.jpg" alt="Historial clínico de un animal con su línea de tiempo" width="720">
+</p>
+
+<p align="center"><em>Figura K.15. Historial clínico.</em></p>
 
 <div style="break-after: page; page-break-after: always;"></div>
