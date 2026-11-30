@@ -92,7 +92,7 @@ El resumen anterior corresponde al corte de TB1: el Capítulo V documentó el di
 | PR #7: correcciones generales ([https://tinyurl.com/29xuo2km](https://tinyurl.com/29xuo2km)) | Lean UX, investigación, requisitos y referencias. |
 | PR #8: Big Picture EventStorming ([https://tinyurl.com/2yvnp8lu](https://tinyurl.com/2yvnp8lu)) | Modelo As-Is y capturas de FigJam. |
 
-Las capturas de commits de la sección AV1 se conservan como evidencia histórica de esa entrega. Para TB1, las filas de contribución en Student Outcome ([https://tinyurl.com/2ycsp3br](https://tinyurl.com/2ycsp3br)) y el Registro de Versiones ([https://tinyurl.com/2aohjlzu](https://tinyurl.com/2aohjlzu)) enlazan los aportes con sus commits y Pull Requests.
+Las capturas de commits de la sección AV1 se conservan como evidencia histórica de esa entrega. Para TB1, las filas de contribución en Student Outcome ([https://tinyurl.com/2dnts5eb](https://tinyurl.com/2dnts5eb)) y el Registro de Versiones ([https://tinyurl.com/2aohjlzu](https://tinyurl.com/2aohjlzu)) enlazan los aportes con sus commits y Pull Requests.
 
 ### Corrección de requisitos a partir de la revisión del profesor
 
@@ -156,6 +156,6 @@ Para la entrega final, el informe se corrigió frente al enunciado y a las rúbr
 
 El recuento cuenta los commits de autoría en la rama de la entrega, sin los commits de fusión. Los aportes de los demás integrantes a TB2 se registran al integrar sus cambios en esta misma rama.
 
-[Gráfico de colaboradores del repositorio](https://github.com/five-smart-farm-creators/ichu-report/graphs/contributors)
+Gráfico de colaboradores del repositorio ([https://github.com/five-smart-farm-creators/ichu-report/graphs/contributors](https://github.com/five-smart-farm-creators/ichu-report/graphs/contributors))
 
 <div style="break-after: page; page-break-after: always;"></div>

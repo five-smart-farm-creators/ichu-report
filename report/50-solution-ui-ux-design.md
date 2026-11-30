@@ -49,7 +49,7 @@ La arquitectura de información de este capítulo corresponde a la Landing Page 
 
 Los nombres de hatos, lotes y potreros se ordenan alfabéticamente; los animales se identifican por arete. Registro, vinculación de collar e intervención usan pasos breves: seleccionar, completar y confirmar. El veterinario selecciona primero un hato autorizado; el administrador trabaja sobre su unidad y el operario sobre las tareas habilitadas.
 
-El landing de referencia ([https://tinyurl.com/27vbhfce](https://tinyurl.com/27vbhfce)) contiene Inicio, Quiénes somos, Ganaderos, Veterinarios, Tecnología y Contacto, además de las páginas Cómo funciona y Web y Media. La propuesta incorpora Planes y Términos (US-35–US-36) y accesos diferenciados a la aplicación (US-33), sin confundir el arete de identificación con el collar IoT.
+El landing de referencia ([https://github.com/five-smart-farm-creators/ichu-website](https://github.com/five-smart-farm-creators/ichu-website)) contiene Inicio, Quiénes somos, Ganaderos, Veterinarios, Tecnología y Contacto, además de las páginas Cómo funciona y Web y Media. La propuesta incorpora Planes y Términos (US-35–US-36) y accesos diferenciados a la aplicación (US-33), sin confundir el arete de identificación con el collar IoT.
 
 ### 5.2.2. Labeling Systems
 
@@ -445,7 +445,7 @@ Los user flows móviles usan los mockups de las pantallas y anotan en cada trans
 
 ## 5.5. Applications Prototyping
 
-El prototipo de alta fidelidad documentado aquí corresponde a la Web Application de ICHU, construida con Angular (Google, s. f.-a). Se puede explorar en la versión desplegada en Firebase Hosting ([https://ichu-smartfarm.web.app](https://ichu-smartfarm.web.app)), que consume el ICHU Web Service publicado en Render; el repositorio [ichu-web-app](https://github.com/five-smart-farm-creators/ichu-web-app) contiene su código fuente. Esta subsección cubre la aplicación web en navegadores de escritorio y ventanas estrechas. Su evidencia de ejecución se presenta en el Capítulo VI.
+El prototipo de alta fidelidad documentado aquí corresponde a la Web Application de ICHU, construida con Angular (Google, s. f.-a). Se puede explorar en la versión desplegada en Firebase Hosting ([https://ichu-smartfarm.web.app](https://ichu-smartfarm.web.app)), que consume el ICHU Web Service publicado en Render; el repositorio [https://github.com/five-smart-farm-creators/ichu-web-app](https://github.com/five-smart-farm-creators/ichu-web-app) contiene su código fuente. Esta subsección cubre la aplicación web en navegadores de escritorio y ventanas estrechas. Su evidencia de ejecución se presenta en el Capítulo VI.
 
 La navegación sigue la arquitectura de información de 5.2.5: el menú lateral organiza las áreas de trabajo y la cabecera conserva visibles el rol y el hato activos. Los recorridos se relacionan con las metas de usuario de 5.4.4. En escritorio y en ventanas estrechas se muestran las mismas funciones, con una disposición adaptable; los formularios presentan validación y confirmación de las acciones disponibles.
 
@@ -491,7 +491,7 @@ En el diagrama eléctrico, el ESP32-S3 DevKit concentra las lecturas. La sonda D
 
 *Figura 5.6.3. Circuito conceptual del collar en Cirkit Designer, con temperatura, movimiento, GPS y alimentación.*
 
-La simulación en Wokwi añade el sensor de pulso SP-203 (`GPIO5`) y el sensor de gas MQ-2 (`GPIO6`), y está publicada en [wokwi.com/projects/480787162969005057](https://wokwi.com/projects/480787162969005057). El SP-203 entrega una frecuencia cardiaca válida de 30 a 200 bpm; el MQ-2 entrega un índice relativo de metano de 0 a 100, sin calibrar y no en ppm, y necesita unos 60 s de calentamiento tras el encendido.
+La simulación en Wokwi añade el sensor de pulso SP-203 (`GPIO5`) y el sensor de gas MQ-2 (`GPIO6`), y está publicada en [https://wokwi.com/projects/480787162969005057](https://wokwi.com/projects/480787162969005057). El SP-203 entrega una frecuencia cardiaca válida de 30 a 200 bpm; el MQ-2 entrega un índice relativo de metano de 0 a 100, sin calibrar y no en ppm, y necesita unos 60 s de calentamiento tras el encendido.
 
 ![Circuito del collar simulado en Wokwi con ESP32-S3, sensores y batería](assets/images/iot/wokwi-collar-circuit.png)
 
@@ -517,7 +517,7 @@ En el esquema se asignan SDA y SCL de la pantalla a GPIO21 y GPIO22 del ESP32, a
 
 *Figura 5.6.7. Circuito conceptual del receptor de alertas en Cirkit Designer.*
 
-La simulación en Wokwi usa un ESP32 DevKitC con LCD, LEDs y buzzer, y está publicada en [wokwi.com/projects/480787196915608577](https://wokwi.com/projects/480787196915608577).
+La simulación en Wokwi usa un ESP32 DevKitC con LCD, LEDs y buzzer, y está publicada en [https://wokwi.com/projects/480787196915608577](https://wokwi.com/projects/480787196915608577).
 
 ![Circuito del panel de alertas simulado en Wokwi con ESP32, LCD, LEDs y buzzer](assets/images/iot/wokwi-alert-panel-circuit.png)
 

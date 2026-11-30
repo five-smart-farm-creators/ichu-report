@@ -399,7 +399,7 @@ El Ubiquitous Language del capítulo anterior conserva ambos bloques separados p
 
 La arquitectura de la solución se representa aplicando el C4 Model, elaborado como Diagram-as-Code en Structurizr DSL. El modelo reúne cuatro personas, cinco sistemas externos, diez containers, 156 componentes clasificados por capa y dieciséis vistas: System Landscape, System Context, Containers, Deployment, una vista de componentes por cada bounded context del backend, las vistas de componentes del collar y del Edge, y tres flujos dinámicos. Los 137 componentes del backend se generan desde el código de `ichu-web-service` en `backend-components.dsl`. La separación entre el alojamiento de archivos web y su ejecución en el navegador se hace explícita en las vistas de containers y despliegue.
 
-El código fuente de todos los diagramas de este capítulo forma parte del repositorio. El modelo C4 se encuentra en `report/assets/diagram-sources/structurizr/workspace-ichu-c4.dsl` ([https://tinyurl.com/2bw8zfnw](https://tinyurl.com/2bw8zfnw)) y las vistas se exportaron desde esa fuente. Los diagramas UML y de base de datos se encuentran en la carpeta assets/diagram-sources/puml ([https://tinyurl.com/246ycxz2](https://tinyurl.com/246ycxz2)).
+El código fuente de todos los diagramas de este capítulo forma parte del repositorio. El modelo C4 se encuentra en `report/assets/diagram-sources/structurizr/workspace-ichu-c4.dsl` ([https://tinyurl.com/22d2m9pz](https://tinyurl.com/22d2m9pz)) y las vistas se exportaron desde esa fuente. Los diagramas UML y de base de datos se encuentran en la carpeta assets/diagram-sources/puml ([https://tinyurl.com/246ycxz2](https://tinyurl.com/246ycxz2)).
 
 La solución se organiza como un **monolito modular** en la nube, en el que cada contexto acotado es un módulo interno con su propio esquema de base de datos, acompañado de un servicio de borde y dos aplicaciones embebidas. Se eligió el monolito modular sobre una arquitectura de microservicios porque el equipo tiene cinco integrantes y un ciclo de quince semanas: el aislamiento por módulos preserva los límites de los contextos sin pagar el costo operativo de desplegar y coordinar siete servicios independientes. La modularidad interna deja abierta la extracción posterior de cualquier módulo que lo justifique.
 
@@ -546,7 +546,7 @@ La vista `OperationsMonitoringComponents` del workspace muestra los controllers,
 
 *Figura 4.8. Componentes del módulo Operations & Monitoring. Elaboración propia con Structurizr.*
 
-Abrir fuente Structurizr ([https://tinyurl.com/2bw8zfnw](https://tinyurl.com/2bw8zfnw))
+Abrir fuente Structurizr ([https://tinyurl.com/22d2m9pz](https://tinyurl.com/22d2m9pz))
 
 Este contexto se realiza además en dos containers fuera del backend: la aplicación embebida del collar y la pasarela de borde que recibe y evalúa la telemetría sin conexión. Sus diagramas de componentes se presentan a continuación.
 
@@ -554,13 +554,13 @@ Este contexto se realiza además en dos containers fuera del backend: la aplicac
 
 *Figura 4.9. Componentes del firmware del collar inteligente. Elaboración propia con Structurizr.*
 
-Abrir fuente Structurizr ([https://tinyurl.com/2bw8zfnw](https://tinyurl.com/2bw8zfnw))
+Abrir fuente Structurizr ([https://tinyurl.com/22d2m9pz](https://tinyurl.com/22d2m9pz))
 
 ![Component Diagram del Portable Edge Gateway](assets/images/diagrams/c4/c4-components-edge-gateway.png)
 
 *Figura 4.10. Componentes de la pasarela de borde. Elaboración propia con Structurizr.*
 
-Abrir fuente Structurizr ([https://tinyurl.com/2bw8zfnw](https://tinyurl.com/2bw8zfnw))
+Abrir fuente Structurizr ([https://tinyurl.com/22d2m9pz](https://tinyurl.com/22d2m9pz))
 
 **Flujos dinámicos del contexto**
 
@@ -570,19 +570,19 @@ Los diagramas dinámicos ilustran la secuencia de colaboración entre componente
 
 *Figura 4.11. Flujo completo cuando el gateway tiene Internet. Elaboración propia con Structurizr.*
 
-Abrir fuente Structurizr ([https://tinyurl.com/2bw8zfnw](https://tinyurl.com/2bw8zfnw))
+Abrir fuente Structurizr ([https://tinyurl.com/22d2m9pz](https://tinyurl.com/22d2m9pz))
 
 ![Flujo de pastoreo sin cobertura](assets/images/diagrams/c4/c4-flow-offline-grazing.png)
 
 *Figura 4.12. Flujo completo durante el pastoreo sin cobertura. Elaboración propia con Structurizr.*
 
-Abrir fuente Structurizr ([https://tinyurl.com/2bw8zfnw](https://tinyurl.com/2bw8zfnw))
+Abrir fuente Structurizr ([https://tinyurl.com/22d2m9pz](https://tinyurl.com/22d2m9pz))
 
 ![Flujo de sincronización del borde](assets/images/diagrams/c4/c4-flow-edge-synchronization.png)
 
 *Figura 4.13. Sincronización al recuperar la conexión. Elaboración propia con Structurizr.*
 
-Abrir fuente Structurizr ([https://tinyurl.com/2bw8zfnw](https://tinyurl.com/2bw8zfnw))
+Abrir fuente Structurizr ([https://tinyurl.com/22d2m9pz](https://tinyurl.com/22d2m9pz))
 
 #### 4.2.1.6. Bounded Context Software Architecture Code Level Diagrams
 
@@ -592,7 +592,7 @@ Abrir fuente Structurizr ([https://tinyurl.com/2bw8zfnw](https://tinyurl.com/2bw
 
 *Figura 4.14. Domain Layer de Operations & Monitoring. Elaboración propia con PlantUML.*
 
-Abrir fuente PlantUML ([https://tinyurl.com/28ov3gyo](https://tinyurl.com/28ov3gyo))
+Abrir fuente PlantUML ([https://tinyurl.com/22v9uew5](https://tinyurl.com/22v9uew5))
 
 `TelemetryReading` compone sus mediciones como Value Objects, de modo que cada valor viaja con su estado de validez. `MonitoringAlert` compone sus evidencias y sus cambios, y `Geofence` compone sus vértices en orden. Los demás agregados se relacionan con animales, collares y lotes solo por identificador.
 
@@ -652,7 +652,7 @@ Mantiene la identidad y los datos productivos de cada animal. Es la fuente únic
 
 *Figura 4.16. Componentes del módulo Cattle Information. Elaboración propia con Structurizr.*
 
-Abrir fuente Structurizr ([https://tinyurl.com/2bw8zfnw](https://tinyurl.com/2bw8zfnw))
+Abrir fuente Structurizr ([https://tinyurl.com/22d2m9pz](https://tinyurl.com/22d2m9pz))
 
 #### 4.2.2.6. Bounded Context Software Architecture Code Level Diagrams
 
@@ -672,7 +672,7 @@ Abrir fuente PlantUML ([https://tinyurl.com/255khm8u](https://tinyurl.com/255khm
 
 *Figura 4.18. Esquema `cattle`. Elaboración propia con PlantUML.*
 
-Abrir fuente PlantUML ([https://tinyurl.com/26kkwvn7](https://tinyurl.com/26kkwvn7))
+Abrir fuente PlantUML ([https://tinyurl.com/27abaa92](https://tinyurl.com/27abaa92))
 
 La restricción `UNIQUE (ranch_id, ear_tag)` implementa en la base la regla de unicidad del arete dentro de la unidad productiva. `lot_memberships` usa una clave primaria compuesta por animal y lote, y `stage_periods` conserva el historial de etapas.
 
@@ -726,7 +726,7 @@ Administra el inventario de collares inteligentes y controla a qué animal está
 
 *Figura 4.19. Componentes del módulo IoT Assets. Elaboración propia con Structurizr.*
 
-Abrir fuente Structurizr ([https://tinyurl.com/2bw8zfnw](https://tinyurl.com/2bw8zfnw))
+Abrir fuente Structurizr ([https://tinyurl.com/22d2m9pz](https://tinyurl.com/22d2m9pz))
 
 #### 4.2.3.6. Bounded Context Software Architecture Code Level Diagrams
 
@@ -800,7 +800,7 @@ Programa las faenas sanitarias y reproductivas del hato en campañas y en un cal
 
 *Figura 4.22. Componentes del módulo Planning. Elaboración propia con Structurizr.*
 
-Abrir fuente Structurizr ([https://tinyurl.com/2bw8zfnw](https://tinyurl.com/2bw8zfnw))
+Abrir fuente Structurizr ([https://tinyurl.com/22d2m9pz](https://tinyurl.com/22d2m9pz))
 
 #### 4.2.4.6. Bounded Context Software Architecture Code Level Diagrams
 
@@ -820,7 +820,7 @@ Abrir fuente PlantUML ([https://tinyurl.com/22zt4h6v](https://tinyurl.com/22zt4h
 
 *Figura 4.24. Esquema `planning`. Elaboración propia con PlantUML.*
 
-Abrir fuente PlantUML ([https://tinyurl.com/29l33b5n](https://tinyurl.com/29l33b5n))
+Abrir fuente PlantUML ([https://tinyurl.com/29z2jl7f](https://tinyurl.com/29z2jl7f))
 
 `planned_activities` se relaciona con `campaigns`, `application_records` y `follow_ups` mediante claves foráneas. Los alimentos de cada ración se guardan en `nutrition_plan_items`.
 
@@ -872,7 +872,7 @@ Transforma la información acumulada por los demás contextos en indicadores, te
 
 *Figura 4.25. Componentes del módulo Dashboard & Analytics. Elaboración propia con Structurizr.*
 
-Abrir fuente Structurizr ([https://tinyurl.com/2bw8zfnw](https://tinyurl.com/2bw8zfnw))
+Abrir fuente Structurizr ([https://tinyurl.com/22d2m9pz](https://tinyurl.com/22d2m9pz))
 
 #### 4.2.5.6. Bounded Context Software Architecture Code Level Diagrams
 
@@ -941,7 +941,7 @@ Resuelve quién es cada usuario, sobre qué unidades productivas puede operar y 
 
 *Figura 4.27. Componentes del módulo Identity & Access Management. Elaboración propia con Structurizr.*
 
-Abrir fuente Structurizr ([https://tinyurl.com/2bw8zfnw](https://tinyurl.com/2bw8zfnw))
+Abrir fuente Structurizr ([https://tinyurl.com/22d2m9pz](https://tinyurl.com/22d2m9pz))
 
 #### 4.2.6.6. Bounded Context Software Architecture Code Level Diagrams
 
@@ -951,7 +951,7 @@ Abrir fuente Structurizr ([https://tinyurl.com/2bw8zfnw](https://tinyurl.com/2bw
 
 *Figura 4.28. Domain Layer de Identity & Access Management. Elaboración propia con PlantUML.*
 
-Abrir fuente PlantUML ([https://tinyurl.com/279ggbhv](https://tinyurl.com/279ggbhv))
+Abrir fuente PlantUML ([https://tinyurl.com/257oq67g](https://tinyurl.com/257oq67g))
 
 `UserAccount` compone su perfil profesional y `RanchRegistration` compone sus pertenencias. `HerdAdvisory` relaciona un veterinario con una unidad productiva solo por identificador, con su estado y su vigencia.
 
@@ -1011,7 +1011,7 @@ Administra los planes contratados, sus límites y su facturación, y determina q
 
 *Figura 4.30. Componentes del módulo Subscription Plans. Elaboración propia con Structurizr.*
 
-Abrir fuente Structurizr ([https://tinyurl.com/2bw8zfnw](https://tinyurl.com/2bw8zfnw))
+Abrir fuente Structurizr ([https://tinyurl.com/22d2m9pz](https://tinyurl.com/22d2m9pz))
 
 #### 4.2.7.6. Bounded Context Software Architecture Code Level Diagrams
 
@@ -1021,7 +1021,7 @@ Abrir fuente Structurizr ([https://tinyurl.com/2bw8zfnw](https://tinyurl.com/2bw
 
 *Figura 4.31. Domain Layer de Subscription Plans. Elaboración propia con PlantUML.*
 
-Abrir fuente PlantUML ([https://tinyurl.com/2c28je8c](https://tinyurl.com/2c28je8c))
+Abrir fuente PlantUML ([https://tinyurl.com/2d3aqar2](https://tinyurl.com/2d3aqar2))
 
 `Subscription` copia la cotización del `Plan` al solicitarse, de modo que un cambio posterior de precios no altera lo acordado. `PaymentConfirmation` llega solo a través del puerto `IPaymentGateway`.
 

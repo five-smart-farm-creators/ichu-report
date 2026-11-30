@@ -74,7 +74,7 @@ En TB1, el Capítulo VI documentó la configuración, las interfaces y los despl
 
 El video presenta la startup, el problema investigado, los artefactos de requisitos y diseño, la organización del trabajo colaborativo y las conclusiones del equipo.
 
-Ver video About-the-Team en SharePoint ([https://upcedupe-my.sharepoint.com/:v:/g/personal/u201817507_upc_edu_pe/IQBA-ACfpHmEQqEMz-LT9aY2AZB9_M63aISNQf-1CuEgzNI?e=VdgtfC&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D](https://upcedupe-my.sharepoint.com/:v:/g/personal/u201817507_upc_edu_pe/IQBA-ACfpHmEQqEMz-LT9aY2AZB9_M63aISNQf-1CuEgzNI?e=VdgtfC&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D))
+Ver video About-the-Team en SharePoint ([https://tinyurl.com/26wk6eve](https://tinyurl.com/26wk6eve))
 
 ### Pauta de secuencias
 
