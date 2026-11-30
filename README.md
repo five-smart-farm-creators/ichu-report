@@ -10,7 +10,7 @@ report/
 ├── 10-...md            # Chapters in reading order
 ├── 88-conclusions-and-recommendations.md
 ├── 99-bibliography.md
-├── annexes/            # Appendices A–J organized by topic
+├── annexes/            # Appendices A–L organized by topic
 └── assets/
     ├── images/         # Rendered images and diagrams
     └── diagram-sources/ # PlantUML and Structurizr DSL sources
