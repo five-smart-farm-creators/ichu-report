@@ -2043,6 +2043,18 @@ Cada pull request ejecuta las pruebas de su repositorio en GitHub Actions. En el
 
 Las pantallas de la aplicación móvil del Sprint 3 se presentan como mockups en la sección 5.4.3; son capturas de la aplicación real generadas desde sus pruebas de widgets. La aplicación móvil consulta las alertas sincronizadas cada 30 s y muestra una notificación local del sistema operativo por cada alerta nueva, en Android y en iOS.
 
+**Guías de uso de las aplicaciones.** Al cierre del Sprint 3, el uso de las dos aplicaciones queda documentado paso a paso con capturas de las versiones publicadas:
+
+- [Anexo K. Guía de uso de la aplicación web](annexes/annex-k-web-app-user-guide.md): el administrador ganadero revisa su hato en **Mi hato**, registra animales y collares, agrupa el hato en lotes, dibuja las zonas de pastoreo, ajusta los rangos normales del monitoreo, atiende las alertas con su hallazgo y acción, y consulta los reportes y su plan.
+- [Anexo L. Guía de uso de la aplicación móvil](annexes/annex-l-mobile-app-user-guide.md): en el campo, el usuario elige la unidad productiva, consulta y registra animales, revisa el monitoreo de cada uno, reconoce las alertas en la nube y guarda registros de campo con el gateway del rancho, aun sin Internet.
+
+<p align="center">
+  <img src="assets/images/user-guide/web/01-dashboard.jpg" alt="Panel Mi hato de la aplicación web" width="520">
+  <img src="assets/images/user-guide/mobile/07-ranch-alerts.png" alt="Alertas de la unidad productiva en la aplicación móvil" width="180">
+</p>
+
+<p align="center"><em>Referencia: Mi hato en la aplicación web (Figura K.1) y alertas en la aplicación móvil (Figura L.5).</em></p>
+
 Video de navegación del Sprint 3: <em>Pendiente: lo registra el equipo.</em>
 
 #### 6.2.3.7. Services Documentation Evidence for Sprint Review
