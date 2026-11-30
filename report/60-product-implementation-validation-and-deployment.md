@@ -135,7 +135,7 @@ El Sprint 1 se orienta a presentar la propuesta de ICHU y habilitar los primeros
     </tr>
     <tr>
       <td>Sprint 1 Goal</td>
-      <td><em>Our focus is on</em> presenting ICHU to ranchers and veterinarians on a bilingual and accessible landing page, and on letting both segments walk through the first version of the web application with sample data.<br/><em>We believe it delivers</em> a clear understanding of the value proposition, the plans and their estimated cost to visitors, and an early view of the herd and clinical workflows to ranchers and veterinarians.<br/><em>This will be confirmed when</em> the landing page and the web application are published, visitors compare the plans and prepare a demonstration request in English or Spanish, and the eight selected stories meet their acceptance criteria.</td>
+      <td><em>Our focus is on</em> letting ranchers and veterinarians discover ICHU, compare its plans in English or Spanish and try a first version of the herd and clinical views.<br/><em>We believe it delivers</em> a clear idea of how ICHU watches over their cattle and what each plan costs to ranchers and veterinarians who are evaluating the solution.<br/><em>This will be confirmed when</em> visitors choose their segment on the landing page, compare the plans and send a demonstration request, and ranchers and veterinarians browse a sample herd and its clinical records in the web application.</td>
     </tr>
     <tr>
       <td>Sprint 1 Velocity</td>
@@ -319,7 +319,7 @@ El Sprint 2 tiene como objetivo integrar los recorridos del frontend con los ser
     </tr>
     <tr>
       <td>Sprint 2 Goal</td>
-      <td><em>Our focus is on</em> connecting the web and mobile applications to our own RESTful API with real accounts, permissions, cattle records and subscription payments, and on carrying telemetry from the cattle band through the Portable Edge Gateway to the cloud.<br/><em>We believe it delivers</em> an authorized view of each animal and its alerts to ranchers and veterinarians, local alerts on the ranch panel without Internet, and online subscription payments to new customers.<br/><em>This will be confirmed when</em> a rancher signs in, registers an animal, assigns a collar and sees its readings and alerts in the web and mobile applications; the alert panel shows a critical alert raised by the edge without Internet; and a subscription becomes active after its payment is confirmed.</td>
+      <td><em>Our focus is on</em> letting a rancher register the herd, put a collar on each animal and follow its readings and alerts on the web and on the phone, share that information with an authorized veterinarian, and subscribe to a plan online.<br/><em>We believe it delivers</em> early detection of health problems in each animal, even while the ranch is offline, to ranchers and the veterinarians they authorize.<br/><em>This will be confirmed when</em> a rancher follows on the phone and the web the readings and alerts of an animal wearing a collar, the panel on the ranch warns of a critical alert while the ranch has no Internet, the authorized veterinarian sees the same alert, and a new customer activates a plan after paying online.</td>
     </tr>
     <tr>
       <td>Sprint 2 Velocity</td>
@@ -1959,10 +1959,10 @@ El Sprint 3 abarca desde el 15 de noviembre de 2026 hasta la entrega final. Al r
     </tr>
     <tr>
       <td>Sprint 3 Goal</td>
-      <td><em>Our focus is on</em> finishing the field experience of ICHU: running both devices on the Modest IoT Nano Framework, notifying new alerts on the phone, distributing installable test builds of the mobile application, and completing the pending herd stories.<br/><em>We believe it delivers</em> timely alerts to ranchers wherever they are, a maintainable firmware for the collar and the alert panel, and a final version of every product ready for validation with users.<br/><em>This will be confirmed when</em> a critical alert raised by the edge reaches the alert panel and appears as a notification on an Android or iOS phone, the APK and IPA install from the test builds, and the final releases of every repository are published.</td>
+      <td><em>Our focus is on</em> letting ranchers and veterinarians receive every new critical alert of the herd on their phones and use the mobile application in the field.<br/><em>We believe it delivers</em> timely care of animals at risk, wherever the rancher is, to ranchers and their veterinarians.<br/><em>This will be confirmed when</em> ranchers and veterinarians receive on their phones the notification of a critical alert raised by a collar, open it and register the finding and the action taken, and the test users install the mobile application from the shared invitation and use it with their own herd.</td>
     </tr>
     <tr>
-      <td>Sprint 2 Velocity</td>
+      <td>Sprint 3 Velocity</td>
       <td>208 Story Points con implementación verificada en el código durante el periodo del Sprint 2: 159 de las 29 historias del Sprint 2 y 49 de las 12 historias adelantadas del Sprint 3. La aceptación de cada historia se confirma en la Sprint Review.</td>
     </tr>
     <tr>
