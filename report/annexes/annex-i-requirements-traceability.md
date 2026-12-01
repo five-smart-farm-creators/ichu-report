@@ -30,7 +30,7 @@ Los criterios de aceptación siguen la estructura Dado-Cuando-Entonces y se reda
 
 ## Relación de las épicas con el diseño
 
-Los requisitos se organizan en once épicas. La siguiente relación con los contextos de software del capítulo IV facilita la trazabilidad hacia el diseño propuesto; estos contextos no organizan el glosario del negocio de la sección 2.5.
+Los requisitos se organizan en doce épicas. La siguiente relación con los contextos de software del capítulo IV facilita la trazabilidad hacia el diseño propuesto; estos contextos no organizan el glosario del negocio de la sección 2.5.
 
 | Épica | Contexto de software asociado | Producto digital principal |
 |---|---|---|
@@ -45,6 +45,7 @@ Los requisitos se organizan en once épicas. La siguiente relación con los cont
 | EP-09 Análisis para la toma de decisiones | `Dashboard & Analytics` | Aplicación web |
 | EP-10 Página de presentación y suscripciones | `Subscription Plans` | Página de presentación |
 | EP-11 Plataforma IoT e integración de servicios | Transversal (técnico) | Aplicación embebida, API local y API REST |
+| EP-12 Control del abrevadero | `Operations & Monitoring`, `IoT Assets` | Aplicación embebida, web y móvil |
 
 ## Calidad, cobertura y trazabilidad
 
@@ -65,26 +66,26 @@ Cada arquetipo de usuario cuenta con al menos 21 historias de usuario redactadas
 
 | Rol en la redacción | Arquetipo de usuario asociado | Segmento | Historias de usuario |
 |---|---|---|---|
-| Administrador ganadero | Cesar Flores | Segmento 1 | 21 |
-| Médico veterinario | Leonardo Rosales | Segmento 2 | 21 |
-| Operario de campo | No aplica, es un rol operativo | Segmento 1 | 4 |
+| Administrador ganadero | Cesar Flores | Segmento 1 | 23 |
+| Médico veterinario | Leonardo Rosales | Segmento 2 | 22 |
+| Operario de campo | No aplica, es un rol operativo | Segmento 1 | 5 |
 | Visitante | No aplica, es el rol base del sitio web estático | No aplica | 7 |
 | Usuario registrado | No aplica, es un rol transversal de acceso | No aplica | 1 |
 | Ganadero o médico veterinario | Ambos segmentos, recorrido inicial de la interfaz (US-58) | Segmentos 1 y 2 | 1 |
-| Developer | aplicaciones embebidas del collar y del panel de alertas, Edge Service, aplicación web, aplicación móvil y RESTful API central | No aplica | 19 |
+| Developer | aplicaciones embebidas del collar, del panel de alertas y del controlador del abrevadero, Edge Service, aplicación web, aplicación móvil y RESTful API central | No aplica | 21 |
 
 **Cobertura por producto digital**
 
-La cobertura es compartida: una historia puede habilitar más de un producto. Las 55 historias de usuario describen necesidades de personas; las 19 historias técnicas especifican contratos de dispositivos, nodo de borde, nube y clientes. No se suman las filas siguientes para obtener el total.
+La cobertura es compartida: una historia puede habilitar más de un producto. Las 59 historias de usuario describen necesidades de personas; las 21 historias técnicas especifican contratos de dispositivos, nodo de borde, nube y clientes. No se suman las filas siguientes para obtener el total.
 
 | Producto digital | Historias de usuario relacionadas | Historias técnicas habilitadoras |
 |---|---|---|
 | Página de presentación | US-32 a US-38, US-59 | Ninguna API propia para la primera versión; TS-10 habilita la contratación integrada de US-34 en una iteración posterior. |
-| Aplicación web | US-01 a US-19, US-23 a US-31, US-39 a US-53, US-58 | US-58 no requiere servicio central; TS-08, TS-10, TS-19 y TS-20 habilitan la integración funcional posterior. |
-| Aplicación móvil | US-07, US-13, US-16, US-19 a US-22, US-27, US-40, US-47 | TS-09, TS-16, TS-17, TS-18 |
-| API REST central | Soporta acceso, suscripción, monitoreo, atención e indicadores | TS-06 a TS-12, TS-15, TS-18 a TS-20 |
-| API local / nodo de borde portátil | US-13, US-16, US-17, US-19, US-20 | TS-04, TS-05, TS-06, TS-15, TS-16, TS-17, TS-21 |
-| Aplicaciones embebidas | Capturan telemetría en el collar y muestran las alertas en el panel del predio | TS-01, TS-02, TS-03, TS-21 |
+| Aplicación web | US-01 a US-19, US-23 a US-31, US-39 a US-54, US-57, US-58 | US-58 no requiere servicio central; TS-08, TS-10, TS-14, TS-19 y TS-20 habilitan la integración funcional posterior. |
+| Aplicación móvil | US-07, US-13, US-16, US-19 a US-22, US-27, US-40, US-47, US-54 a US-56 | TS-09, TS-14, TS-16, TS-17, TS-18 |
+| API REST central | Soporta acceso, suscripción, monitoreo, atención e indicadores | TS-06 a TS-12, TS-14, TS-15, TS-18 a TS-20 |
+| API local / nodo de borde portátil | US-13, US-16, US-17, US-19, US-20, US-54, US-56 | TS-04, TS-05, TS-06, TS-14, TS-15, TS-16, TS-17, TS-21 |
+| Aplicaciones embebidas | Capturan telemetría en el collar, muestran las alertas en el panel del predio y controlan el calentamiento del abrevadero | TS-01, TS-02, TS-03, TS-13, TS-21 |
 
 **Dependencias técnicas añadidas por la revisión**
 
@@ -108,6 +109,8 @@ La tabla remite al registro y análisis de entrevistas del Capítulo II ([https:
 | Cuestionario del Segmento 1: 2 de 2 respuestas califican la cobertura como regular; entrevistas describen conectividad irregular | US-22, TS-03, TS-04, TS-05, TS-06, TS-15, TS-16, TS-17, TS-18 |
 | Abigeato calificado como problema frecuente y costoso; microchip que falló por falta de señal (Meikoll) | US-15, US-17, US-20 |
 | Celo silencioso detectado con dos o tres días de retraso (Darwin) | US-18 |
+| Verificación manual de pastos y agua durante el recorrido diario del predio (mapa de empatía de Cesar Flores) | US-54, US-55, US-56, TS-13, TS-14 |
+| Caída del consumo y de la rumia como signo previo a un cuadro clínico (Darwin, Eliseo, Dionisio) | US-57 |
 | Mal de altura en terneros, que se manifiesta primero como reducción del movimiento (Grober) | US-13, US-16, TS-01 |
 | Darwin, Eliseo y Dionisio mencionan temperatura, actividad o rumia como información útil; la disponibilidad de cada indicador depende de mediciones validadas | TS-01, TS-08, US-14, US-30 |
 | Alertas rojas automáticas ante caída de constantes vitales (Darwin, Eliseo, Dionisio) | US-16, US-19, TS-09, TS-11 |

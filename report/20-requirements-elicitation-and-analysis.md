@@ -814,5 +814,6 @@ Las definiciones describen animales, personas, lugares, prácticas, registros y 
 | **Treatment** (Tratamiento) | Medida terapéutica indicada por el médico veterinario y aplicada al animal, con registro del producto o procedimiento, fecha y responsable. |
 | **Veterinarian** (Médico veterinario) | Profesional que evalúa la salud animal, establece diagnósticos, indica tratamientos y documenta la atención clínica. |
 | **Veterinary license** (Colegiatura veterinaria) | Registro profesional del médico veterinario que se consigna para identificar al responsable de una atención o informe clínico. |
+| **Water trough** (Abrevadero) | Lugar o recipiente destinado a proporcionar agua de bebida al ganado. |
 | **Withdrawal period** (Periodo de retiro) | Plazo indicado para un medicamento veterinario durante el cual los productos del animal tratado no se destinan al consumo. Su aplicación depende del producto y de la indicación profesional. |
 | **Zootechnician** (Zootecnista) | Profesional que asesora sobre producción, alimentación, reproducción y manejo del ganado dentro de su ámbito de trabajo. Su rol se distingue del diagnóstico clínico veterinario. |

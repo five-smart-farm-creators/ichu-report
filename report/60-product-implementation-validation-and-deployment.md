@@ -1905,7 +1905,7 @@ En el Edge, el collar y el panel, la autoría de los commits revisados se concen
 
 ### 6.2.3. Sprint 3
 
-El Sprint 3 abarca desde el 15 de noviembre de 2026 hasta la entrega final. Al revisar el código al inicio del sprint se comprobó que 12 de las 15 historias previstas para el Sprint 3 ya se habían implementado durante el Sprint 2, entre el 5 y el 12 de noviembre, en la API central y en la aplicación web. Por eso el Sprint 3 se concentra en las historias pendientes, en el paso de los dispositivos al Modest IoT Nano Framework, en las notificaciones móviles y en la versión final de los productos y del informe.
+El Sprint 3 abarca desde el 15 de noviembre de 2026 hasta la entrega final. Al revisar el código al inicio del sprint se comprobó que 12 de las 15 historias previstas para el Sprint 3 ya se habían implementado durante el Sprint 2, entre el 5 y el 12 de noviembre, en la API central y en la aplicación web. Por eso el Sprint 3 se concentra en las historias pendientes, en el paso de los dispositivos al Modest IoT Nano Framework, en las notificaciones móviles y en la versión final de los productos y del informe. Al cierre del sprint el equipo devolvió al alcance el controlador del abrevadero (EP-12), que se había retirado el 15 de noviembre, con cuatro historias más.
 
 #### 6.2.3.1. Sprint Planning 3
 
@@ -1982,7 +1982,7 @@ El Sprint 3 abarca desde el 15 de noviembre de 2026 hasta la entrega final. Al r
 
 #### 6.2.3.3. Sprint Backlog 3
 
-La primera tabla muestra el estado de las 15 historias que el Capítulo III asigna al Sprint 3, con la evidencia que lo respalda. La segunda reúne el trabajo técnico que el equipo incorporó al sprint.
+La primera tabla muestra el estado de las 19 historias que el Capítulo III asigna al Sprint 3, con la evidencia que lo respalda. La segunda reúne el trabajo técnico que el equipo incorporó al sprint.
 
 | Historia | Estado | Evidencia | Puntos |
 |---|---|---|---:|
@@ -2001,7 +2001,11 @@ La primera tabla muestra el estado de las 15 historias que el Capítulo III asig
 | US-14 — Consultar el historial biométrico de un animal | Implementada en el Sprint 2 | `GET /api/v1/ranches/{ranchId}/cattle/{cattleId}/telemetry?from&to` | 5 |
 | US-26 — Programar una campaña sanitaria | Implementada en el Sprint 2 | `POST /api/v1/ranches/{ranchId}/planning-campaigns` | 5 |
 | US-27 — Recibir el recordatorio de una faena programada | Parcial | El calendario web muestra las faenas próximas; no se envía un recordatorio. | 3 |
-|  | **Total previsto** |  | **65** |
+| TS-13 — Capturar la temperatura del agua y controlar el calentamiento | Implementada en el Sprint 3 | Controlador del abrevadero en `ichu-water-trough-embedded-app`, simulado en Wokwi | 8 |
+| TS-14 — Sincronizar los registros del abrevadero desde el nodo de borde | Implementada en el Sprint 3 | `POST /api/v1/monitoring/water-readings` en el Edge y envío a `POST /api/v1/water-controllers/{controllerId}/readings` | 8 |
+| US-54 — Consultar la temperatura del agua del abrevadero | Implementada en el Sprint 3 | Página de abrevaderos de la aplicación web con `GET /api/v1/ranches/{ranchId}/water-troughs/status` | 3 |
+| US-56 — Verificar el estado del abrevadero durante la faena | Implementada en el Sprint 2 | Vista de abrevaderos de la aplicación móvil | 2 |
+|  | **Total previsto** |  | **86** |
 
 | Historia relacionada | Trabajo del sprint | Estado | Evidencia |
 |---|---|---|---|

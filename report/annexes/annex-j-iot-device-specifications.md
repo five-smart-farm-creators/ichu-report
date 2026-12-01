@@ -1,10 +1,10 @@
 ## Anexo J. Especificaciones de dispositivos IoT y sus conexiones
 
-El primer diseño de ICHU reúne dos dispositivos de campo y el Portable Edge Gateway. El **collar** mide temperatura superficial, movimiento, ubicación del animal, frecuencia cardiaca (**SP-203**) y un índice relativo de metano (**MQ-2**). El **receptor de alertas** presenta el estado del ganado mediante texto, luces y sonido. El **Portable Edge Gateway** recibe y almacena la telemetría y evalúa las reglas de alerta cerca de los dispositivos.
+El primer diseño de ICHU reúne tres dispositivos de campo y el Portable Edge Gateway. El **collar** mide temperatura superficial, movimiento, ubicación del animal, frecuencia cardiaca (**SP-203**) y un índice relativo de metano (**MQ-2**). El **receptor de alertas** presenta el estado del ganado mediante texto, luces y sonido. El **controlador del abrevadero** mide la temperatura del agua y enciende un calentador (J.12). El **Portable Edge Gateway** recibe y almacena la telemetría y evalúa las reglas de alerta cerca de los dispositivos.
 
-![Diseño IoT de ICHU en Cirkit Designer con el circuito del collar y el receptor de alertas; incluye un bloque de bebedero fuera del alcance del prototipo](../assets/images/iot/system-circuit-overview.png)
+![Diseño IoT de ICHU en Cirkit Designer con el circuito del collar, el receptor de alertas y el bloque del abrevadero](../assets/images/iot/system-circuit-overview.png)
 
-*Vista general de los circuitos conceptuales del collar y el receptor de alertas. La captura también muestra un bloque de bebedero, fuera del alcance del prototipo. Los enlaces de datos se describen en J.4.*
+*Vista general de los circuitos conceptuales del collar y el receptor de alertas. La captura también muestra el bloque del abrevadero, cuyo controlador se describe en J.12. Los enlaces de datos se describen en J.4.*
 
 Las tablas distinguen las conexiones leídas en la captura, los valores documentados por los fabricantes y las propuestas para completar el montaje. `3V3` identifica un riel de 3,3 V, `5V` uno de 5 V y `GND` el retorno común del bloque. Las flechas indican el sentido de una señal o el recorrido de la alimentación.
 
@@ -149,7 +149,8 @@ La primera fila del LCD muestra el estado. La segunda muestra el tipo de alerta 
 |---|---|---|
 | Collar → Portable Edge Gateway | HTTP sobre Wi-Fi local (`POST /api/v1/monitoring/telemetry-readings` con la clave del collar), según `TS-01` a `TS-04`. | Cada lectura lleva `device_id`, `event_id` y `recorded_at` en UTC, más `body_temperature`, `activity_index`, `battery_level`, `heart_rate`, `methane_index` y `position` con `accuracy_meters`; un campo sin medición puede informarse en `invalid_reasons`. El gateway valida y guarda la lectura en SQLite antes de responder `201 Created`; un reenvío idéntico recibe `200 OK` y un `event_id` reutilizado con otro contenido, `409 Conflict`. |
 | Portable Edge Gateway → receptor local de alertas | Wi-Fi por la red local | Implementado. El panel consulta `GET /api/v1/monitoring/alerts` cada 3 s con `X-API-Key` y considera activa una alerta durante 600 s desde su `raised_at`. |
-| Portable Edge Gateway → API central de ICHU | HTTPS cuando hay acceso a Internet, con la cabecera `X-Gateway-Key`, según `TS-06` y `TS-15` | Sincroniza telemetría y alertas en `POST /api/v1/telemetry/batch` cada 15 s, en lotes de hasta 100 lecturas y 100 alertas; tras un fallo, la espera se duplica hasta 5 min. Antes de cada lote descarga las reglas (`GET /api/v1/edge-gateways/{gatewayId}/monitoring-rules`) y las asignaciones de collares (`GET /api/v1/edge-gateways/{gatewayId}/device-assignments`). Reintenta con los mismos identificadores si se pierde la respuesta. |
+| Controlador del abrevadero → Portable Edge Gateway | HTTP sobre Wi-Fi local (`POST /api/v1/monitoring/water-readings` con la clave del controlador), según `TS-13` y `TS-14`. | Cada lectura lleva `device_id`, `event_id`, la temperatura del agua o el motivo de la lectura inválida y el estado del calentador. El gateway responde `201` o `200` en un reenvío. |
+| Portable Edge Gateway → API central de ICHU | HTTPS cuando hay acceso a Internet, con la cabecera `X-Gateway-Key`, según `TS-06` y `TS-15` | Sincroniza telemetría y alertas en `POST /api/v1/telemetry/batch` cada 15 s, en lotes de hasta 100 lecturas y 100 alertas; tras un fallo, la espera se duplica hasta 5 min. Antes de cada lote descarga las reglas (`GET /api/v1/edge-gateways/{gatewayId}/monitoring-rules`) y las asignaciones de collares (`GET /api/v1/edge-gateways/{gatewayId}/device-assignments`). Reintenta con los mismos identificadores si se pierde la respuesta. Envía cada lectura del abrevadero a `POST /api/v1/water-controllers/{controllerId}/readings`; una caída de la API la deja pendiente. |
 
 El collar conserva sus lecturas en una cola de hasta 60 registros si el gateway está fuera de alcance y las retira tras la confirmación. Esa cola reside en el sistema de archivos LittleFS de la memoria flash del ESP32-S3 y sobrevive a los reinicios. El gateway guarda cada lectura y alerta en SQLite en modo WAL, con un estado de sincronización que solo cambia cuando la API central responde, y requiere acceso a la red local. Con acceso a Internet sincroniza los pendientes con la API central. Quedan por definir la plataforma física y el alcance efectivo de la red Wi-Fi en el predio.
 
@@ -161,7 +162,8 @@ Para el collar, este anexo adopta las historias técnicas del Capítulo III y la
 |---|---|---|---|
 | Collar | **DS18B20** para temperatura superficial, **MPU-6050** para aceleración y velocidad angular, **NEO-6M** para posición, **SP-203** para frecuencia cardiaca y **MQ-2** para índice de metano. El nivel de batería se lee por un divisor que el firmware ya usa y que falta dibujar en la captura. El botón de la carcasa es una entrada manual propuesta. | LED de estado de la carcasa, previsto en el concepto y pendiente de cableado. | ESP32-S3, antena GPS, batería, cargador con protección, regulador y resistencia de pull-up. |
 | Receptor de alertas | Estado consultado al gateway cada 3 s. | **LED verde, amarillo y rojo** como indicadores luminosos, **buzzer KY-012** como actuador acústico y **LCD** como salida visual de texto. | ESP32, conversor I²C, resistencias de los LED y fuente regulada. |
-| Portable Edge Gateway | Lecturas recibidas por HTTP en la red Wi-Fi local desde el collar y consulta de alertas desde el panel. | Avisos y datos por red local, y sincronización por HTTPS. | Procesamiento, almacenamiento persistente y comunicación. |
+| Controlador del abrevadero | **DS18B20** sumergible para la temperatura del agua. | **Relé** del calentador y **LED** que repite su estado. | ESP32, resistencia de pull-up de la sonda y fuente del calentador. |
+| Portable Edge Gateway | Lecturas recibidas por HTTP en la red Wi-Fi local desde el collar y el controlador del abrevadero, y consulta de alertas desde el panel. | Avisos y datos por red local, y sincronización por HTTPS. | Procesamiento, almacenamiento persistente y comunicación. |
 
 ### J.6. Capacidad del suministro de energía
 
@@ -246,7 +248,32 @@ El ESP32-S3 calcula el índice de actividad a partir de la ventana local y entre
 | Metas de medición, actuación y energía | Registrar instrumentos, condiciones, repeticiones y resultados de J.6 a J.9. Comparar la incertidumbre, la repetibilidad, los tiempos y la autonomía medidos con las metas propuestas. |
 | Capacidad del gateway | Reproducir la carga normal y mantener la ráfaga de J.10 durante 30 min con sincronización concurrente. Registrar latencia p95, CPU, memoria, crecimiento de SQLite y recuperación de los registros tras reinicio. |
 
-### J.12. Fuentes y enlaces
+### J.12. Controlador del abrevadero
+
+El controlador mantiene el agua del abrevadero por encima de la temperatura en que el ganado deja de beber y reporta cada lectura al Portable Edge Gateway, que la sincroniza con la API central (`TS-13`, `TS-14`). El firmware está en `ichu-water-trough-embedded-app` y se simula en Wokwi.
+
+#### J.12.1. Inventario y especificaciones
+
+| Cantidad | Componente | Especificación y función |
+|---|---|---|
+| 1 | ESP32 DevKitC | Placa con lógica de 3,3 V. Mide la temperatura, gobierna el calentador y envía las lecturas al gateway por Wi-Fi local. |
+| 1 | Sonda DS18B20 sumergible | Temperatura del agua por 1-Wire, con una resistencia de pull-up de 4,7 kΩ. Una sonda desconectada o un valor fuera de −10 a 60 °C se reporta como lectura inválida. |
+| 1 | Módulo de relé | Enciende y apaga el calentador. En Wokwi la entrada es activa en alto; muchos módulos de 5 V son activos en bajo, por lo que se verifica antes de cablear el prototipo. |
+| 1 | LED rojo y resistencia de 220 Ω | Repite el estado del relé para mostrar el calentador en la simulación. |
+
+#### J.12.2. Conexiones pin a pin
+
+| Terminal de origen | Terminal de destino | Señal o condición |
+|---|---|---|
+| ESP32 `GPIO4` | Sonda `DQ` | Bus 1-Wire, con pull-up de 4,7 kΩ a `3V3`. |
+| ESP32 `GPIO26` | Relé `IN` | Orden del calentador. |
+| ESP32 `GPIO25` | Resistencia de 220 Ω → ánodo del LED | Cátodo a `GND`. Encendido mientras el calentador está activo. |
+| ESP32 `3V3` y `GND` | Sonda `VCC` y `GND` | Alimentación de la sonda. |
+| ESP32 `5V` y `GND` | Relé `VCC` y `GND` | Alimentación del módulo de relé. |
+
+El controlador enciende el calentador cuando el agua baja de 4 °C y lo apaga cuando supera 8 °C; son valores de demostración, no calibrados. Si la sonda falla, apaga el calentador. Cada 15 s envía `POST /api/v1/monitoring/water-readings` al gateway con `device_id`, `event_id`, `water_temperature` o `invalid_reason`, `heater_state` y `recorded_at` cuando la hora está sincronizada por NTP. El rango que el usuario configura en la aplicación web se usa para mostrar el estado del abrevadero; el controlador todavía no lo descarga.
+
+### J.13. Fuentes y enlaces
 
 **Captura del collar**
 

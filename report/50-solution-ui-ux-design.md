@@ -473,9 +473,9 @@ El collar adquiere temperatura, movimiento, ubicación, pulso y gas metano; el r
 
 La vista general reúne los circuitos propuestos para el collar y el receptor de alertas. Los bloques no comparten conexiones eléctricas entre sí: el collar envía sus lecturas al Edge Gateway por Wi-Fi y el receptor consulta las alertas al mismo Edge; no hay enlace directo collar–receptor.
 
-![Vista general de los circuitos propuestos para el collar y el receptor de alertas; incluye un bloque de bebedero fuera del alcance del prototipo](assets/images/iot/system-circuit-overview.png)
+![Vista general de los circuitos propuestos para el collar, el receptor de alertas y el abrevadero](assets/images/iot/system-circuit-overview.png)
 
-*Figura 5.6.1. Composición de los circuitos conceptuales del collar y el receptor. Elaboración propia a partir de capturas de Cirkit Designer. La captura también muestra un bloque de bebedero, fuera del alcance del prototipo.*
+*Figura 5.6.1. Composición de los circuitos conceptuales del collar y el receptor. Elaboración propia a partir de capturas de Cirkit Designer. La captura también muestra el bloque del abrevadero, cuyo controlador se detalla en el Anexo J (J.12).*
 
 ### 5.6.2. Collar IoT
 
