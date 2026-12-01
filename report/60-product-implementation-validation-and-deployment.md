@@ -2001,7 +2001,7 @@ La primera tabla muestra el estado de las 19 historias que el Capítulo III asig
 | US-14 — Consultar el historial biométrico de un animal | Implementada en el Sprint 2 | `GET /api/v1/ranches/{ranchId}/cattle/{cattleId}/telemetry?from&to` | 5 |
 | US-26 — Programar una campaña sanitaria | Implementada en el Sprint 2 | `POST /api/v1/ranches/{ranchId}/planning-campaigns` | 5 |
 | US-27 — Recibir el recordatorio de una faena programada | Parcial | El calendario web muestra las faenas próximas; no se envía un recordatorio. | 3 |
-| TS-13 — Capturar la temperatura del agua y controlar el calentamiento | Implementada en el Sprint 3 | Controlador del abrevadero en `ichu-water-trough-embedded-app`, simulado en Wokwi | 8 |
+| TS-13 — Capturar la temperatura del agua y controlar el calentamiento | Implementada en el Sprint 3 | Control local en `ichu-water-temperature-controller-embedded-app` y envío de lecturas al Edge, simulados en Wokwi | 8 |
 | TS-14 — Sincronizar los registros del abrevadero desde el nodo de borde | Implementada en el Sprint 3 | `POST /api/v1/monitoring/water-readings` en el Edge y envío a `POST /api/v1/water-controllers/{controllerId}/readings` | 8 |
 | US-54 — Consultar la temperatura del agua del abrevadero | Implementada en el Sprint 3 | Página de abrevaderos de la aplicación web con `GET /api/v1/ranches/{ranchId}/water-troughs/status` | 3 |
 | US-56 — Verificar el estado del abrevadero durante la faena | Implementada en el Sprint 2 | Vista de abrevaderos de la aplicación móvil | 2 |

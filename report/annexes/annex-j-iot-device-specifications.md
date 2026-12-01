@@ -162,7 +162,7 @@ Para el collar, este anexo adopta las historias técnicas del Capítulo III y la
 |---|---|---|---|
 | Collar | **DS18B20** para temperatura superficial, **MPU-6050** para aceleración y velocidad angular, **NEO-6M** para posición, **SP-203** para frecuencia cardiaca y **MQ-2** para índice de metano. El nivel de batería se lee por un divisor que el firmware ya usa y que falta dibujar en la captura. El botón de la carcasa es una entrada manual propuesta. | LED de estado de la carcasa, previsto en el concepto y pendiente de cableado. | ESP32-S3, antena GPS, batería, cargador con protección, regulador y resistencia de pull-up. |
 | Receptor de alertas | Estado consultado al gateway cada 3 s. | **LED verde, amarillo y rojo** como indicadores luminosos, **buzzer KY-012** como actuador acústico y **LCD** como salida visual de texto. | ESP32, conversor I²C, resistencias de los LED y fuente regulada. |
-| Controlador del abrevadero | **DS18B20** sumergible para la temperatura del agua. | **Relé** del calentador y **LED** que repite su estado. | ESP32, resistencia de pull-up de la sonda y fuente del calentador. |
+| Controlador del abrevadero | **DS18B20** para la temperatura del agua. | **Relé** del calentador y **LED** alimentado por su contacto. | ESP32, resistencias de pull-up, de serie y de referencia, y fuente del calentador. |
 | Portable Edge Gateway | Lecturas recibidas por HTTP en la red Wi-Fi local desde el collar y el controlador del abrevadero, y consulta de alertas desde el panel. | Avisos y datos por red local, y sincronización por HTTPS. | Procesamiento, almacenamiento persistente y comunicación. |
 
 ### J.6. Capacidad del suministro de energía
@@ -250,28 +250,29 @@ El ESP32-S3 calcula el índice de actividad a partir de la ventana local y entre
 
 ### J.12. Controlador del abrevadero
 
-El controlador mantiene el agua del abrevadero por encima de la temperatura en que el ganado deja de beber y reporta cada lectura al Portable Edge Gateway, que la sincroniza con la API central (`TS-13`, `TS-14`). El firmware está en `ichu-water-trough-embedded-app` y se simula en Wokwi.
+El controlador mantiene el agua del abrevadero dentro de una temperatura de demostración y reporta cada lectura al Portable Edge Gateway, que la sincroniza con la API central (`TS-13`, `TS-14`). El firmware está en `ichu-water-temperature-controller-embedded-app` y se simula en Wokwi; los valores son de la simulación, no especificaciones físicas validadas.
 
 #### J.12.1. Inventario y especificaciones
 
 | Cantidad | Componente | Especificación y función |
 |---|---|---|
-| 1 | ESP32 DevKitC | Placa con lógica de 3,3 V. Mide la temperatura, gobierna el calentador y envía las lecturas al gateway por Wi-Fi local. |
-| 1 | Sonda DS18B20 sumergible | Temperatura del agua por 1-Wire, con una resistencia de pull-up de 4,7 kΩ. Una sonda desconectada o un valor fuera de −10 a 60 °C se reporta como lectura inválida. |
-| 1 | Módulo de relé | Enciende y apaga el calentador. En Wokwi la entrada es activa en alto; muchos módulos de 5 V son activos en bajo, por lo que se verifica antes de cablear el prototipo. |
-| 1 | LED rojo y resistencia de 220 Ω | Repite el estado del relé para mostrar el calentador en la simulación. |
+| 1 | ESP32 DevKitC | Placa con lógica de 3,3 V. Mide la temperatura, gobierna el relé y envía las lecturas al gateway por Wi-Fi local. |
+| 1 | Sonda DS18B20 | Temperatura del agua por 1-Wire, alimentada con tres hilos y con una resistencia de pull-up de 4,7 kΩ. El firmware verifica el CRC y la resolución de 12 bits; una falla de la sonda deja el calentador apagado. |
+| 1 | Módulo de relé | Conmuta la carga del calentador. En la simulación, `HIGH` en `IN` cierra `COM`–`NO`. Muchos módulos de 5 V son activos en bajo, por lo que se verifica antes de cablear el prototipo. |
+| 1 | LED rojo con resistencia de 330 Ω | Indicador del calentador alimentado solo por el contacto del relé. Una resistencia de 10 kΩ a `GND` en el ánodo fija el estado apagado. |
 
 #### J.12.2. Conexiones pin a pin
 
 | Terminal de origen | Terminal de destino | Señal o condición |
 |---|---|---|
 | ESP32 `GPIO4` | Sonda `DQ` | Bus 1-Wire, con pull-up de 4,7 kΩ a `3V3`. |
+| ESP32 `3V3` y `GND` | Sonda `VCC` y `GND` | Alimentación de la sonda, sin modo parásito. |
 | ESP32 `GPIO26` | Relé `IN` | Orden del calentador. |
-| ESP32 `GPIO25` | Resistencia de 220 Ω → ánodo del LED | Cátodo a `GND`. Encendido mientras el calentador está activo. |
-| ESP32 `3V3` y `GND` | Sonda `VCC` y `GND` | Alimentación de la sonda. |
 | ESP32 `5V` y `GND` | Relé `VCC` y `GND` | Alimentación del módulo de relé. |
+| ESP32 `5V` | Relé `COM` | Alimentación de la carga simulada. |
+| Relé `NO` | Resistencia de 330 Ω → ánodo del LED | Cátodo a `GND`; resistencia de 10 kΩ del ánodo a `GND`. `NC` queda libre. |
 
-El controlador enciende el calentador cuando el agua baja de 4 °C y lo apaga cuando supera 8 °C; son valores de demostración, no calibrados. Si la sonda falla, apaga el calentador. Cada 15 s envía `POST /api/v1/monitoring/water-readings` al gateway con `device_id`, `event_id`, `water_temperature` o `invalid_reason`, `heater_state` y `recorded_at` cuando la hora está sincronizada por NTP. El rango que el usuario configura en la aplicación web se usa para mostrar el estado del abrevadero; el controlador todavía no lo descarga.
+El controlador muestrea cada segundo y enciende el calentador cuando el agua llega a 18 °C o menos; lo apaga desde 20 °C y conserva el estado entre ambos valores. Necesita tres lecturas válidas seguidas para arrancar o recuperarse de una falla, y apaga el calentador si pasan más de 3 s sin lectura válida. Sobre 30 °C bloquea el calentador hasta volver a 25 °C durante tres lecturas. Cada 15 s envía `POST /api/v1/monitoring/water-readings` al gateway con `device_id`, `event_id`, `water_temperature` o `invalid_reason`, `heater_state` y `recorded_at` cuando la hora está sincronizada por NTP; el envío corre aparte del control, de modo que una caída de la red no detiene la regulación. El rango que el usuario configura en la aplicación web se usa para mostrar el estado del abrevadero; el controlador todavía no lo descarga.
 
 ### J.13. Fuentes y enlaces
 
