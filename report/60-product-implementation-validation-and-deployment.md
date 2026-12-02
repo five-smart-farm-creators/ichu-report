@@ -2416,9 +2416,11 @@ Las siguientes tareas no están incluidas en esta versión de la evaluación:
 * **Descripción del problema:** La tarjeta principal muestra `cattleId`, que es un UUID, bajo la etiqueta de identificación del animal. No muestra el arete ni un nombre reconocible, y la tarjeta no ofrece una acción directa para abrir la ficha del animal. Para decidir a quién atender, el usuario tendría que recordar o buscar por separado a qué animal corresponde el UUID. Esto añade pasos y puede retrasar la respuesta ante una alerta.
 * **Recomendación:** Mostrar el arete como identificador principal, acompañarlo con el nombre o descripción disponible y permitir abrir la ficha del animal y su monitoreo desde la alerta. Conservar el UUID en los detalles técnicos.
 
-![Vista móvil de una alerta que identifica al animal con un UUID](assets/images/implementation/mobile-heuristic-01-alert-uuid.png)
+<p align="center">
+  <img src="assets/images/implementation/mobile-heuristic-01-alert-uuid.png" alt="Vista móvil de una alerta que identifica al animal con un UUID" width="280">
+</p>
 
-*Figura 6.42. Vista móvil de alertas que identifica al animal mediante un UUID y no muestra el arete.*
+<p align="center"><em>Figura 6.42. Vista móvil de alertas que identifica al animal mediante un UUID y no muestra el arete.</em></p>
 
 ##### PROBLEMA #2: La lista no ayuda a priorizar alertas por gravedad
 
@@ -2428,9 +2430,11 @@ Las siguientes tareas no están incluidas en esta versión de la evaluación:
 * **Descripción del problema:** El servicio devuelve las alertas de más reciente a más antigua. La aplicación móvil carga 20 por página y permite filtrar por estado, pero no por severidad ni por animal. La gravedad aparece en cada tarjeta, de modo que el usuario puede leerla, pero una alerta crítica más antigua puede quedar en una página posterior entre alertas menos urgentes. La tarea de elegir la alerta más urgente requiere inspeccionar y comparar la lista manualmente.
 * **Recomendación:** Dar prioridad visible a las alertas pendientes críticas y permitir filtrar o agrupar por severidad. Mantener la fecha, el estado y la paginación visibles para conservar contexto.
 
-![Vista móvil de los filtros de alertas disponibles](assets/images/implementation/mobile-heuristic-02-alert-filters.png)
+<p align="center">
+  <img src="assets/images/implementation/mobile-heuristic-02-alert-filters.png" alt="Vista móvil de los filtros de alertas disponibles" width="280">
+</p>
 
-*Figura 6.43. La vista expone un filtro por estado, sin un control visible para filtrar por severidad.*
+<p align="center"><em>Figura 6.43. La vista expone un filtro por estado, sin un control visible para filtrar por severidad.</em></p>
 
 ##### PROBLEMA #3: No hay una ruta de recuperación para registros rechazados o en conflicto
 
@@ -2440,9 +2444,11 @@ Las siguientes tareas no están incluidas en esta versión de la evaluación:
 * **Descripción del problema:** La sincronización conserva los registros rechazados o en conflicto, pero la lista de pendientes solo presenta un mensaje de estado. El elemento no ofrece acciones para editar, corregir, descartar o volver a crear el registro. El aviso general indica que la sincronización no los modifica, por lo que el usuario puede comprender que existe un problema sin tener una forma de resolverlo desde la aplicación.
 * **Recomendación:** Explicar el motivo en términos comprensibles y ofrecer una acción segura de corrección o resolución, conservando la trazabilidad de la operación original y evitando duplicados. Si el registro no puede corregirse, explicar cómo registrar una operación nueva.
 
-![Vista móvil de un registro de campo en conflicto sin acción de resolución](assets/images/implementation/mobile-heuristic-03-field-conflict.png)
+<p align="center">
+  <img src="assets/images/implementation/mobile-heuristic-03-field-conflict.png" alt="Vista móvil de un registro de campo en conflicto sin acción de resolución" width="280">
+</p>
 
-*Figura 6.44. Registro pendiente con conflicto y sin controles para corregirlo o resolverlo en esta vista.*
+<p align="center"><em>Figura 6.44. Registro pendiente con conflicto y sin controles para corregirlo o resolverlo en esta vista.</em></p>
 
 ##### PROBLEMA #4: La preparación offline requiere precargar animales uno por uno
 
@@ -2452,9 +2458,11 @@ Las siguientes tareas no están incluidas en esta versión de la evaluación:
 * **Descripción del problema:** Para poder seleccionar un animal sin conexión, primero hay que localizarlo por su arete exacto cuando hay red; la aplicación guarda esa opción localmente. Si el animal no está en caché y el teléfono no tiene conectividad, la búsqueda depende del servicio y no puede completarse. El texto de ayuda informa esta condición, pero la preparación se realiza animal por animal y no se encontró un flujo para precargar un lote o todo el hato.
 * **Recomendación:** Ofrecer una acción explícita para descargar los animales de un lote o hato antes de salir a campo, mostrar cuántos quedaron disponibles sin conexión y confirmar su vigencia.
 
-![Vista móvil del formulario de campo que solicita un arete exacto](assets/images/implementation/mobile-heuristic-04-field-preload.png)
+<p align="center">
+  <img src="assets/images/implementation/mobile-heuristic-04-field-preload.png" alt="Vista móvil del formulario de campo que solicita un arete exacto" width="280">
+</p>
 
-*Figura 6.45. Formulario de campo con búsqueda por arete exacto.*
+<p align="center"><em>Figura 6.45. Formulario de campo con búsqueda por arete exacto.</em></p>
 
 ##### PROBLEMA #5: Los flujos de acceso dependen de UUID difíciles de reconocer
 
@@ -2464,9 +2472,11 @@ Las siguientes tareas no están incluidas en esta versión de la evaluación:
 * **Descripción del problema:** La concesión directa requiere ingresar manualmente el UUID de la cuenta veterinaria, y las tarjetas de historial muestran ese UUID cuando no hay un perfil legible disponible. Esto obliga al administrador a obtener y comparar identificadores fuera de la aplicación y deja margen para errores al elegir a la persona. El flujo de solicitud del veterinario usa un código de acceso del rancho, no el UUID del rancho.
 * **Recomendación:** Permitir buscar al veterinario por correo o nombre, mostrar datos legibles para confirmar la persona elegida y conservar el UUID solo en una vista técnica o secundaria.
 
-![Vista móvil de la concesión de acceso mediante identificador de cuenta](assets/images/implementation/mobile-heuristic-05-access-uuid.png)
+<p align="center">
+  <img src="assets/images/implementation/mobile-heuristic-05-access-uuid.png" alt="Vista móvil de la concesión de acceso mediante identificador de cuenta" width="280">
+</p>
 
-*Figura 6.46. Formulario de concesión directa que solicita el identificador de cuenta del veterinario.*
+<p align="center"><em>Figura 6.46. Formulario de concesión directa que solicita el identificador de cuenta del veterinario.</em></p>
 
 ##### PROBLEMA #6: La confirmación de revocación no identifica el acceso afectado
 
@@ -2476,9 +2486,11 @@ Las siguientes tareas no están incluidas en esta versión de la evaluación:
 * **Descripción del problema:** El botón “Revoke access” sí abre un diálogo de confirmación antes de enviar la operación, pero el texto del diálogo es genérico: no identifica el veterinario, el rancho, el alcance ni la fecha de expiración. El administrador no puede verificar desde esa confirmación cuál permiso se retirará.
 * **Recomendación:** Mantener la confirmación existente y añadir el nombre o identificador legible del veterinario, rancho, alcance y fecha de expiración; comunicar el resultado y facilitar la restauración del acceso autorizado.
 
-![Vista móvil del diálogo de confirmación al revocar un acceso](assets/images/implementation/mobile-heuristic-06-revoke-confirmation.png)
+<p align="center">
+  <img src="assets/images/implementation/mobile-heuristic-06-revoke-confirmation.png" alt="Vista móvil del diálogo de confirmación al revocar un acceso" width="280">
+</p>
 
-*Figura 6.47. Diálogo de confirmación presente en la app, pero sin detalles del permiso que se revocará.*
+<p align="center"><em>Figura 6.47. Diálogo de confirmación presente en la app, pero sin detalles del permiso que se revocará.</em></p>
 
 ## 6.4. Video About-the-Product
 
