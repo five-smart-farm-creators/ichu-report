@@ -1905,7 +1905,7 @@ En el Edge, el collar y el panel, la autoría de los commits revisados se concen
 
 ### 6.2.3. Sprint 3
 
-El Sprint 3 abarca desde el 15 de noviembre de 2026 hasta la entrega final. Al revisar el código al inicio del sprint se comprobó que 12 de las 15 historias previstas para el Sprint 3 ya se habían implementado durante el Sprint 2, entre el 5 y el 12 de noviembre, en la API central y en la aplicación web. Por eso el Sprint 3 se concentra en las historias pendientes, en el paso de los dispositivos al Modest IoT Nano Framework, en las notificaciones móviles y en la versión final de los productos y del informe. Al cierre del sprint el equipo devolvió al alcance el controlador del abrevadero (EP-12), que se había retirado el 15 de noviembre, con cuatro historias más.
+El informe sitúa el inicio del Sprint 3 el 15 de noviembre de 2026. El inventario del sprint identifica 12 de las 15 historias iniciales con código del Sprint 2. La incorporación de cuatro historias de EP-12, relativas al controlador del abrevadero, elevó el alcance a 19 historias y 86 Story Points. El sprint incluye la migración del collar y el panel al Modest IoT Nano Framework y las notificaciones locales de la aplicación móvil. El estado de las integraciones citado en esta sección corresponde al 1 de diciembre de 2026.
 
 #### 6.2.3.1. Sprint Planning 3
 
@@ -1963,11 +1963,11 @@ El Sprint 3 abarca desde el 15 de noviembre de 2026 hasta la entrega final. Al r
     </tr>
     <tr>
       <td>Sprint 3 Velocity</td>
-      <td>208 Story Points con implementación verificada en el código durante el periodo del Sprint 2: 159 de las 29 historias del Sprint 2 y 49 de las 12 historias adelantadas del Sprint 3. La aceptación de cada historia se confirma en la Sprint Review.</td>
+      <td>Capacidad acordada pendiente de registrar. Como antecedente, el inventario de código del Sprint 2 suma 208 Story Points: 159 de historias de esa iteración y 49 de historias adelantadas del Sprint 3. Su aceptación queda sujeta a la Sprint Review.</td>
     </tr>
     <tr>
       <td>Sum of Story Points</td>
-      <td>16 Story Points de las historias pendientes del Sprint 3 (TS-02, US-18 y US-27), más las tareas técnicas de 6.2.3.3.</td>
+      <td>86 Story Points en 19 historias del alcance actualizado. El subconjunto inicial de TS-02, US-18 y US-27 suma 16 Story Points. La tabla de 6.2.3.3 registra los cambios de alcance y el estado de cada historia.</td>
     </tr>
   </tbody>
 </table>
@@ -1986,12 +1986,12 @@ La primera tabla muestra el estado de las 19 historias que el Capítulo III asig
 
 | Historia | Estado | Evidencia | Puntos |
 |---|---|---|---:|
-| TS-02 — Operar el collar en modo de bajo consumo | Pendiente | El collar envía una lectura cada 10 s sin suspensión entre lecturas. | 5 |
+| TS-02 — Operar el collar en modo de bajo consumo | En revisión | El cambio incorpora suspensión profunda, reanudación por temporizador o movimiento y una prueba de simulación. La autonomía física queda por medir. [PR #17 del collar](https://github.com/five-smart-farm-creators/ichu-cattle-band-embedded-app/pull/17) | 5 |
 | TS-19 — Consultar indicadores autorizados desde la aplicación web | Implementada en el Sprint 2 | `GET /api/v1/ranches/{ranchId}/dashboard` | 5 |
 | US-29 — Consultar los indicadores del hato | Implementada en el Sprint 2 | Dashboard de la aplicación web | 5 |
 | US-08 — Actualizar la etapa productiva de un animal | Implementada en el Sprint 2 | `PATCH /api/v1/ranches/{ranchId}/cattle/{cattleId}/life-stage` | 2 |
 | US-09 — Registrar la baja de un animal | Implementada en el Sprint 2 | `POST /api/v1/ranches/{ranchId}/cattle/{cattleId}/deactivations` | 3 |
-| US-18 — Identificar un posible evento reproductivo | Pendiente | Existe el historial reproductivo, pero no la detección automática de celo. | 8 |
+| US-18 — Identificar un posible evento reproductivo | En revisión | La API calcula un indicador de posible celo a partir de telemetría y la web presenta las lecturas que lo sustentan para la evaluación profesional. [PR #59 de la API](https://github.com/five-smart-farm-creators/ichu-web-service/pull/59) · [PR #29 de la web](https://github.com/five-smart-farm-creators/ichu-web-app/pull/29) | 8 |
 | US-30 — Analizar tendencias y distribución del hato | Implementada en el Sprint 2 | `GET /api/v1/ranches/{ranchId}/trends` y `epidemiological-curves` | 5 |
 | US-31 — Exportar un reporte ejecutivo | Implementada en el Sprint 2 | `GET /api/v1/ranches/{ranchId}/reports/executive` | 5 |
 | US-39 — Solicitar autorización sobre una nueva unidad productiva | Implementada en el Sprint 2 | `POST /api/v1/veterinary-access-requests` | 3 |
@@ -2000,10 +2000,10 @@ La primera tabla muestra el estado de las 19 historias que el Capítulo III asig
 | US-24 — Preparar una atención con información previa | Implementada en el Sprint 2 | Telemetría y operaciones del animal | 3 |
 | US-14 — Consultar el historial biométrico de un animal | Implementada en el Sprint 2 | `GET /api/v1/ranches/{ranchId}/cattle/{cattleId}/telemetry?from&to` | 5 |
 | US-26 — Programar una campaña sanitaria | Implementada en el Sprint 2 | `POST /api/v1/ranches/{ranchId}/planning-campaigns` | 5 |
-| US-27 — Recibir el recordatorio de una faena programada | Parcial | El calendario web muestra las faenas próximas; no se envía un recordatorio. | 3 |
-| TS-13 — Capturar la temperatura del agua y controlar el calentamiento | Implementada en el Sprint 3 | Control local en `ichu-water-temperature-controller-embedded-app` y envío de lecturas al Edge, simulados en Wokwi | 8 |
-| TS-14 — Sincronizar los registros del abrevadero desde el nodo de borde | Implementada en el Sprint 3 | `POST /api/v1/monitoring/water-readings` en el Edge y envío a `POST /api/v1/water-controllers/{controllerId}/readings` | 8 |
-| US-54 — Consultar la temperatura del agua del abrevadero | Implementada en el Sprint 3 | Página de abrevaderos de la aplicación web con `GET /api/v1/ranches/{ranchId}/water-troughs/status` | 3 |
+| US-27 — Recibir el recordatorio de una faena programada | En revisión | La API lista faenas próximas con animales pendientes, la web las muestra en el calendario y el móvil genera avisos locales mientras está en primer plano. [PR #58 de la API](https://github.com/five-smart-farm-creators/ichu-web-service/pull/58) · [PR #28 de la web](https://github.com/five-smart-farm-creators/ichu-web-app/pull/28) · [PR #30 del móvil](https://github.com/five-smart-farm-creators/ichu-mobile-app/pull/30) | 3 |
+| TS-13 — Capturar la temperatura del agua y controlar el calentamiento | Control local publicado. Envío al Edge en revisión. | La rama principal contiene el control local. Su extensión envía las lecturas al Edge. [Versión del controlador en main](https://github.com/five-smart-farm-creators/ichu-water-temperature-controller-embedded-app/commit/773937cb6) · [PR #3 del controlador](https://github.com/five-smart-farm-creators/ichu-water-temperature-controller-embedded-app/pull/3) | 8 |
+| TS-14 — Sincronizar los registros del abrevadero desde el nodo de borde | En revisión | La prueba manual registró la recepción y el reenvío idempotente en el Edge. La API central rechazó la lectura porque faltaba registrar y asignar el controlador al abrevadero. [PR #18 del Edge](https://github.com/five-smart-farm-creators/ichu-edge-service/pull/18) | 8 |
+| US-54 — Consultar la temperatura del agua del abrevadero | En revisión | La rama `feature/restore-water-troughs` recupera la vista y agrega el estado actual y un historial de 24 horas. [PR #27 de la web](https://github.com/five-smart-farm-creators/ichu-web-app/pull/27) | 3 |
 | US-56 — Verificar el estado del abrevadero durante la faena | Implementada en el Sprint 2 | Vista de abrevaderos de la aplicación móvil | 2 |
 |  | **Total previsto** |  | **86** |
 
@@ -2011,9 +2011,9 @@ La primera tabla muestra el estado de las 19 historias que el Capítulo III asig
 |---|---|---|---|
 | TS-01, TS-21 | Migrar el collar y el panel de alertas al Modest IoT Nano Framework | Hecha | Versiones `v0.2.0` de ambos firmwares |
 | TS-04 | Aceptar la clave del collar en la cabecera `Authorization: ApiKey` | Hecha | PR #17 de `ichu-edge-service` |
-| US-16 | Notificar en el teléfono las alertas nuevas | Hecha | Versión `v0.2.0` de `ichu-mobile-app` |
-| — | Compilar APK e IPA de prueba contra producción | En revisión | PR #28 de `ichu-mobile-app` |
-| — | Corregir el informe para la entrega final | Hecha | PR #57 de `ichu-report` |
+| US-16 | Mostrar notificaciones locales de las alertas nuevas con la aplicación móvil en primer plano | Publicada en `v0.2.0` | [PR #25 de la aplicación móvil](https://github.com/five-smart-farm-creators/ichu-mobile-app/pull/25) |
+| — | Compilar un APK de release y un IPA sin firmar configurados contra producción | Integrada en `develop` | [PR #28 de la aplicación móvil](https://github.com/five-smart-farm-creators/ichu-mobile-app/pull/28) · [Ejecución de Test builds](https://github.com/five-smart-farm-creators/ichu-mobile-app/actions/runs/45710023437) |
+| — | Corregir el informe para la entrega final | En revisión | [PR #57 del informe](https://github.com/five-smart-farm-creators/ichu-report/pull/57) |
 
 #### 6.2.3.4. Development Evidence for Sprint Review
 
