@@ -2052,15 +2052,28 @@ La tabla reúne los principales commits de desarrollo desde el 15 de noviembre d
 
 #### 6.2.3.5. Testing Suite Evidence for Sprint Review
 
-Cada pull request ejecuta las pruebas de su repositorio en GitHub Actions. En el Sprint 3, la versión `v0.2.0` de la aplicación móvil pasó sus pruebas de widgets y de unidad, y los firmwares del collar y del panel pasaron sus escenarios de Wokwi CI (6.2.2.5) ya sobre el Modest IoT Nano Framework.
+La versión `v0.2.0` de la aplicación móvil incluye pruebas de widgets y de unidad. Los firmwares del collar y del panel cuentan con los escenarios de Wokwi CI descritos en 6.2.2.5. Las comprobaciones adicionales del Sprint 3 se registraron en los PR de cada producto.
+
+| Historia | Comprobación | Resultado registrado |
+|---|---|---|
+| TS-02 | Compilación ESP32-S3 y nuevo escenario `tests/collar-power.test.yaml` | El PR informa que la compilación pasó en local. El flujo de CI del commit de referencia terminó con error. [PR #17 del collar](https://github.com/five-smart-farm-creators/ichu-cattle-band-embedded-app/pull/17) · [Ejecución de CI](https://github.com/five-smart-farm-creators/ichu-cattle-band-embedded-app/actions/runs/46652229353) |
+| US-18 | Pruebas unitarias del indicador de posible celo | El PR de la API informa que las unitarias pasaron. Las pruebas de integración y BDD quedaron a cargo de CI. [PR #59 de la API](https://github.com/five-smart-farm-creators/ichu-web-service/pull/59) |
+| US-27 | Pruebas unitarias de Planning y escenario BDD `ReceivePlanningReminders.feature` | El PR de la API informa 107 pruebas unitarias aprobadas en local. La integración y el escenario BDD quedaron a cargo de CI. [PR #58 de la API](https://github.com/five-smart-farm-creators/ichu-web-service/pull/58) |
+| TS-13 | Pruebas nativas de regulación y verificación del firmware | El PR informa que las pruebas nativas pasaron en local. El flujo Firmware checks finalizó correctamente. [PR #3 del controlador](https://github.com/five-smart-farm-creators/ichu-water-temperature-controller-embedded-app/pull/3) · [Ejecución de CI](https://github.com/five-smart-farm-creators/ichu-water-temperature-controller-embedded-app/actions/runs/46605975320) |
+| TS-14 | Pruebas unitarias del Edge y envío de una lectura a la API central | El PR registra 239 pruebas unitarias aprobadas en local. En la prueba manual, el Edge respondió `201` y `200` al reintento. Quedó pendiente confirmar la sincronización de una lectura con un controlador registrado y asignado. [PR #18 del Edge](https://github.com/five-smart-farm-creators/ichu-edge-service/pull/18) |
+| US-54 | Flujo CI de la rama que restablece la vista del abrevadero | El flujo CI finalizó correctamente. [Ejecución de la web](https://github.com/five-smart-farm-creators/ichu-web-app/actions/runs/46605968590) |
 
 | Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on |
 |---|---|---|---|---|---|
 | ichu-mobile-app | `—` | [https://github.com/five-smart-farm-creators/ichu-mobile-app/commit/83716bc](https://github.com/five-smart-farm-creators/ichu-mobile-app/commit/83716bc) | ci: render the main screens from the widget tests | Runs only on this branch: it inserts captures into existing widget tests and uploads the PNGs, which the report uses as mobile mock-ups. Not meant to be merged. | 2026-11-25 |
-| ichu-mobile-app | `—` | [https://github.com/five-smart-farm-creators/ichu-mobile-app/commit/b3a761b](https://github.com/five-smart-farm-creators/ichu-mobile-app/commit/b3a761b) | ci: publish production apk and unsigned ipa test builds | — | 2026-11-25 |
+| ichu-mobile-app | `feature/mobile-test-builds` | [https://github.com/five-smart-farm-creators/ichu-mobile-app/commit/b3a761b](https://github.com/five-smart-farm-creators/ichu-mobile-app/commit/b3a761b) | ci: publish production apk and unsigned ipa test builds | — | 2026-11-25 |
 | ichu-mobile-app | `feature/iot-alert-notifications` | [https://github.com/five-smart-farm-creators/ichu-mobile-app/commit/deed159](https://github.com/five-smart-farm-creators/ichu-mobile-app/commit/deed159) | test(operations-monitoring): cancel alert polling before timer checks | — | 2026-11-25 |
 | ichu-mobile-app | `feature/iot-alert-notifications` | [https://github.com/five-smart-farm-creators/ichu-mobile-app/commit/2b2f174](https://github.com/five-smart-farm-creators/ichu-mobile-app/commit/2b2f174) | test(operations-monitoring): disable alert polling in app widget tests | — | 2026-11-25 |
 | ichu-cattle-band-embedded-app | `feature/modest-iot-framework` | [https://github.com/five-smart-farm-creators/ichu-cattle-band-embedded-app/commit/971c70b](https://github.com/five-smart-farm-creators/ichu-cattle-band-embedded-app/commit/971c70b) | ci: give wokwi a trimmed full flash image of the collar | — | 2026-11-25 |
+| ichu-web-service | `feature/heat-indicator` | [5b43a6b3](https://github.com/five-smart-farm-creators/ichu-web-service/commit/5b43a6b3) | test(operations-monitoring): cover the heat indicator | Unit tests cover the calculator rules, the criterion and the query service, including every page of the eight days. An API test and a BDD scenario cover the endpoint contract for an animal without enough readings. | 2026-12-01 |
+| ichu-web-service | `feature/planning-reminders` | [3e59762c](https://github.com/five-smart-farm-creators/ichu-web-service/commit/3e59762c) | test(planning): cover planning reminders with unit, API and BDD tests | Unit tests cover the lead time, the reminder policy, the pending count and the query service. An API test and a BDD scenario cover the endpoint contract. | 2026-12-01 |
+| ichu-cattle-band-embedded-app | `feature/low-power-profile` | [222a0fb9](https://github.com/five-smart-farm-creators/ichu-cattle-band-embedded-app/commit/222a0fb9) | test(simulation): add the collar power scenario | — | 2026-12-01 |
+| ichu-cattle-band-embedded-app | `feature/low-power-profile` | [2d6c75db](https://github.com/five-smart-farm-creators/ichu-cattle-band-embedded-app/commit/2d6c75db) | ci(simulation): run the collar power scenario in wokwi | — | 2026-12-01 |
 
 #### 6.2.3.6. Execution Evidence for Sprint Review
 
