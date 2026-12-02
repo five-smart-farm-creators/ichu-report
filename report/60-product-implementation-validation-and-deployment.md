@@ -2095,7 +2095,7 @@ Video de navegación del Sprint 3: <em>Pendiente: lo registra el equipo.</em>
 
 #### 6.2.3.7. Services Documentation Evidence for Sprint Review
 
-El Sprint 3 no agregó endpoints a la API central. La tabla documenta los endpoints, ya publicados en Swagger UI, que respaldan las historias del Sprint 3 implementadas durante el Sprint 2, y el cambio de autenticación del Edge.
+La tabla reúne rutas de la API central que ya respaldaban historias del Sprint 3 y la actualización de autenticación integrada en el Edge. La documentación de la API central está disponible en [Swagger UI](https://ichu-web-service.onrender.com/swagger/index.html) y en el [contrato OpenAPI](https://ichu-web-service.onrender.com/openapi/v1.json).
 
 | Historia | Endpoint | Uso |
 |---|---|---|
@@ -2111,6 +2111,14 @@ El Sprint 3 no agregó endpoints a la API central. La tabla documenta los endpoi
 | US-26 | `POST /api/v1/ranches/{ranchId}/planning-campaigns` | Programación de una campaña sanitaria. |
 | US-39 | `POST /api/v1/veterinary-access-requests` | Solicitud de acceso de un veterinario con el código de la unidad productiva. |
 | TS-04 | `POST /api/v1/monitoring/telemetry-readings` (Edge) | Acepta la clave del collar en `Authorization: ApiKey <clave>` además de `X-API-Key`. |
+| TS-14 | `POST /api/v1/water-controllers/{controllerId}/readings` | Recibe las lecturas de un controlador registrado en la API central. |
+| US-54 | `GET /api/v1/ranches/{ranchId}/water-troughs/status` | Consulta el estado de los abrevaderos del rancho. La ruta figura en OpenAPI y su vista web sigue en revisión. |
+
+| Historia | Ruta en revisión | Parámetros y respuesta registrada | Evidencia |
+|---|---|---|---|
+| TS-14 | `POST /api/v1/monitoring/water-readings` (Edge) | Identifica el equipo mediante `device_id` y la clave del dispositivo. Responde `201` al registrar una lectura y `200` al repetir el mismo evento. | [PR #18 del Edge](https://github.com/five-smart-farm-creators/ichu-edge-service/pull/18) |
+| US-18 | `GET /api/v1/ranches/{ranchId}/cattle/{cattleId}/heat-indicator` | Identifica el rancho y el animal. `PossibleHeat` incluye el inicio estimado y las lecturas de respaldo. El contrato también contempla `NoDeviation`, `InsufficientBaseline` y `NotEligible`. | [PR #59 de la API](https://github.com/five-smart-farm-creators/ichu-web-service/pull/59) |
+| US-27 | `GET /api/v1/ranches/{ranchId}/planning-reminders?leadDays=3` | `leadDays` acepta de 1 a 30 días y toma 3 por defecto. Devuelve actividades con su tipo de campaña, fecha y cantidad de animales pendientes. | [PR #58 de la API](https://github.com/five-smart-farm-creators/ichu-web-service/pull/58) |
 
 #### 6.2.3.8. Software Deployment Evidence for Sprint Review
 
