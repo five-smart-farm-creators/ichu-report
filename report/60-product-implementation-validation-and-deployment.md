@@ -1974,18 +1974,18 @@ El informe sitúa el inicio del Sprint 3 el 15 de noviembre de 2026. El inventar
 
 #### 6.2.3.2. Aspect Leaders and Collaborators
 
-La distribución se deriva de los commits de autoría de cada repositorio desde el 15 de noviembre de 2026, en todas sus ramas y sin commits de fusión. El líder es el integrante con más commits; los colaboradores son los demás autores del periodo. Entre paréntesis figura la cantidad de commits.
+La distribución se deriva de los commits de autoría de cada repositorio desde el 15 de noviembre de 2026, en todas sus ramas y sin commits de fusión. El líder es el integrante con más commits; los colaboradores son los demás integrantes del equipo, con sus commits en ese repositorio. Entre paréntesis figura la cantidad de commits.
 
 | Aspecto | Líder | Colaboradores |
 |---|---|---|
-| Embedded Applications: collar y panel de alertas | Contreras Leon, Flor de María (20) | — |
-| Embedded Application: controlador del abrevadero | Arrieta Quispe, Alison Jimena (55) | Contreras Leon, Flor de María (4) |
-| Edge Service | Contreras Leon, Flor de María (10) | — |
-| Web Services | Contreras Leon, Flor de María (14) | — |
-| Web Application | Contreras Leon, Flor de María (14) | — |
-| Mobile Application | Contreras Leon, Flor de María (17) | — |
-| Landing Page | Avalos Cordova, Diego Andres (4) | Arrieta Quispe, Alison Jimena (2) |
-| Project Report | Contreras Leon, Flor de María (33) | Awad Vargas, Giorgio Marzouk (7) |
+| Embedded Applications: collar y panel de alertas | Contreras Leon, Flor de María (20) | Arrieta Quispe, Alison Jimena (0); Avalos Cordova, Diego Andres (0); Awad Vargas, Giorgio Marzouk (0); Sanchez Arenas, Manuel Angel (0) |
+| Embedded Application: controlador del abrevadero | Arrieta Quispe, Alison Jimena (55) | Contreras Leon, Flor de María (4); Avalos Cordova, Diego Andres (0); Awad Vargas, Giorgio Marzouk (0); Sanchez Arenas, Manuel Angel (0) |
+| Edge Service | Contreras Leon, Flor de María (10) | Arrieta Quispe, Alison Jimena (0); Avalos Cordova, Diego Andres (0); Awad Vargas, Giorgio Marzouk (0); Sanchez Arenas, Manuel Angel (0) |
+| Web Services | Contreras Leon, Flor de María (14) | Arrieta Quispe, Alison Jimena (0); Avalos Cordova, Diego Andres (0); Awad Vargas, Giorgio Marzouk (0); Sanchez Arenas, Manuel Angel (0) |
+| Web Application | Contreras Leon, Flor de María (14) | Arrieta Quispe, Alison Jimena (0); Avalos Cordova, Diego Andres (0); Awad Vargas, Giorgio Marzouk (0); Sanchez Arenas, Manuel Angel (0) |
+| Mobile Application | Contreras Leon, Flor de María (17) | Arrieta Quispe, Alison Jimena (0); Avalos Cordova, Diego Andres (0); Awad Vargas, Giorgio Marzouk (0); Sanchez Arenas, Manuel Angel (0) |
+| Landing Page | Avalos Cordova, Diego Andres (4) | Arrieta Quispe, Alison Jimena (2); Awad Vargas, Giorgio Marzouk (0); Contreras Leon, Flor de María (0); Sanchez Arenas, Manuel Angel (0) |
+| Project Report | Contreras Leon, Flor de María (33) | Awad Vargas, Giorgio Marzouk (7); Arrieta Quispe, Alison Jimena (0); Avalos Cordova, Diego Andres (0); Sanchez Arenas, Manuel Angel (0) |
 
 #### 6.2.3.3. Sprint Backlog 3
 
