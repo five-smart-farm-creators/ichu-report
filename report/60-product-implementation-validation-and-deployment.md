@@ -1924,15 +1924,15 @@ El informe sitúa el inicio del Sprint 3 el 15 de noviembre de 2026. El inventar
     </tr>
     <tr>
       <td>Date</td>
-      <td><em>Pendiente: lo registra el equipo.</em></td>
+      <td>2026-12-02</td>
     </tr>
     <tr>
       <td>Time</td>
-      <td><em>Pendiente: lo registra el equipo.</em></td>
+      <td>01:14 AM (hora de Lima, UTC-5)</td>
     </tr>
     <tr>
       <td>Location</td>
-      <td><em>Pendiente: lo registra el equipo.</em></td>
+      <td>Virtual, por videollamada en Discord.</td>
     </tr>
     <tr>
       <td>Prepared By</td>
@@ -1940,7 +1940,7 @@ El informe sitúa el inicio del Sprint 3 el 15 de noviembre de 2026. El inventar
     </tr>
     <tr>
       <td>Attendees (to planning meeting)</td>
-      <td><em>Pendiente: lo registra el equipo.</em></td>
+      <td>Arrieta Quispe, Alison Jimena<br/>Avalos Cordova, Diego Andres<br/>Awad Vargas, Giorgio Marzouk<br/>Contreras Leon, Flor de María<br/>Sanchez Arenas, Manuel Angel</td>
     </tr>
     <tr>
       <td>Sprint Period</td>
@@ -1952,7 +1952,7 @@ El informe sitúa el inicio del Sprint 3 el 15 de noviembre de 2026. El inventar
     </tr>
     <tr>
       <td>Sprint 2 Retrospective Summary</td>
-      <td><em>Pendiente: lo registra el equipo.</em></td>
+      <td>Según los commits del Sprint 2 (6.2.2.9), los cinco integrantes aportaron a la API central y la aplicación móvil avanzó con Diego (67), Manuel (32), Flor (14) y Alison (13). Como aspecto por mejorar, la aplicación web, el Edge, el collar y el panel concentraron sus commits en una sola integrante (Flor: 91, 30, 20 y 9), y 3 de las 32 historias quedaron sin completar (TS-11, TS-16 y TS-17). El equipo acordó revisar en pareja cada pull request antes de fusionarlo en <code>develop</code>, repartir el trabajo de los dispositivos IoT y cerrar primero las historias pendientes.</td>
     </tr>
     <tr>
       <th align="left" colspan="2">Sprint Goal &amp; User Stories</th>
@@ -1963,7 +1963,7 @@ El informe sitúa el inicio del Sprint 3 el 15 de noviembre de 2026. El inventar
     </tr>
     <tr>
       <td>Sprint 3 Velocity</td>
-      <td>Capacidad acordada pendiente de registrar. Como antecedente, el inventario de código del Sprint 2 suma 208 Story Points: 159 de historias de esa iteración y 49 de historias adelantadas del Sprint 3. Su aceptación queda sujeta a la Sprint Review.</td>
+      <td>En el Sprint Planning 3 el equipo acordó una capacidad de 86 Story Points. Como antecedente, el inventario de código del Sprint 2 suma 208 Story Points: 159 de historias de esa iteración y 49 de historias adelantadas del Sprint 3. Su aceptación queda sujeta a la Sprint Review.</td>
     </tr>
     <tr>
       <td>Sum of Story Points</td>
@@ -1971,6 +1971,10 @@ El informe sitúa el inicio del Sprint 3 el 15 de noviembre de 2026. El inventar
     </tr>
   </tbody>
 </table>
+
+![Videollamada del Sprint Planning 3 en Discord con los integrantes del equipo](assets/images/collaboration/sprint-3-planning-meeting.png)
+
+*Figura 6.37. Videollamada del Sprint Planning 3 en Discord, el 2 de diciembre de 2026 a la 01:14 AM.*
 
 #### 6.2.3.2. Aspect Leaders and Collaborators
 
@@ -2285,7 +2289,7 @@ Al revisar la Landing Page, Alberto identificó con rapidez qué ofrece ICHU y v
 
 [![Alberto Pérez durante la revisión del historial clínico en la aplicación web](assets/images/validation-interviews/alberto-perez.jpg)](https://tinyurl.com/validation-interviews-ichu)
 
-*Figura 6.37. Alberto Pérez durante la revisión de la aplicación web. El fotograma de 00:17:14 muestra la vista de historial clínico.*
+*Figura 6.38. Alberto Pérez durante la revisión de la aplicación web. El fotograma de 00:17:14 muestra la vista de historial clínico.*
 
 ##### Entrevista a Zahir Sánchez
 
@@ -2297,7 +2301,7 @@ Zahir identificó en la Landing Page el seguimiento individual mediante collares
 
 [![Zahir Sánchez revisa el panel Mi hato en la aplicación web](assets/images/validation-interviews/zahir-sanchez.jpg)](https://tinyurl.com/validation-interviews-ichu)
 
-*Figura 6.38. Zahir Sánchez durante la revisión del panel «Mi hato» después de ingresar a la aplicación. Fotograma de 00:26:42.*
+*Figura 6.39. Zahir Sánchez durante la revisión del panel «Mi hato» después de ingresar a la aplicación. Fotograma de 00:26:42.*
 
 ##### Entrevista a Jorge Chumpitaz
 
@@ -2309,7 +2313,7 @@ Durante la demostración, Jorge valoró el seguimiento de los animales por etapa
 
 [![Jorge Chumpitaz observa la vista Ubicación y cercas durante la demostración](assets/images/validation-interviews/jorge-chumpitaz.jpg)](https://tinyurl.com/validation-interviews-ichu)
 
-*Figura 6.39. Demostración de la vista «Ubicación y cercas» durante la entrevista a Jorge Chumpitaz. Fotograma de 00:32:54.*
+*Figura 6.40. Demostración de la vista «Ubicación y cercas» durante la entrevista a Jorge Chumpitaz. Fotograma de 00:32:54.*
 
 #### Segmento 2. Médicos veterinarios
 
@@ -2323,7 +2327,7 @@ En la demostración se buscó un animal por arete, se abrió su ficha y se mostr
 
 [![Formulario de intervención clínica mostrado durante la entrevista a Mia Acosta](assets/images/validation-interviews/mia-acosta.jpg)](https://tinyurl.com/validation-interviews-ichu)
 
-*Figura 6.40. Formulario de registro de una intervención clínica en la sesión con Mia Acosta. Fotograma de 00:03:55.*
+*Figura 6.41. Formulario de registro de una intervención clínica en la sesión con Mia Acosta. Fotograma de 00:03:55.*
 
 ##### Entrevista a Manuel Merino
 
@@ -2335,7 +2339,7 @@ La demostración recorrió la ficha del animal, el historial clínico y la consu
 
 [![Vista del historial clínico mostrada en la entrevista a Manuel Merino](assets/images/validation-interviews/manuel-merino.jpg)](https://tinyurl.com/validation-interviews-ichu)
 
-*Figura 6.41. Resumen de salud y línea de tiempo del historial clínico en la sesión con Manuel Merino. Fotograma de 00:10:44.*
+*Figura 6.42. Resumen de salud y línea de tiempo del historial clínico en la sesión con Manuel Merino. Fotograma de 00:10:44.*
 
 ### 6.3.3. Evaluaciones según heurísticas
 
@@ -2420,7 +2424,7 @@ Las siguientes tareas no están incluidas en esta versión de la evaluación:
   <img src="assets/images/implementation/mobile-heuristic-01-alert-uuid.png" alt="Vista móvil de una alerta que identifica al animal con un UUID" width="280">
 </p>
 
-<p align="center"><em>Figura 6.42. Vista móvil de alertas que identifica al animal mediante un UUID y no muestra el arete.</em></p>
+<p align="center"><em>Figura 6.43. Vista móvil de alertas que identifica al animal mediante un UUID y no muestra el arete.</em></p>
 
 ##### PROBLEMA #2: La lista no ayuda a priorizar alertas por gravedad
 
@@ -2434,7 +2438,7 @@ Las siguientes tareas no están incluidas en esta versión de la evaluación:
   <img src="assets/images/implementation/mobile-heuristic-02-alert-filters.png" alt="Vista móvil de los filtros de alertas disponibles" width="280">
 </p>
 
-<p align="center"><em>Figura 6.43. La vista expone un filtro por estado, sin un control visible para filtrar por severidad.</em></p>
+<p align="center"><em>Figura 6.44. La vista expone un filtro por estado, sin un control visible para filtrar por severidad.</em></p>
 
 ##### PROBLEMA #3: No hay una ruta de recuperación para registros rechazados o en conflicto
 
@@ -2448,7 +2452,7 @@ Las siguientes tareas no están incluidas en esta versión de la evaluación:
   <img src="assets/images/implementation/mobile-heuristic-03-field-conflict.png" alt="Vista móvil de un registro de campo en conflicto sin acción de resolución" width="280">
 </p>
 
-<p align="center"><em>Figura 6.44. Registro pendiente con conflicto y sin controles para corregirlo o resolverlo en esta vista.</em></p>
+<p align="center"><em>Figura 6.45. Registro pendiente con conflicto y sin controles para corregirlo o resolverlo en esta vista.</em></p>
 
 ##### PROBLEMA #4: La preparación offline requiere precargar animales uno por uno
 
@@ -2462,7 +2466,7 @@ Las siguientes tareas no están incluidas en esta versión de la evaluación:
   <img src="assets/images/implementation/mobile-heuristic-04-field-preload.png" alt="Vista móvil del formulario de campo que solicita un arete exacto" width="280">
 </p>
 
-<p align="center"><em>Figura 6.45. Formulario de campo con búsqueda por arete exacto.</em></p>
+<p align="center"><em>Figura 6.46. Formulario de campo con búsqueda por arete exacto.</em></p>
 
 ##### PROBLEMA #5: Los flujos de acceso dependen de UUID difíciles de reconocer
 
@@ -2476,7 +2480,7 @@ Las siguientes tareas no están incluidas en esta versión de la evaluación:
   <img src="assets/images/implementation/mobile-heuristic-05-access-uuid.png" alt="Vista móvil de la concesión de acceso mediante identificador de cuenta" width="280">
 </p>
 
-<p align="center"><em>Figura 6.46. Formulario de concesión directa que solicita el identificador de cuenta del veterinario.</em></p>
+<p align="center"><em>Figura 6.47. Formulario de concesión directa que solicita el identificador de cuenta del veterinario.</em></p>
 
 ##### PROBLEMA #6: La confirmación de revocación no identifica el acceso afectado
 
@@ -2490,7 +2494,7 @@ Las siguientes tareas no están incluidas en esta versión de la evaluación:
   <img src="assets/images/implementation/mobile-heuristic-06-revoke-confirmation.png" alt="Vista móvil del diálogo de confirmación al revocar un acceso" width="280">
 </p>
 
-<p align="center"><em>Figura 6.47. Diálogo de confirmación presente en la app, pero sin detalles del permiso que se revocará.</em></p>
+<p align="center"><em>Figura 6.48. Diálogo de confirmación presente en la app, pero sin detalles del permiso que se revocará.</em></p>
 
 ## 6.4. Video About-the-Product
 
@@ -2500,7 +2504,7 @@ El recorrido parte de la selección de la unidad productiva y avanza por los gru
 
 [![Fotograma del video About-the-Product en la vista Ubicación y cercas de la aplicación web](assets/images/about-the-product-video.png)](https://tinyurl.com/2yq4d4rg)
 
-*Figura 6.48. Fotograma del video About-the-Product en el minuto 01:18, en la vista Ubicación y cercas de la aplicación web.*
+*Figura 6.49. Fotograma del video About-the-Product en el minuto 01:18, en la vista Ubicación y cercas de la aplicación web.*
 
 | Dato | Valor |
 |---|---|
