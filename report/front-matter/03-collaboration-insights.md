@@ -146,15 +146,15 @@ La revisión del alcance mantuvo las 30 historias del Sprint 2 y organizó el ba
 
 ### Organización del trabajo
 
-Para la entrega final, el informe se corrigió frente al enunciado y a las rúbricas, y se alineó con los productos construidos. Las correcciones se organizaron por capítulo en commits pequeños sobre la rama `feature/tb2-report-corrections`, revisados en el PR #57 antes de integrarse en `develop`. Los diagramas de componentes, de clases y de base de datos se generan desde el código de `ichu-web-service`, de modo que el informe y la API describen lo mismo.
+Para la entrega final, las correcciones del informe se organizaron por capítulo en la rama `feature/tb2-report-corrections`. El [PR #57](https://github.com/five-smart-farm-creators/ichu-report/pull/57) estaba abierto con destino a `develop` al 1 de diciembre de 2026. Los cambios incluyen diagramas de componentes, de clases y de base de datos generados desde el código de `ichu-web-service`.
 
 ### Actividad registrada en el repositorio del informe
 
-| Integrante | Commits desde AV2 (`v1.0.0`) | Aporte |
+| Integrante | Commits de autoría del PR #57 | Aporte |
 |---|---:|---|
-| Contreras Leon, Flor de María | 21 | Alineación de los capítulos I a VI, regeneración del modelo C4 y de los diagramas desde el código, diseño móvil, Sprint 3, conclusiones y registro de versiones. |
+| Contreras Leon, Flor de María (`FlorDeMa`) | 33 | Alineación de los capítulos I a VI, regeneración de diagramas, diseño móvil, Sprint 3, conclusiones, registro de versiones, guías de uso y documentación del abrevadero. |
 
-El recuento cuenta los commits de autoría en la rama de la entrega, sin los commits de fusión. Los aportes de los demás integrantes a TB2 se registran al integrar sus cambios en esta misma rama.
+El recuento usa los [commits del PR #57](https://github.com/five-smart-farm-creators/ichu-report/pull/57/commits) hasta el 1 de diciembre de 2026 y excluye los commits de fusión. La sección registra la actividad atribuible a esa rama.
 
 Gráfico de colaboradores del repositorio ([https://github.com/five-smart-farm-creators/ichu-report/graphs/contributors](https://github.com/five-smart-farm-creators/ichu-report/graphs/contributors))
 

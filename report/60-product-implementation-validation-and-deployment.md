@@ -2141,7 +2141,9 @@ Commits de autoría por repositorio desde el 15 de noviembre de 2026, sin contar
 | `ichu-cattle-band-embedded-app` | Contreras Leon, Flor de María | 4 |
 | `ichu-edge-service` | Contreras Leon, Flor de María | 1 |
 | `ichu-mobile-app` | Contreras Leon, Flor de María | 7 |
-| `ichu-report` | Contreras Leon, Flor de María | 15 |
+| `ichu-report`, commits del PR #57 | Contreras Leon, Flor de María (`FlorDeMa`) | 33 |
+
+Los 33 commits de autoría contabilizados para el informe pertenecen al [PR #57](https://github.com/five-smart-farm-creators/ichu-report/pull/57/commits), con corte al 1 de diciembre de 2026.
 
 <em>Pendiente: lo registra el equipo.</em> Capturas de GitHub Insights del sprint.
 
