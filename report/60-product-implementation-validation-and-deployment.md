@@ -2511,5 +2511,4 @@ El recorrido parte de la selección de la unidad productiva y avanza por los gru
 | Duración | 03:30 |
 | Publicación | 15 de noviembre de 2026, en Microsoft Stream (SharePoint de la UPC) |
 | Video en Microsoft Stream | Ver video About-the-Product ([https://tinyurl.com/2yq4d4rg](https://tinyurl.com/2yq4d4rg)) |
-| Versión en YouTube para la Landing Page | <em>Pendiente: lo registra el equipo.</em> |
-| Testimonio de un participante de las entrevistas de validación | <em>Pendiente: el enunciado pide al menos un testimonio positivo; lo incorpora el equipo.</em> |
+| Versión en YouTube para la Landing Page | Ver video About-the-Product en YouTube ([http| Testimonio de los participantes de las entrevistas de validación | En las entrevistas de validación (6.3.2), los ganaderos valoraron reunir en un solo lugar la salud, la ubicación y los eventos de cada animal, en lugar de los registros manuales o en Excel, y consideraron que ICHU les ayudaría a atender a tiempo y a ordenar los procesos del predio. Los médicos veterinarios destacaron la utilidad de comparar la temperatura y la actividad de un animal con días anteriores y de recuperar las intervenciones previas antes de una visita. |enos un testimonio positivo; lo incorpora el equipo.</em> |
