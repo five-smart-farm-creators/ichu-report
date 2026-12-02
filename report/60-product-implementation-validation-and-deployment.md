@@ -2017,7 +2017,7 @@ La primera tabla muestra el estado de las 19 historias que el Capítulo III asig
 
 #### 6.2.3.4. Development Evidence for Sprint Review
 
-La tabla reúne los commits de desarrollo registrados desde el 15 de noviembre de 2026 en los repositorios de software, con la rama y el cuerpo del mensaje leídos de git.
+La tabla reúne los principales commits de desarrollo desde el 15 de noviembre de 2026. Incluye cambios publicados y cambios que continúan en revisión según el estado de cada historia en 6.2.3.3.
 
 | Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on |
 |---|---|---|---|---|---|
@@ -2042,6 +2042,13 @@ La tabla reúne los commits de desarrollo registrados desde el 15 de noviembre d
 | ichu-water-temperature-controller-embedded-app | `feature/edge-water-readings` | [https://github.com/five-smart-farm-creators/ichu-water-temperature-controller-embedded-app/commit/d346ed0](https://github.com/five-smart-farm-creators/ichu-water-temperature-controller-embedded-app/commit/d346ed0) | feat(connectivity): report water readings to the edge | Regulation keeps running without the network: a task pinned to core 0 posts the latest reading and heater state, while loop() only hands over one pending snapshot under a mutex. | 2026-12-01 |
 | ichu-water-temperature-controller-embedded-app | `feature/edge-water-readings` | [https://github.com/five-smart-farm-creators/ichu-water-temperature-controller-embedded-app/commit/ca0b982](https://github.com/five-smart-farm-creators/ichu-water-temperature-controller-embedded-app/commit/ca0b982) | build(config): copy the credentials headers into the compile folder | The sketch includes its credentials header from the folder that holds sketch.ino, so the build scripts and the CI compile step copy the template and any local copy. | 2026-12-01 |
 | ichu-water-temperature-controller-embedded-app | `feature/edge-water-readings` | [https://github.com/five-smart-farm-creators/ichu-water-temperature-controller-embedded-app/commit/c837ce5](https://github.com/five-smart-farm-creators/ichu-water-temperature-controller-embedded-app/commit/c837ce5) | chore(config): ignore local secrets and add the template header | Wi-Fi and Edge credentials stay out of Git; the committed template only holds placeholders that the local copy replaces. | 2026-12-01 |
+| ichu-web-service | `feature/heat-indicator` | [f364c4d3](https://github.com/five-smart-farm-creators/ichu-web-service/commit/f364c4d3) | feat(operations-monitoring): expose the heat indicator endpoint | GET api/v1/ranches/{ranchId}/cattle/{cattleId}/heat-indicator returns the evaluation with its criterion, baseline, recent window and supporting readings. The response is a hypothesis for professional assessment. | 2026-12-01 |
+| ichu-web-app | `feature/heat-indicator` | [c32e5552](https://github.com/five-smart-farm-creators/ichu-web-app/commit/c32e5552) | feat(operations-monitoring): show possible heat card on reproduction | — | 2026-12-01 |
+| ichu-web-service | `feature/planning-reminders` | [ccfeaa20](https://github.com/five-smart-farm-creators/ichu-web-service/commit/ccfeaa20) | feat(planning): expose planning reminders endpoint | GET api/v1/ranches/{ranchId}/planning-reminders lists the due reminders. leadDays accepts whole days from 1 to 30 and defaults to 3. | 2026-12-01 |
+| ichu-web-app | `feature/planning-reminders` | [c56d2f9e](https://github.com/five-smart-farm-creators/ichu-web-app/commit/c56d2f9e) | feat(planning): show upcoming reminders with a lead-days selector | — | 2026-12-01 |
+| ichu-mobile-app | `feature/planning-reminders` | [33ab9e5d](https://github.com/five-smart-farm-creators/ichu-mobile-app/commit/33ab9e5d) | feat(planning): announce each due planning reminder once | — | 2026-12-01 |
+| ichu-cattle-band-embedded-app | `feature/low-power-profile` | [1f9cbdac](https://github.com/five-smart-farm-creators/ichu-cattle-band-embedded-app/commit/1f9cbdac) | feat(connectivity): sleep after rest and wake on the timer | — | 2026-12-01 |
+| ichu-cattle-band-embedded-app | `feature/low-power-profile` | [cec039d7](https://github.com/five-smart-farm-creators/ichu-cattle-band-embedded-app/commit/cec039d7) | feat(sensors): wake the collar from deep sleep on motion | — | 2026-12-01 |
 
 #### 6.2.3.5. Testing Suite Evidence for Sprint Review
 
