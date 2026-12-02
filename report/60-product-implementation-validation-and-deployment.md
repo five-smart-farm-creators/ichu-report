@@ -168,6 +168,12 @@ Cada uno de los siete Bounded Contexts tiene un responsable; el Portable Edge Ga
 
 La tabla contiene las ocho historias seleccionadas del Product Backlog del Capítulo III, con el mismo orden y estimación.
 
+![Sprint 1 en Jira](assets/images/collaboration/jira-sprint-1-board.png)
+
+*Figura 6.1. Lista de las historias del sprint ICHU Sprint 1 en Jira, todas en estado Listo.*
+
+URL del Sprint 1 en Jira: [https://tinyurl.com/5fwpp7sc](https://tinyurl.com/5fwpp7sc)
+
 | Prioridad | Historia | Resultado esperado | Puntos | Sprint asignado |
 |---:|---|---|---:|---|
 | 1 | US-32 — Conocer la propuesta de ICHU | Presentar la propuesta, los beneficios por segmento y los productos digitales. | 3 | Sprint 1 |
@@ -211,19 +217,19 @@ Las capturas siguientes muestran la Landing Page en español e inglés, el tema 
 
 ![Portada de ICHU en español en navegador de escritorio](assets/images/implementation/landing-page-es-desktop.png)
 
-*Figura 6.1. Portada de la Landing Page en español vista en escritorio. Captura de navegador proporcionada por el equipo.*
+*Figura 6.2. Portada de la Landing Page en español vista en escritorio. Captura de navegador proporcionada por el equipo.*
 
 ![Sección de presentación de ICHU en inglés en navegador de escritorio](assets/images/implementation/landing-page-en-desktop.png)
 
-*Figura 6.2. Sección «What is ICHU?» en inglés, abierta desde un archivo local en el navegador. Captura de navegador proporcionada por el equipo.*
+*Figura 6.3. Sección «What is ICHU?» en inglés, abierta desde un archivo local en el navegador. Captura de navegador proporcionada por el equipo.*
 
 ![Sección para ganaderos con tema oscuro](assets/images/implementation/landing-page-en-dark-theme.png)
 
-*Figura 6.3. Vista en inglés con tema oscuro y contenido dirigido a ganaderos. La ficha del animal es una ilustración de la Landing Page.*
+*Figura 6.4. Vista en inglés con tema oscuro y contenido dirigido a ganaderos. La ficha del animal es una ilustración de la Landing Page.*
 
 ![Portada de ICHU adaptada a una vista móvil](assets/images/implementation/landing-page-en-mobile.png)
 
-*Figura 6.4. Portada en inglés en un viewport móvil emulado de 360 × 800 píxeles.*
+*Figura 6.5. Portada en inglés en un viewport móvil emulado de 360 × 800 píxeles.*
 
 El dashboard del frontend web, con indicadores de muestra, se presenta en la Figura 6.8.
 
@@ -240,11 +246,11 @@ En el Sprint 1 se realizó una prueba manual de renderizado con Chrome DevTools 
 
 ![Prueba manual preliminar en emulación de iPad Mini con la consola de DevTools abierta](assets/images/tests/landing-preview-ipad-mini-console.png)
 
-*Figura 6.5. La página se renderiza en un viewport móvil emulado; DevTools muestra una violación de Permissions Policy procedente de `content.d0f3cf01.js`, cuyo origen debe confirmarse.*
+*Figura 6.6. La página se renderiza en un viewport móvil emulado; DevTools muestra una violación de Permissions Policy procedente de `content.d0f3cf01.js`, cuyo origen debe confirmarse.*
 
 ![Repetición de la prueba en incógnito con viewport iPad Mini y consola limpia](assets/images/tests/landing-preview-ipad-mini-incognito.png)
 
-*Figura 6.6. Repetición de la inspección en Chrome incógnito: la dirección del preview aparece en la barra, la portada se renderiza en el viewport iPad Mini y DevTools no muestra errores ni advertencias.*
+*Figura 6.7. Repetición de la inspección en Chrome incógnito: la dirección del preview aparece en la barra, la portada se renderiza en el viewport iPad Mini y DevTools no muestra errores ni advertencias.*
 
 #### 6.2.1.6. Execution Evidence for Sprint Review
 
@@ -270,11 +276,11 @@ La aplicación web de ICHU tiene un despliegue de producción separado de la Lan
 
 ![Deployment de producción del frontend de ICHU en Vercel](assets/images/deployment/vercel-production-deployment.png)
 
-*Figura 6.7. Panel de Vercel: deployment de producción en estado Ready, rama `main`, commit `1d6994c` y dominio `web-frontend-smart-farm.vercel.app`.*
+*Figura 6.8. Panel de Vercel: deployment de producción en estado Ready, rama `main`, commit `1d6994c` y dominio `web-frontend-smart-farm.vercel.app`.*
 
 ![Dashboard del frontend de ICHU abierto desde Vercel](assets/images/deployment/vercel-dashboard-app.png)
 
-*Figura 6.8. Dashboard del frontend cargado desde la URL de Vercel, con cifras de muestra.*
+*Figura 6.9. Dashboard del frontend cargado desde la URL de Vercel, con cifras de muestra.*
 
 #### 6.2.1.9. Team Collaboration Insights during Sprint
 
@@ -376,6 +382,12 @@ El Sprint 1 asignaba responsables por tareas y áreas técnicas; esta distribuci
 #### 6.2.2.3. Sprint Backlog 2
 
 La tabla reúne las 32 historias seleccionadas y confirmadas para Sprint 2 a partir del Product Backlog del Capítulo III, conservando sus identificadores, títulos, orden de prioridad y estimaciones. Los resultados esperados resumen el alcance; la aceptación debe comprobar todos los criterios de cada historia en 3.1. El reparto de líderes y colaboradores por entregable está confirmado en 6.2.2.2.
+
+![Sprint 2 en Jira](assets/images/collaboration/jira-sprint-2-board.png)
+
+*Figura 6.10. Lista de las 32 historias del sprint ICHU Sprint 2 en Jira, con su responsable y estado.*
+
+URL del Sprint 2 en Jira: [https://tinyurl.com/yfbhbt85](https://tinyurl.com/yfbhbt85)
 
 | Prioridad | Historia | Resultado esperado | Puntos | Sprint asignado |
 |---:|---|---|---:|---|
@@ -1724,41 +1736,41 @@ Al cierre del Sprint 2, la aplicación web publicada en [https://ichu-smartfarm.
 
 ![Dashboard del ganadero en la aplicación web](assets/images/web-app-evidence/web-app-rancher-dashboard.png)
 
-*Figura 6.9. Dashboard del ganadero con los indicadores del hato.*
+*Figura 6.11. Dashboard del ganadero con los indicadores del hato.*
 
 ![Listado de animales en la aplicación web](assets/images/web-app-evidence/web-app-rancher-animals.png)
 
-*Figura 6.10. Listado de animales del hato.*
+*Figura 6.12. Listado de animales del hato.*
 
 ![Alertas del hato en la aplicación web](assets/images/web-app-evidence/web-app-rancher-alerts.png)
 
-*Figura 6.11. Alertas del hato con su severidad y estado.*
+*Figura 6.13. Alertas del hato con su severidad y estado.*
 
 ![Monitoreo de telemetría en la aplicación web](assets/images/web-app-evidence/web-app-rancher-monitoring.png)
 
-*Figura 6.12. Monitoreo de la telemetría de un animal.*
+*Figura 6.14. Monitoreo de la telemetría de un animal.*
 
 ![Inventario de collares en la aplicación web](assets/images/web-app-evidence/web-app-rancher-iot-devices.png)
 
-*Figura 6.13. Inventario de collares y su asignación.*
+*Figura 6.15. Inventario de collares y su asignación.*
 
 ![Lotes del hato en la aplicación web](assets/images/web-app-evidence/web-app-rancher-lots.png)
 
-*Figura 6.14. Lotes de la unidad productiva.*
+*Figura 6.16. Lotes de la unidad productiva.*
 
 ![Ubicación de los animales en la aplicación web](assets/images/web-app-evidence/web-app-rancher-location.png)
 
-*Figura 6.15. Ubicación de los animales y geocercas en el mapa.*
+*Figura 6.17. Ubicación de los animales y geocercas en el mapa.*
 
 **B. Vistas del veterinario**
 
 ![Historial clínico en la aplicación web](assets/images/web-app-evidence/web-app-veterinarian-clinical-history.png)
 
-*Figura 6.16. Historial clínico de un animal en la vista del veterinario.*
+*Figura 6.18. Historial clínico de un animal en la vista del veterinario.*
 
 ![Historial reproductivo en la aplicación web](assets/images/web-app-evidence/web-app-veterinarian-reproduction.png)
 
-*Figura 6.17. Historial reproductivo de una hembra en la vista del veterinario.*
+*Figura 6.19. Historial reproductivo de una hembra en la vista del veterinario.*
 
 ##### Demostración IoT con la API desplegada
 
@@ -1766,19 +1778,19 @@ El collar envía sus lecturas al Edge local, el Edge sincroniza con la API en Re
 
 ![Nodo de borde activo en la aplicación web](assets/images/iot-demo/web-edge-gateway.png)
 
-*Figura 6.18. Nodo de borde activo en la aplicación web.*
+*Figura 6.20. Nodo de borde activo en la aplicación web.*
 
 ![Collar ICHU-DEV-0001 en servicio y asignado a PE-0001](assets/images/iot-demo/web-collar-assigned.png)
 
-*Figura 6.19. Collar ICHU-DEV-0001 en servicio y asignado al animal PE-0001.*
+*Figura 6.21. Collar ICHU-DEV-0001 en servicio y asignado al animal PE-0001.*
 
 ![Alerta crítica de metano de PE-0001](assets/images/iot-demo/web-methane-alert.png)
 
-*Figura 6.20. Alerta crítica de metano de PE-0001, sincronizada desde el Edge.*
+*Figura 6.22. Alerta crítica de metano de PE-0001, sincronizada desde el Edge.*
 
 ![Panel simulado en Wokwi con URGENT en el LCD y el LED rojo encendido](assets/images/iot-demo/wokwi-panel-urgent.png)
 
-*Figura 6.21. Panel de alertas en Wokwi en estado Urgent, con el LED rojo encendido.*
+*Figura 6.23. Panel de alertas en Wokwi en estado Urgent, con el LED rojo encendido.*
 
 #### 6.2.2.7. Services Documentation Evidence for Sprint Review
 
@@ -1861,11 +1873,11 @@ El servicio local del Edge v0.2.0 describe en su README la recepción de lectura
 
 ![Swagger UI muestra HTTP 200 y el plan Basic en la respuesta del catálogo](assets/images/implementation/sprint-2-swagger-plan-catalog.jpg)
 
-*Figura 6.22. Desde Swagger UI se ejecutó `GET /api/v1/plans`. El servidor devolvió HTTP 200. El primer elemento muestra el identificador de Basic, su límite de 50 collares, la tarifa anual de 600 PEN y el precio unitario de 120 PEN. El identificador de este resultado se usó para la consulta siguiente.*
+*Figura 6.24. Desde Swagger UI se ejecutó `GET /api/v1/plans`. El servidor devolvió HTTP 200. El primer elemento muestra el identificador de Basic, su límite de 50 collares, la tarifa anual de 600 PEN y el precio unitario de 120 PEN. El identificador de este resultado se usó para la consulta siguiente.*
 
 ![Swagger UI muestra HTTP 200 y el desglose de la cotización Basic para diez cabezas](assets/images/implementation/sprint-2-swagger-plan-quote.jpg)
 
-*Figura 6.23. Se ejecutó `GET /api/v1/quotes` en Swagger UI con el `planId` de Basic y `headCount=10` como dato de muestra. El servidor devolvió HTTP 200 con una tarifa anual de 600 PEN y 1 200 PEN por los diez collares, para un total de 1 800 PEN.*
+*Figura 6.25. Se ejecutó `GET /api/v1/quotes` en Swagger UI con el `planId` de Basic y `headCount=10` como dato de muestra. El servidor devolvió HTTP 200 con una tarifa anual de 600 PEN y 1 200 PEN por los diez collares, para un total de 1 800 PEN.*
 
 ##### Evidencia del Edge API
 
@@ -1873,11 +1885,11 @@ El Edge sincroniza con la API central mediante `POST /api/v1/telemetry/batch`, d
 
 ![Swagger UI con los endpoints de umbrales y telemetría, incluido POST /api/v1/telemetry/batch](assets/images/iot-demo/swagger-telemetry-batch.png)
 
-*Figura 6.24. Endpoints de umbrales y telemetría en Swagger UI, incluido el lote de sincronización del Edge.*
+*Figura 6.26. Endpoints de umbrales y telemetría en Swagger UI, incluido el lote de sincronización del Edge.*
 
 ![Respuesta de GET /api/v1/status del Edge API](assets/images/iot-demo/edge-status.png)
 
-*Figura 6.25. Estado del Edge API: servicio activo, revisión de reglas 7 y sin registros pendientes.*
+*Figura 6.27. Estado del Edge API: servicio activo, revisión de reglas 7 y sin registros pendientes.*
 
 ##### Repositorio y commits de documentación del Sprint 2
 
@@ -1916,7 +1928,7 @@ GitHub Pages publicó los archivos estáticos desde la raíz de la rama `main` d
 
 ![GitHub Actions muestra el despliegue exitoso de la Landing Page desde main](assets/images/deployment/sprint-2-github-pages.jpg)
 
-*Figura 6.26. Ejecución de GitHub Pages para el commit `78d2120`. Los trabajos `build`, `report-build-status` y `deploy` finalizaron correctamente.*
+*Figura 6.28. Ejecución de GitHub Pages para el commit `78d2120`. Los trabajos `build`, `report-build-status` y `deploy` finalizaron correctamente.*
 
 ##### Aplicación web en Firebase Hosting
 
@@ -1926,7 +1938,7 @@ El historial de Firebase Hosting registra las publicaciones del **12 de noviembr
 
 ![Historial de Firebase Hosting con los hashes y las fechas de publicación de ICHU](assets/images/deployment/sprint-2-firebase-hosting.png)
 
-*Figura 6.27. Historial de versiones del sitio Ichu-SmartFarm en Firebase Hosting. La captura conserva las fechas, los hashes y el total de archivos de cada versión.*
+*Figura 6.29. Historial de versiones del sitio Ichu-SmartFarm en Firebase Hosting. La captura conserva las fechas, los hashes y el total de archivos de cada versión.*
 
 ##### API central y PostgreSQL en Render
 
@@ -1934,7 +1946,7 @@ El 10 de noviembre, el commit `b8dc73f` incorporó el `Dockerfile` y el Blueprin
 
 ![Blueprint de Render con el Dockerfile, el health check y el despliegue automático desde main](assets/images/deployment/sprint-2-render-blueprint.jpg)
 
-*Figura 6.28. Blueprint versionado para construir en Render con `Dockerfile`, verificar `/health` y desplegar automáticamente desde `main`.*
+*Figura 6.30. Blueprint versionado para construir en Render con `Dockerfile`, verificar `/health` y desplegar automáticamente desde `main`.*
 
 ##### Entorno de integración del Edge, collar y panel
 
@@ -1942,11 +1954,11 @@ El 14 de noviembre, hora de Lima, los trabajos `end-to-end` de ambos repositorio
 
 ![GitHub Actions muestra el arranque del Edge, la simulación del collar y la verificación de una alerta crítica](assets/images/deployment/sprint-2-edge-collar-ci.jpg)
 
-*Figura 6.29. Registro del trabajo del collar. Se observa el arranque de la API del Edge, la simulación en Wokwi y la comprobación de la alerta crítica de temperatura.*
+*Figura 6.31. Registro del trabajo del collar. Se observa el arranque de la API del Edge, la simulación en Wokwi y la comprobación de la alerta crítica de temperatura.*
 
 ![GitHub Actions muestra el arranque del Edge, la generación de una alerta y la simulación del panel](assets/images/deployment/sprint-2-edge-panel-ci.jpg)
 
-*Figura 6.30. Registro del trabajo del panel de alertas. Se observa la generación de la alerta de prueba y la ejecución del firmware en Wokwi contra el Edge.*
+*Figura 6.32. Registro del trabajo del panel de alertas. Se observa la generación de la alerta de prueba y la ejecución del firmware en Wokwi contra el Edge.*
 
 #### 6.2.2.9. Team Collaboration Insights during Sprint
 
@@ -1998,27 +2010,27 @@ Las Figuras 6.31 y 6.32 muestran la actividad semanal que GitHub Insights presen
 
 ![GitHub Insights del sitio web con contribuciones semanales a main del 4 al 14 de noviembre de 2026](assets/images/collaboration/commits/sprint-2-insights-website.jpg)
 
-*Figura 6.31. GitHub Insights de la Landing Page. Se observa la actividad semanal de commits en `main` para el intervalo seleccionado. Gráfico del sitio ([https://github.com/five-smart-farm-creators/ichu-website/graphs/contributors?from=2026-11-04T05%3A00%3A00Z&to=2026-11-15T04%3A59%3A59Z](https://github.com/five-smart-farm-creators/ichu-website/graphs/contributors?from=2026-11-04T05%3A00%3A00Z&to=2026-11-15T04%3A59%3A59Z))*
+*Figura 6.33. GitHub Insights de la Landing Page. Se observa la actividad semanal de commits en `main` para el intervalo seleccionado. Gráfico del sitio ([https://github.com/five-smart-farm-creators/ichu-website/graphs/contributors?from=2026-11-04T05%3A00%3A00Z&to=2026-11-15T04%3A59%3A59Z](https://github.com/five-smart-farm-creators/ichu-website/graphs/contributors?from=2026-11-04T05%3A00%3A00Z&to=2026-11-15T04%3A59%3A59Z))*
 
 ![GitHub Insights de la aplicación web con contribuciones semanales a main del 4 al 14 de noviembre de 2026](assets/images/collaboration/commits/sprint-2-insights-web-app.jpg)
 
-*Figura 6.32. GitHub Insights de la aplicación web. En el intervalo seleccionado, la barra de la segunda semana de noviembre concentra la mayor actividad visible. Gráfico de la aplicación web ([https://github.com/five-smart-farm-creators/ichu-web-app/graphs/contributors?from=2026-11-04T05%3A00%3A00Z&to=2026-11-15T04%3A59%3A59Z](https://github.com/five-smart-farm-creators/ichu-web-app/graphs/contributors?from=2026-11-04T05%3A00%3A00Z&to=2026-11-15T04%3A59%3A59Z))*
+*Figura 6.34. GitHub Insights de la aplicación web. En el intervalo seleccionado, la barra de la segunda semana de noviembre concentra la mayor actividad visible. Gráfico de la aplicación web ([https://github.com/five-smart-farm-creators/ichu-web-app/graphs/contributors?from=2026-11-04T05%3A00%3A00Z&to=2026-11-15T04%3A59%3A59Z](https://github.com/five-smart-farm-creators/ichu-web-app/graphs/contributors?from=2026-11-04T05%3A00%3A00Z&to=2026-11-15T04%3A59%3A59Z))*
 
 ![Historial de commits del sitio web con cambios de contenido de Alison y ajustes de publicación de Giorgio](assets/images/collaboration/commits/sprint-2-commits-website.jpg)
 
-*Figura 6.33. Historial de `develop` de la Landing Page. Se identifican los cambios de Alison en contenidos y las correcciones e integraciones de Giorgio en los recursos publicados. Historial del sitio ([https://github.com/five-smart-farm-creators/ichu-website/commits/95add4a](https://github.com/five-smart-farm-creators/ichu-website/commits/95add4a))*
+*Figura 6.35. Historial de `develop` de la Landing Page. Se identifican los cambios de Alison en contenidos y las correcciones e integraciones de Giorgio en los recursos publicados. Historial del sitio ([https://github.com/five-smart-farm-creators/ichu-website/commits/95add4a](https://github.com/five-smart-farm-creators/ichu-website/commits/95add4a))*
 
 ![Pull request 47 de la API central con commits registrados para las correcciones de Planning](assets/images/collaboration/commits/sprint-2-commits-api-planning.jpg)
 
-*Figura 6.34. Commits del PR 47 de la API central. GitHub muestra los ajustes de rutas realizados por Manuel y la integración a `develop` efectuada por Diego. Historial del PR 47 ([https://github.com/five-smart-farm-creators/ichu-web-service/pull/47/commits](https://github.com/five-smart-farm-creators/ichu-web-service/pull/47/commits))*
+*Figura 6.36. Commits del PR 47 de la API central. GitHub muestra los ajustes de rutas realizados por Manuel y la integración a `develop` efectuada por Diego. Historial del PR 47 ([https://github.com/five-smart-farm-creators/ichu-web-service/pull/47/commits](https://github.com/five-smart-farm-creators/ichu-web-service/pull/47/commits))*
 
 ![Pull request 8 de la aplicación web con commits sobre cuentas, perfiles y acceso al hato](assets/images/collaboration/commits/sprint-2-commits-web-app.jpg)
 
-*Figura 6.35. Commits del PR 8 de la aplicación web. Los cambios de Flor incorporan la búsqueda de unidades por código de acceso, las traducciones y las vistas de cuenta y asesoría. Historial del PR 8 ([https://github.com/five-smart-farm-creators/ichu-web-app/pull/8/commits](https://github.com/five-smart-farm-creators/ichu-web-app/pull/8/commits))*
+*Figura 6.37. Commits del PR 8 de la aplicación web. Los cambios de Flor incorporan la búsqueda de unidades por código de acceso, las traducciones y las vistas de cuenta y asesoría. Historial del PR 8 ([https://github.com/five-smart-farm-creators/ichu-web-app/pull/8/commits](https://github.com/five-smart-farm-creators/ichu-web-app/pull/8/commits))*
 
 ![Pull request 22 de la aplicación móvil con commits de la vista de alertas del Edge](assets/images/collaboration/commits/sprint-2-commits-mobile-edge-alerts.jpg)
 
-*Figura 6.36. Commits del PR 22 de la aplicación móvil. El listado muestra el modelo y la lectura autorizada de alertas desarrollados por Manuel. Diego integró la rama en `develop`. Historial del PR 22 ([https://github.com/five-smart-farm-creators/ichu-mobile-app/pull/22/commits](https://github.com/five-smart-farm-creators/ichu-mobile-app/pull/22/commits))*
+*Figura 6.38. Commits del PR 22 de la aplicación móvil. El listado muestra el modelo y la lectura autorizada de alertas desarrollados por Manuel. Diego integró la rama en `develop`. Historial del PR 22 ([https://github.com/five-smart-farm-creators/ichu-mobile-app/pull/22/commits](https://github.com/five-smart-farm-creators/ichu-mobile-app/pull/22/commits))*
 
 ##### Interpretación de la colaboración
 
@@ -2097,7 +2109,7 @@ El informe sitúa el inicio del Sprint 3 el 15 de noviembre de 2026. El inventar
 
 ![Videollamada del Sprint Planning 3 en Discord con los integrantes del equipo](assets/images/collaboration/sprint-3-planning-meeting.png)
 
-*Figura 6.37. Videollamada del Sprint Planning 3 en Discord, el 2 de diciembre de 2026 a la 01:14 AM.*
+*Figura 6.39. Videollamada del Sprint Planning 3 en Discord, el 2 de diciembre de 2026 a la 01:14 AM.*
 
 #### 6.2.3.2. Aspect Leaders and Collaborators
 
@@ -2117,6 +2129,12 @@ La distribución se deriva de los commits de autoría de cada repositorio desde 
 #### 6.2.3.3. Sprint Backlog 3
 
 La primera tabla muestra el estado de las 19 historias que el Capítulo III asigna al Sprint 3, con la evidencia que lo respalda. La segunda reúne el trabajo técnico que el equipo incorporó al sprint.
+
+![Sprint 3 en Jira](assets/images/collaboration/jira-sprint-3-board.png)
+
+*Figura 6.40. Tablero del sprint activo ICHU Sprint 3 en Jira, con las historias en curso y terminadas y el avance de sus subtareas.*
+
+URL del Sprint 3 en Jira: [https://tinyurl.com/2pyp64yh](https://tinyurl.com/2pyp64yh)
 
 | Historia | Estado | Evidencia | Puntos |
 |---|---|---|---:|
@@ -2472,7 +2490,7 @@ Al revisar la Landing Page, Alberto identificó con rapidez qué ofrece ICHU y v
 
 [![Alberto Pérez durante la revisión del historial clínico en la aplicación web](assets/images/validation-interviews/alberto-perez.jpg)](https://tinyurl.com/validation-interviews-ichu)
 
-*Figura 6.38. Alberto Pérez durante la revisión de la aplicación web. El fotograma de 00:17:14 muestra la vista de historial clínico.*
+*Figura 6.41. Alberto Pérez durante la revisión de la aplicación web. El fotograma de 00:17:14 muestra la vista de historial clínico.*
 
 ##### Entrevista a Zahir Sánchez
 
@@ -2484,7 +2502,7 @@ Zahir identificó en la Landing Page el seguimiento individual mediante collares
 
 [![Zahir Sánchez revisa el panel Mi hato en la aplicación web](assets/images/validation-interviews/zahir-sanchez.jpg)](https://tinyurl.com/validation-interviews-ichu)
 
-*Figura 6.39. Zahir Sánchez durante la revisión del panel «Mi hato» después de ingresar a la aplicación. Fotograma de 00:26:42.*
+*Figura 6.42. Zahir Sánchez durante la revisión del panel «Mi hato» después de ingresar a la aplicación. Fotograma de 00:26:42.*
 
 ##### Entrevista a Jorge Chumpitaz
 
@@ -2496,7 +2514,7 @@ Durante la demostración, Jorge valoró el seguimiento de los animales por etapa
 
 [![Jorge Chumpitaz observa la vista Ubicación y cercas durante la demostración](assets/images/validation-interviews/jorge-chumpitaz.jpg)](https://tinyurl.com/validation-interviews-ichu)
 
-*Figura 6.40. Demostración de la vista «Ubicación y cercas» durante la entrevista a Jorge Chumpitaz. Fotograma de 00:32:54.*
+*Figura 6.43. Demostración de la vista «Ubicación y cercas» durante la entrevista a Jorge Chumpitaz. Fotograma de 00:32:54.*
 
 #### Segmento 2. Médicos veterinarios
 
@@ -2510,7 +2528,7 @@ En la demostración se buscó un animal por arete, se abrió su ficha y se mostr
 
 [![Formulario de intervención clínica mostrado durante la entrevista a Mia Acosta](assets/images/validation-interviews/mia-acosta.jpg)](https://tinyurl.com/validation-interviews-ichu)
 
-*Figura 6.41. Formulario de registro de una intervención clínica en la sesión con Mia Acosta. Fotograma de 00:03:55.*
+*Figura 6.44. Formulario de registro de una intervención clínica en la sesión con Mia Acosta. Fotograma de 00:03:55.*
 
 ##### Entrevista a Manuel Merino
 
@@ -2522,7 +2540,7 @@ La demostración recorrió la ficha del animal, el historial clínico y la consu
 
 [![Vista del historial clínico mostrada en la entrevista a Manuel Merino](assets/images/validation-interviews/manuel-merino.jpg)](https://tinyurl.com/validation-interviews-ichu)
 
-*Figura 6.42. Resumen de salud y línea de tiempo del historial clínico en la sesión con Manuel Merino. Fotograma de 00:10:44.*
+*Figura 6.45. Resumen de salud y línea de tiempo del historial clínico en la sesión con Manuel Merino. Fotograma de 00:10:44.*
 
 ### 6.3.3. Evaluaciones según heurísticas
 
@@ -2607,7 +2625,7 @@ Las siguientes tareas no están incluidas en esta versión de la evaluación:
   <img src="assets/images/implementation/mobile-heuristic-01-alert-uuid.png" alt="Vista móvil de una alerta que identifica al animal con un UUID" width="280">
 </p>
 
-<p align="center"><em>Figura 6.43. Vista móvil de alertas que identifica al animal mediante un UUID y no muestra el arete.</em></p>
+<p align="center"><em>Figura 6.46. Vista móvil de alertas que identifica al animal mediante un UUID y no muestra el arete.</em></p>
 
 ##### PROBLEMA #2: La lista no ayuda a priorizar alertas por gravedad
 
@@ -2621,7 +2639,7 @@ Las siguientes tareas no están incluidas en esta versión de la evaluación:
   <img src="assets/images/implementation/mobile-heuristic-02-alert-filters.png" alt="Vista móvil de los filtros de alertas disponibles" width="280">
 </p>
 
-<p align="center"><em>Figura 6.44. La vista expone un filtro por estado, sin un control visible para filtrar por severidad.</em></p>
+<p align="center"><em>Figura 6.47. La vista expone un filtro por estado, sin un control visible para filtrar por severidad.</em></p>
 
 ##### PROBLEMA #3: No hay una ruta de recuperación para registros rechazados o en conflicto
 
@@ -2635,7 +2653,7 @@ Las siguientes tareas no están incluidas en esta versión de la evaluación:
   <img src="assets/images/implementation/mobile-heuristic-03-field-conflict.png" alt="Vista móvil de un registro de campo en conflicto sin acción de resolución" width="280">
 </p>
 
-<p align="center"><em>Figura 6.45. Registro pendiente con conflicto y sin controles para corregirlo o resolverlo en esta vista.</em></p>
+<p align="center"><em>Figura 6.48. Registro pendiente con conflicto y sin controles para corregirlo o resolverlo en esta vista.</em></p>
 
 ##### PROBLEMA #4: La preparación offline requiere precargar animales uno por uno
 
@@ -2649,7 +2667,7 @@ Las siguientes tareas no están incluidas en esta versión de la evaluación:
   <img src="assets/images/implementation/mobile-heuristic-04-field-preload.png" alt="Vista móvil del formulario de campo que solicita un arete exacto" width="280">
 </p>
 
-<p align="center"><em>Figura 6.46. Formulario de campo con búsqueda por arete exacto.</em></p>
+<p align="center"><em>Figura 6.49. Formulario de campo con búsqueda por arete exacto.</em></p>
 
 ##### PROBLEMA #5: Los flujos de acceso dependen de UUID difíciles de reconocer
 
@@ -2663,7 +2681,7 @@ Las siguientes tareas no están incluidas en esta versión de la evaluación:
   <img src="assets/images/implementation/mobile-heuristic-05-access-uuid.png" alt="Vista móvil de la concesión de acceso mediante identificador de cuenta" width="280">
 </p>
 
-<p align="center"><em>Figura 6.47. Formulario de concesión directa que solicita el identificador de cuenta del veterinario.</em></p>
+<p align="center"><em>Figura 6.50. Formulario de concesión directa que solicita el identificador de cuenta del veterinario.</em></p>
 
 ##### PROBLEMA #6: La confirmación de revocación no identifica el acceso afectado
 
@@ -2677,7 +2695,7 @@ Las siguientes tareas no están incluidas en esta versión de la evaluación:
   <img src="assets/images/implementation/mobile-heuristic-06-revoke-confirmation.png" alt="Vista móvil del diálogo de confirmación al revocar un acceso" width="280">
 </p>
 
-<p align="center"><em>Figura 6.48. Diálogo de confirmación presente en la app, pero sin detalles del permiso que se revocará.</em></p>
+<p align="center"><em>Figura 6.51. Diálogo de confirmación presente en la app, pero sin detalles del permiso que se revocará.</em></p>
 
 ## 6.4. Video About-the-Product
 
@@ -2687,7 +2705,7 @@ El recorrido parte de la selección de la unidad productiva y avanza por los gru
 
 [![Fotograma del video About-the-Product en la vista Ubicación y cercas de la aplicación web](assets/images/about-the-product-video.png)](https://tinyurl.com/2yq4d4rg)
 
-*Figura 6.49. Fotograma del video About-the-Product en el minuto 01:18, en la vista Ubicación y cercas de la aplicación web.*
+*Figura 6.52. Fotograma del video About-the-Product en el minuto 01:18, en la vista Ubicación y cercas de la aplicación web.*
 
 | Dato | Valor |
 |---|---|
