@@ -184,7 +184,7 @@ Fuente: Product Backlog y alcance por iteración y roadmap, Capítulo III.
 
 ##### Tabla de control de estado del Sprint 1
 
-La tabla de control de estado descompone cada historia del Sprint 1 en tareas por producto, con su estimación en horas, el responsable según la distribución de líderes de la sección 6.2.1.2 y su estado. La estimación reparte dos horas por Story Point entre las tareas de cada historia.
+La tabla de control de estado descompone cada historia del Sprint 1 en tareas por producto, con su estimación en horas, el responsable según los líderes de la sección 6.2.1.2 y la autoría de los commits de cada producto, y su estado. La estimación reparte dos horas por Story Point entre las tareas de cada historia.
 
 | Story Id | Story Title | Task Id | Task Title | Task Description | Estimation (Hours) | Assigned To | Status |
 |---|---|---|---|---|---:|---|---|
@@ -419,7 +419,7 @@ Fuente: [Product Backlog](30-requirements-specification.md#33-product-backlog) y
 
 ##### Tabla de control de estado del Sprint 2
 
-La tabla de control de estado descompone cada historia del Sprint 2 en tareas por producto, con su estimación en horas, el responsable según la distribución de líderes de la sección 6.2.2.2 y su estado. La estimación reparte dos horas por Story Point entre las tareas de cada historia.
+La tabla de control de estado descompone cada historia del Sprint 2 en tareas por producto, con su estimación en horas, el responsable según los líderes de la sección 6.2.2.2 y la autoría de los commits de cada producto, y su estado. La estimación reparte dos horas por Story Point entre las tareas de cada historia.
 
 | Story Id | Story Title | Task Id | Task Title | Task Description | Estimation (Hours) | Assigned To | Status |
 |---|---|---|---|---|---:|---|---|
@@ -2156,7 +2156,7 @@ La primera tabla muestra el estado de las 19 historias que el Capítulo III asig
 
 ##### Tabla de control de estado del Sprint 3
 
-La tabla de control de estado descompone cada historia del Sprint 3 en tareas por producto, con su estimación en horas, el responsable según la distribución de líderes de la sección 6.2.3.2 y su estado. La estimación reparte dos horas por Story Point entre las tareas de cada historia.
+La tabla de control de estado descompone cada historia del Sprint 3 en tareas por producto, con su estimación en horas, el responsable según los líderes de la sección 6.2.3.2 y la autoría de los commits de cada producto, y su estado. La estimación reparte dos horas por Story Point entre las tareas de cada historia.
 
 | Story Id | Story Title | Task Id | Task Title | Task Description | Estimation (Hours) | Assigned To | Status |
 |---|---|---|---|---|---:|---|---|
