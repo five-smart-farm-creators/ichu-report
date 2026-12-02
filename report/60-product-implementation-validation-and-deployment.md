@@ -2124,10 +2124,12 @@ La tabla reúne rutas de la API central que ya respaldaban historias del Sprint 
 
 | Producto | Despliegue del Sprint 3 |
 |---|---|
-| Firmware del collar y del panel | Versiones `v0.2.0` publicadas el 25 de noviembre de 2026, con la release de GitHub y la simulación de Wokwi. |
-| Aplicación móvil | Versión `v0.2.0` publicada el 25 de noviembre de 2026. El flujo `Test builds` (PR #28) genera un APK de release para Android y un IPA sin firmar para iOS, configurados contra la API de producción. |
-| Edge API | Cambio de autenticación integrado en `develop` el 24 de noviembre de 2026 (PR #17). |
-| API central, aplicación web y Landing Page | Sin cambios de despliegue en el sprint; siguen publicadas en Render, Firebase Hosting y GitHub Pages (6.2.2.8). |
+| Firmware del collar y del panel | Versiones `v0.2.0` publicadas en GitHub el 25 de noviembre de 2026. El cambio de suspensión del collar sigue en revisión. [Collar v0.2.0](https://github.com/five-smart-farm-creators/ichu-cattle-band-embedded-app/tree/v0.2.0) · [Panel v0.2.0](https://github.com/five-smart-farm-creators/ichu-alert-panel-embedded-app/tree/v0.2.0) |
+| Aplicación móvil | Versión `v0.2.0` publicada en GitHub el 25 de noviembre de 2026. El flujo `Test builds` generó un APK de release y un IPA sin firmar configurados contra la API de producción. Queda por acreditar la distribución en Firebase App Distribution y la instalación en dispositivos físicos. [Versión v0.2.0](https://github.com/five-smart-farm-creators/ichu-mobile-app/tree/v0.2.0) · [Ejecución de Test builds](https://github.com/five-smart-farm-creators/ichu-mobile-app/actions/runs/45710023437) |
+| Edge API | La actualización de autenticación se integró en `develop`. La recepción y sincronización de lecturas del abrevadero siguen en revisión. [PR #17](https://github.com/five-smart-farm-creators/ichu-edge-service/pull/17) · [PR #18](https://github.com/five-smart-farm-creators/ichu-edge-service/pull/18) |
+| Controlador del abrevadero | El control local está en la rama `main` y cuenta con simulación. El envío de lecturas al Edge sigue en revisión. [Rama principal del firmware](https://github.com/five-smart-farm-creators/ichu-water-temperature-controller-embedded-app/tree/773937cb6) · [PR #3](https://github.com/five-smart-farm-creators/ichu-water-temperature-controller-embedded-app/pull/3) |
+| API central y aplicación web | Los despliegues de referencia están documentados en 6.2.2.8. La publicación de los cambios que siguen en revisión queda por acreditar. |
+| Landing Page | La versión `v0.1.3` se integró en `main` y actualiza el enlace principal hacia la aplicación web. [PR #23 de la Landing Page](https://github.com/five-smart-farm-creators/ichu-website/pull/23) · [Sitio publicado](https://five-smart-farm-creators.github.io/ichu-website/) |
 
 #### 6.2.3.9. Team Collaboration Insights during Sprint
 
