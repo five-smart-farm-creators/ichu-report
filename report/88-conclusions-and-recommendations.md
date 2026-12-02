@@ -74,7 +74,7 @@ En TB1, el Capítulo VI documentó la configuración, las interfaces y los despl
 
 El video presenta la startup, el problema investigado, los artefactos de requisitos y diseño, la organización del trabajo colaborativo y las conclusiones del equipo.
 
-El video reúne las intervenciones de los cinco integrantes del equipo: Arrieta Quispe, Alison Jimena; Avalos Cordova, Diego Andres; Awad Vargas, Giorgio Marzouk; Contreras Leon, Flor de María; y Sanchez Arenas, Manuel Angel. Cada integrante presenta su participación en el proyecto y lo que aprendió durante el ciclo.
+En el video, los cinco integrantes del equipo cuentan su experiencia en el proyecto: Arrieta Quispe, Alison Jimena; Avalos Cordova, Diego Andres; Awad Vargas, Giorgio Marzouk; Contreras Leon, Flor de María; y Sanchez Arenas, Manuel Angel. Cada uno explica cómo participó, qué aportó y qué aprendió durante el ciclo. Los líderes de cada aspecto presentan sus aportes según la distribución de las secciones 6.2.2.2 y 6.2.3.2: Contreras Leon, Flor de María, en las aplicaciones embebidas del collar y del panel, el Edge Service, los servicios web, las aplicaciones web y móvil y el informe; Arrieta Quispe, Alison Jimena, en el controlador del abrevadero; Avalos Cordova, Diego Andres, en la Landing Page y en la aplicación móvil del Sprint 2; Sanchez Arenas, Manuel Angel, en el informe del Sprint 2; y Awad Vargas, Giorgio Marzouk, en el sitio web del Sprint 2 y en la evidencia del Sprint 3.
 
 [![Fotograma del video About-the-Team con la intervención de un integrante del equipo](assets/images/about-the-team-video.png)](https://upcedupe-my.sharepoint.com/:v:/g/personal/u201817507_upc_edu_pe/IQBphDL5tNmxSabR7A4wk-jCAaxilrPjizPlFyQg9BBAXrQ?e=tsmlfo)
 
