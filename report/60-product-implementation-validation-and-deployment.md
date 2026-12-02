@@ -2482,4 +2482,18 @@ Las siguientes tareas no están incluidas en esta versión de la evaluación:
 
 ## 6.4. Video About-the-Product
 
-Ver video del producto en SharePoint ([https://tinyurl.com/2yq4d4rg](https://tinyurl.com/2yq4d4rg))
+El video About-the-Product está dirigido a los visitantes de la Landing Page que quieren conocer ICHU y a los ganaderos que usarán la aplicación web. Funciona como una guía de uso: recorre la aplicación web con la cuenta de un administrador ganadero y muestra cómo ICHU reúne en un solo lugar la información del hato que hoy se lleva en cuadernos y hojas de cálculo.
+
+El recorrido parte de la selección de la unidad productiva y avanza por los grupos del menú lateral. En **Hato** se consultan el resumen del hato, los animales, su ubicación en el mapa con las zonas de pastoreo y los dispositivos IoT. En **Salud** se revisan el monitoreo de los collares, las alertas, el historial clínico y la planificación sanitaria. En **Producción** se registran la reproducción y la nutrición, y se obtienen los reportes. Así, el video muestra el problema que resuelve el producto: el ganadero detecta a tiempo un animal en riesgo, sabe dónde está y deja registro de cada atención sin depender de la observación visual ni de los registros en papel.
+
+[![Fotograma del video About-the-Product en la vista Ubicación y cercas de la aplicación web](assets/images/about-the-product-video.png)](https://upcedupe-my.sharepoint.com/:v:/g/personal/u201817507_upc_edu_pe/IQBxp7IEcc1kQYr2_OdxZOmHAbZvWya8COqut6sGwaj0aKI?e=4If3qI)
+
+*Figura 6.48. Fotograma del video About-the-Product en el minuto 01:18, en la vista Ubicación y cercas de la aplicación web.*
+
+| Dato | Valor |
+|---|---|
+| Duración | 03:30 |
+| Publicación | 15 de noviembre de 2026, en Microsoft Stream (SharePoint de la UPC) |
+| Video en Microsoft Stream | [Ver video About-the-Product](https://upcedupe-my.sharepoint.com/:v:/g/personal/u201817507_upc_edu_pe/IQBxp7IEcc1kQYr2_OdxZOmHAbZvWya8COqut6sGwaj0aKI?e=4If3qI) |
+| Versión en YouTube para la Landing Page | <em>Pendiente: lo registra el equipo.</em> |
+| Testimonio de un participante de las entrevistas de validación | <em>Pendiente: el enunciado pide al menos un testimonio positivo; lo incorpora el equipo.</em> |
