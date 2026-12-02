@@ -2020,6 +2020,11 @@ La primera tabla muestra el estado de las 19 historias que el Capítulo III asig
 | TS-04 | Aceptar la clave del collar en la cabecera `Authorization: ApiKey` | Hecha | PR #17 de `ichu-edge-service` |
 | US-16 | Mostrar notificaciones locales de las alertas nuevas con la aplicación móvil en primer plano | Publicada en `v0.2.0` | [PR #25 de la aplicación móvil](https://github.com/five-smart-farm-creators/ichu-mobile-app/pull/25) |
 | — | Compilar un APK de release y un IPA sin firmar configurados contra producción | Integrada en `develop` | [PR #28 de la aplicación móvil](https://github.com/five-smart-farm-creators/ichu-mobile-app/pull/28) · [Ejecución de Test builds](https://github.com/five-smart-farm-creators/ichu-mobile-app/actions/runs/45710023437) |
+| US-29 | Contar las preñeces confirmadas por diagnóstico en el dashboard | En revisión | [PR #57 de la API](https://github.com/five-smart-farm-creators/ichu-web-service/pull/57) |
+| — | Mostrar dos paneles en tabletas de la aplicación móvil | En revisión | [PR #29 de la aplicación móvil](https://github.com/five-smart-farm-creators/ichu-mobile-app/pull/29) |
+| TS-01 | Mapa de pines del ESP32 clásico para el prototipo físico del collar | En revisión | [PR #15 del collar](https://github.com/five-smart-farm-creators/ichu-cattle-band-embedded-app/pull/15) |
+| TS-01 | Iniciar el contador de arranques con un valor aleatorio tras un flasheo nuevo, para no repetir identificadores de evento | En revisión | [PR #16 del collar](https://github.com/five-smart-farm-creators/ichu-cattle-band-embedded-app/pull/16) |
+| TS-21 | Soportar el LCD paralelo del prototipo físico del panel | En revisión | [PR #12 del panel](https://github.com/five-smart-farm-creators/ichu-alert-panel-embedded-app/pull/12) |
 | — | Corregir el informe para la entrega final | En revisión | [PR #57 del informe](https://github.com/five-smart-farm-creators/ichu-report/pull/57) |
 
 #### 6.2.3.4. Development Evidence for Sprint Review
