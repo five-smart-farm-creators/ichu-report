@@ -1974,11 +1974,18 @@ El informe sitúa el inicio del Sprint 3 el 15 de noviembre de 2026. El inventar
 
 #### 6.2.3.2. Aspect Leaders and Collaborators
 
+La distribución se deriva de los commits de autoría de cada repositorio desde el 15 de noviembre de 2026, en todas sus ramas y sin commits de fusión. El líder es el integrante con más commits; los colaboradores son los demás autores del periodo. Entre paréntesis figura la cantidad de commits.
+
 | Aspecto | Líder | Colaboradores |
 |---|---|---|
-| Embedded Applications y Edge | Contreras Leon, Flor de María | <em>Pendiente: lo registra el equipo.</em> |
-| Mobile Application | <em>Pendiente: lo registra el equipo.</em> | <em>Pendiente: lo registra el equipo.</em> |
-| Project Report | Contreras Leon, Flor de María | <em>Pendiente: lo registra el equipo.</em> |
+| Embedded Applications: collar y panel de alertas | Contreras Leon, Flor de María (20) | — |
+| Embedded Application: controlador del abrevadero | Arrieta Quispe, Alison Jimena (55) | Contreras Leon, Flor de María (4) |
+| Edge Service | Contreras Leon, Flor de María (10) | — |
+| Web Services | Contreras Leon, Flor de María (14) | — |
+| Web Application | Contreras Leon, Flor de María (14) | — |
+| Mobile Application | Contreras Leon, Flor de María (17) | — |
+| Landing Page | Avalos Cordova, Diego Andres (4) | Arrieta Quispe, Alison Jimena (2) |
+| Project Report | Contreras Leon, Flor de María (33) | Awad Vargas, Giorgio Marzouk (7) |
 
 #### 6.2.3.3. Sprint Backlog 3
 
