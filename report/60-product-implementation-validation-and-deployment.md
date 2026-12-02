@@ -2077,7 +2077,7 @@ La versión `v0.2.0` de la aplicación móvil incluye pruebas de widgets y de un
 
 #### 6.2.3.6. Execution Evidence for Sprint Review
 
-Las pantallas de la aplicación móvil del Sprint 3 se presentan como mockups en la sección 5.4.3; son capturas de la aplicación real generadas desde sus pruebas de widgets. La aplicación móvil consulta las alertas sincronizadas cada 30 s y muestra una notificación local del sistema operativo por cada alerta nueva, en Android y en iOS.
+Las capturas generadas desde las pruebas de widgets de la aplicación móvil se presentan en la sección 5.4.3. En Android e iOS, con la aplicación en primer plano, el cliente consulta cada 30 s las alertas pendientes sincronizadas con la API y emite una notificación local por alerta nueva. [PR #25 de la aplicación móvil](https://github.com/five-smart-farm-creators/ichu-mobile-app/pull/25)
 
 **Guías de uso de las aplicaciones.** Al cierre del Sprint 3, el uso de las dos aplicaciones queda documentado paso a paso con capturas de las versiones publicadas:
 
