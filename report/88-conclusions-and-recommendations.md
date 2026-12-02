@@ -74,15 +74,13 @@ En TB1, el Capítulo VI documentó la configuración, las interfaces y los despl
 
 El video presenta la startup, el problema investigado, los artefactos de requisitos y diseño, la organización del trabajo colaborativo y las conclusiones del equipo.
 
-Ver video About-the-Team en SharePoint ([https://tinyurl.com/26wk6eve](https://tinyurl.com/26wk6eve))
+El video reúne las intervenciones de los cinco integrantes del equipo: Arrieta Quispe, Alison Jimena; Avalos Cordova, Diego Andres; Awad Vargas, Giorgio Marzouk; Contreras Leon, Flor de María; y Sanchez Arenas, Manuel Angel. Cada integrante presenta su participación en el proyecto y lo que aprendió durante el ciclo.
 
-### Pauta de secuencias
+[![Fotograma del video About-the-Team con la intervención de un integrante del equipo](assets/images/about-the-team-video.png)](https://upcedupe-my.sharepoint.com/:v:/g/personal/u201817507_upc_edu_pe/IQBphDL5tNmxSabR7A4wk-jCAaxilrPjizPlFyQg9BBAXrQ?e=tsmlfo)
 
-| Secuencia | Inicio sugerido | Contenido |
-|---|---:|---|
-| Presentación del equipo | 00:00:00 | Startup, producto ICHU, integrantes y roles |
-| Proceso de investigación | 00:01:00 | Entrevistas, cuestionarios, Needfinding y hallazgos |
-| Requisitos y diseño | 00:03:00 | User Stories, Impact Mapping, Bounded Contexts y arquitectura |
-| Trabajo colaborativo | 00:05:00 | GitFlow, revisión de artefactos y organización del repositorio |
-| Testimonios individuales | 00:07:00 | Actividades, Student Outcome y competencias de cada integrante |
-| Cierre y próximos pasos | 00:13:00 | Roadmap, validaciones y aprendizajes del equipo |
+*Fotograma del video About-the-Team en el minuto 02:07.*
+
+| Dato | Valor |
+|---|---|
+| Duración | 05:14 |
+| Video en Microsoft Stream | Ver video About-the-Team ([https://upcedupe-my.sharepoint.com/:v:/g/personal/u201817507_upc_edu_pe/IQBphDL5tNmxSabR7A4wk-jCAaxilrPjizPlFyQg9BBAXrQ?e=tsmlfo](https://upcedupe-my.sharepoint.com/:v:/g/personal/u201817507_upc_edu_pe/IQBphDL5tNmxSabR7A4wk-jCAaxilrPjizPlFyQg9BBAXrQ?e=tsmlfo)) |
