@@ -1344,7 +1344,11 @@ Con esta estructura, cada entrevista comienza con el perfil del participante, co
 
 ### 6.3.2. Registro de Entrevistas
 
-El registro de validación incluye cinco participantes: tres ganaderos y dos médicos veterinarios. Las sesiones documentan apreciaciones sobre la Landing Page y tareas de la aplicación web; no hay evidencia de que se hayan ejecutado las tareas móviles planteadas en 6.3.1. Por ello, el video no acredita validación de la aplicación nativa. Además, el segmento de veterinarios cuenta con dos participantes, por debajo del mínimo de tres indicado en la guía; se requiere una sesión real adicional, sin sustituirla por una simulación. El video consolidado dura **00:41:31**. Las marcas de inicio y las duraciones corresponden a los cortes del video, expresados al segundo. [Ver video consolidado en Clipchamp](https://tinyurl.com/validation-interviews-ichu)
+El registro de validación reúne a tres ganaderos y dos médicos veterinarios. Las sesiones de Claudia Sifuentes y Alex Avila, realizadas el 3 de diciembre de 2026, incluyen preguntas de perfil, revisión de la Landing Page, consulta del monitoreo y del registro clínico en la aplicación web, y apreciaciones sobre el flujo de asesorías de la aplicación Android. La entrevistadora guía la navegación y los participantes explican cómo utilizarían la información y qué mejorarían. Durante la explicación del flujo móvil, la pantalla compartida continúa mostrando la aplicación web.
+
+Cada ficha incluye los datos declarados por el participante, una captura representativa, el inicio, la duración y un resumen de sus apreciaciones. En las dos sesiones nuevas, **0:00** corresponde al inicio de cada grabación individual. Sus duraciones se obtuvieron de los archivos MP4 y se redondearon al segundo. Las marcas de los tres ganaderos se conservan respecto del video enlazado en sus fichas.
+
+El segmento de médicos veterinarios cuenta con dos entrevistas; el statement requiere entre tres y cinco por segmento. Para la entrega audiovisual, su Anexo C establece un único video MP4 de validación en Microsoft Stream/Clipchamp y señala considerar una edición de tres a cinco minutos por entrevista, con títulos que identifiquen al participante, su segmento y la fecha.
 
 #### Segmento 1. Medianos y grandes ganaderos
 
@@ -1386,33 +1390,61 @@ Durante la demostración, Jorge valoró el seguimiento de los animales por etapa
 
 #### Segmento 2. Médicos veterinarios
 
-##### Entrevista a Mia Acosta
+##### Entrevista a Claudia Sifuentes
 
-| Edad | Distrito de residencia | Inicio en el video | Duración |
+**Fecha de la entrevista:** 3 de diciembre de 2026.
+
+**Segmento objetivo:** Médicos veterinarios.
+
+| Edad | Distrito de residencia | Inicio en el video | Duración de la grabación |
 |---|---|---|---|
-| 26 años | Cuñumbuqui | 00:00:00 | 00:07:13 |
+| 34 años | Pachacámac, Lima | 0:00 | 00:08:41 |
 
-En la demostración se buscó un animal por arete, se abrió su ficha y se mostró cómo registrar una intervención clínica. Ante el caso de una vaca decaída, Mia indicó que primero compararía la temperatura con los días anteriores y después revisaría la actividad y la rumia. Para la siguiente visita, le sería útil recuperar qué se administró, en qué dosis y cuándo. Propuso un campo para programar el próximo control.
+**Link de entrevista completa:** ___
 
-[![Formulario de intervención clínica mostrado durante la entrevista a Mia Acosta](assets/images/validation-interviews/mia-acosta.jpg)](https://tinyurl.com/validation-interviews-ichu)
+Claudia indicó que lleva seis años ejerciendo y asesora cinco fundos de ganado bovino, donde realiza atenciones clínicas y controles de seguimiento. Utiliza un celular Android y el navegador Chrome. Lleva un cuaderno de campo y organiza los controles de cada fundo en Excel.
 
-*Figura 6.27. Formulario de registro de una intervención clínica en la sesión con Mia Acosta. Fotograma de 00:03:55.*
+Al revisar la Landing Page, identificó la consulta del historial de la vaca y el seguimiento entre visitas como apoyos para su trabajo y para compartir información con el ganadero. Para registrarse, señaló la ruta «Ir a la aplicación web» y «Crear una cuenta» en la pantalla de acceso.
 
-##### Entrevista a Manuel Merino
+En la aplicación web se recorrieron la ficha de AR-012 y el monitoreo de los últimos siete días. Claudia explicó que compararía temperatura, actividad y rumia, y que preguntaría al ganadero por el apetito y otros cambios observados. Para confiar en la información, revisaría las fechas y la continuidad de las lecturas. Ante la ausencia de mediciones en pantalla, señaló que necesitaría datos de varios días para comparar la evolución del animal. También se mostraron el registro de una intervención clínica con datos de ensayo y el registro de su periodo de retiro. Para continuar un caso atendido por otro colega, consideró importante conocer qué se aplicó, cuándo y hasta qué fecha se indicó el retiro. Propuso agregar una indicación clara para el próximo control.
 
-| Edad | Distrito de residencia | Inicio en el video | Duración |
+En el bloque móvil se explicó la búsqueda del fundo mediante un código, el motivo de la solicitud y la consulta del historial de asesorías. Claudia identificó el mensaje de recepción y el estado «Pendiente» como señales de envío; interpretó «Concedida» como autorización y señaló que comprobaría el alcance y el vencimiento del permiso. Para confirmar la aceptación, verificaría nuevamente la sesión, elegiría el fundo autorizado y consultaría su historial de asesorías.
+
+En su valoración final destacó relacionar el historial con el seguimiento entre visitas y sugirió hacer más visible la observación más reciente del animal. Recomendaría ICHU si mantiene los datos actualizados y facilita la gestión del acceso veterinario, comenzando por probarlo en uno de los fundos que asesora. Autorizó el uso de su opinión en el video del producto.
+
+![Claudia Sifuentes durante la revisión de los periodos de retiro de AR-012 en la aplicación web](assets/images/validation-interviews/claudia-sifuentes.jpg)
+
+*Figura 6.27. Claudia Sifuentes durante la revisión de los periodos de retiro en ICHU. Fotograma de 00:07:30 de la grabación individual video1130779209.mp4.*
+
+##### Entrevista a Alex Avila
+
+**Fecha de la entrevista:** 3 de diciembre de 2026.
+
+**Segmento objetivo:** Médicos veterinarios.
+
+| Edad | Distrito de residencia | Inicio en el video | Duración de la grabación |
 |---|---|---|---|
-| 32 años | Ayaviri | 00:07:13 | 00:06:18 |
+| 29 años | Lurín, Lima | 0:00 | 00:08:21 |
 
-La demostración recorrió la ficha del animal, el historial clínico y la consulta del monitoreo por periodo para preparar una visita de seguimiento. Manuel señaló que, si otro profesional había atendido al animal, quisiera saber qué encontró, cuándo lo registró y qué dejó indicado para el siguiente control. Ante una caída hipotética de actividad, preguntaría al ganadero desde cuándo ocurre, si cambió el apetito y qué otros signos observó. Sugirió facilitar el acceso a la observación más reciente al abrir la ficha.
+**Link de entrevista completa:** ___
 
-[![Vista del historial clínico mostrada en la entrevista a Manuel Merino](assets/images/validation-interviews/manuel-merino.jpg)](https://tinyurl.com/validation-interviews-ichu)
+Alex indicó que lleva seis años ejerciendo y asesora cuatro fundos de ganado bovino lechero, donde realiza atenciones clínicas y controles sanitarios. Utiliza Android y Chrome. Registra las atenciones en un cuaderno y después traslada parte de la información a Excel.
 
-*Figura 6.28. Resumen de salud y línea de tiempo del historial clínico en la sesión con Manuel Merino. Fotograma de 00:10:44.*
+Al revisar la Landing Page, identificó como propuesta reunir el historial de cada vaca y consultar los datos del collar para preparar las visitas y dar seguimiento a las atenciones. Para registrarse, indicó que entraría por «Ir a la aplicación web» y buscaría «Crear una cuenta» en la pantalla de acceso.
+
+Durante el recorrido de la aplicación web se consultaron la ficha de AR-012, el monitoreo y el formulario de periodos de retiro. Alex explicó que compararía la temperatura con la actividad y la rumia, y que revisaría al animal durante la visita. Para confiar en los datos, necesitaría conocer su fecha de captura y comprobar que estén completos. Frente a la ausencia de lecturas, solicitó mediciones de varios días y sus fechas para comparar los cambios del animal. En la revisión del registro clínico y del retiro, valoró identificar producto, dosis y fechas, y propuso agregar la vía de administración y el lote del producto.
+
+En el bloque de Android se explicó el acceso a «Asesorías veterinarias», la búsqueda de una unidad productiva con su código, el ingreso del motivo y la consulta del estado de la asesoría. Alex reconoció el mensaje de recepción y el estado «Pendiente» como confirmación del envío. Explicó que «Concedida» indica la autorización del ganadero y que revisaría el alcance y la fecha de vencimiento. Para comprobar la aceptación, actualizaría la sesión, revisaría las unidades autorizadas y verificaría los permisos de la asesoría.
+
+Al cierre, destacó reunir la información de la vaca y sus atenciones, y propuso mejorar la visibilidad del estado de las solicitudes. Consideraría recomendar ICHU si mantiene los datos actualizados y facilita el trabajo en campo, después de probarlo en un fundo antes de extender la recomendación a sus demás clientes.
+
+![Alex Avila durante la revisión del formulario de periodos de retiro de AR-012](assets/images/validation-interviews/alex-avila.jpg)
+
+*Figura 6.28. Alex Avila durante la revisión del formulario de periodos de retiro y su vínculo con una intervención clínica. Fotograma de 00:04:30 de la grabación individual video2259381573.mp4.*
 
 ### 6.3.3. Evaluaciones según heurísticas
 
-En esta sección se evalúa preliminarmente la experiencia de usuario, considerando usabilidad, arquitectura de información y diseño inclusivo. La inspección de los seis hallazgos se basa en el código móvil y los contratos del servicio web. Las seis capturas corresponden a vistas de la aplicación Flutter ejecutadas en un AVD Android 17 (API 37, x86_64) y documentan los estados analizados. La inspección permite evaluar la interfaz frente a los flujos y contratos; no constituye una verificación de autenticación Firebase, integración de servicios en producción ni observación de participantes. No se realizaron entrevistas para esta inspección y el video de 6.3.2 no cubre tareas móviles. Las severidades son provisionales y requieren contraste en recorridos autorizados con personas usuarias.
+En esta sección se evalúa preliminarmente la experiencia de usuario, considerando usabilidad, arquitectura de información y diseño inclusivo. La inspección de los seis hallazgos se basa en el código móvil y los contratos del servicio web. Las seis capturas corresponden a vistas de la aplicación Flutter ejecutadas en un AVD Android 17 (API 37, x86_64) y documentan los estados analizados. La inspección permite evaluar la interfaz frente a los flujos y contratos; no constituye una verificación de autenticación Firebase, integración de servicios en producción ni observación de participantes. Los hallazgos proceden de esa inspección técnica. Las entrevistas de Claudia Sifuentes y Alex Avila, registradas en 6.3.2, recogen apreciaciones sobre el flujo de asesorías móviles mediante una explicación guiada mientras se comparte la aplicación web. Las severidades son provisionales y requieren contraste en recorridos autorizados con personas usuarias.
 
 #### ESCALA DE SEVERIDAD:
 
