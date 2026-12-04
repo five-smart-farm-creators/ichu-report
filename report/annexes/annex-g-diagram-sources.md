@@ -1,7 +1,7 @@
 ## Anexo G. Fuentes de diagramas y artefactos versionados
 
 **C4 Model — Workspace Structurizr DSL**<br>
-Abrir fuente C4 en GitHub ([https://tinyurl.com/29rgrr9o](https://tinyurl.com/29rgrr9o))
+Abrir fuente C4 en GitHub ([https://tinyurl.com/2y49bbe9](https://tinyurl.com/2y49bbe9))
 
 **C4 Model — imágenes exportadas**<br>
 System Landscape, Context, Container, Deployment y Components.<br>
@@ -24,3 +24,5 @@ Collar y panel de alertas; ilustraciones generadas con Gemini.<br>
 `report/assets/images/iot/`
 
 Las capturas y fuentes locales indicadas en este anexo están versionadas en el repositorio. Los enlaces de Figma, Miro, UXPressia, Drive y SharePoint llevan a los espacios externos donde se elaboran o almacenan artefactos editables.
+
+<div style="break-after: page; page-break-after: always;"></div>
