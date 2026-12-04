@@ -152,9 +152,9 @@ Para la entrega final, las correcciones del informe se organizaron por capítulo
 
 | Integrante | Commits de autoría del PR #57 | Aporte |
 |---|---:|---|
-| Contreras Leon, Flor de María (`FlorDeMa`) | 33 | Alineación de los capítulos I a VI, regeneración de diagramas, diseño móvil, Sprint 3, conclusiones, registro de versiones, guías de uso y documentación del abrevadero. |
+| Contreras Leon, Flor de María (`FlorDeMa`) | 64 | Alineación de los capítulos I a VI, regeneración de diagramas, diseño móvil, Sprint 3, conclusiones, registro de versiones, guías de uso y documentación del abrevadero. |
 
-El recuento usa los commits del PR #57 ([https://github.com/five-smart-farm-creators/ichu-report/pull/57/commits](https://github.com/five-smart-farm-creators/ichu-report/pull/57/commits)) hasta el 1 de diciembre de 2026 y excluye los commits de fusión. La sección registra la actividad atribuible a esa rama.
+El recuento usa los commits del PR #57 ([https://github.com/five-smart-farm-creators/ichu-report/pull/57/commits](https://github.com/five-smart-farm-creators/ichu-report/pull/57/commits)) hasta el 4 de diciembre de 2026 y excluye los commits de fusión. La sección registra la actividad atribuible a esa rama.
 
 Gráfico de colaboradores del repositorio ([https://github.com/five-smart-farm-creators/ichu-report/graphs/contributors](https://github.com/five-smart-farm-creators/ichu-report/graphs/contributors))
 

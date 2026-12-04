@@ -2487,24 +2487,27 @@ La tabla reúne rutas de la API central que ya respaldaban historias del Sprint 
 
 #### 6.2.3.9. Team Collaboration Insights during Sprint
 
-Commits de autoría por repositorio desde el 15 de noviembre de 2026, sin contar los commits de fusión.
+Commits de autoría por repositorio desde el 16 de noviembre de 2026, el día siguiente a la entrega AV2, hasta el 4 de diciembre de 2026, sin contar los commits de fusión. En el informe se cuentan las ramas `develop` y `feature/tb2-report-corrections`; en los demás repositorios, la rama `develop`.
 
 | Repositorio | Integrante | Commits |
 |---|---|---:|
-| `ichu-alert-panel-embedded-app` | Contreras Leon, Flor de María | 2 |
-| `ichu-cattle-band-embedded-app` | Contreras Leon, Flor de María | 4 |
-| `ichu-edge-service` | Contreras Leon, Flor de María | 1 |
-| `ichu-mobile-app` | Contreras Leon, Flor de María | 7 |
-| `ichu-report`, commits del PR #57 | Contreras Leon, Flor de María (`FlorDeMa`) | 33 |
+| `ichu-report` | Contreras Leon, Flor de María (`FlorDeMa`) | 64 |
 | `ichu-report` | Awad Vargas, Giorgio Marzouk (`GiorgioAwad`) | 8 |
 | `ichu-report` | Arrieta Quispe, Alison Jimena | 1 |
+| `ichu-website` | Avalos Cordova, Diego Andres (`diegodev-22`) | 3 |
+| `ichu-website` | Contreras Leon, Flor de María | 2 |
+| `ichu-web-app` | Contreras Leon, Flor de María | 15 |
+| `ichu-web-service` | Contreras Leon, Flor de María | 15 |
+| `ichu-mobile-app` | Contreras Leon, Flor de María | 19 |
+| `ichu-edge-service` | Contreras Leon, Flor de María | 11 |
+| `ichu-cattle-band-embedded-app` | Contreras Leon, Flor de María | 20 |
+| `ichu-alert-panel-embedded-app` | Contreras Leon, Flor de María | 6 |
 | `ichu-water-temperature-controller-embedded-app` | Arrieta Quispe, Alison Jimena | 55 |
+| `ichu-water-temperature-controller-embedded-app` | Contreras Leon, Flor de María | 4 |
 
-Los 33 commits de autoría contabilizados para el informe pertenecen al PR #57 ([https://github.com/five-smart-farm-creators/ichu-report/pull/57/commits](https://github.com/five-smart-farm-creators/ichu-report/pull/57/commits)), con corte al 1 de diciembre de 2026.
+Los commits de Flor Contreras en el informe pertenecen al PR #57 ([https://github.com/five-smart-farm-creators/ichu-report/pull/57/commits](https://github.com/five-smart-farm-creators/ichu-report/pull/57/commits)). Los 8 commits de Giorgio Awad en el informe corresponden a la evidencia del Sprint 3, integrada en el PR #57, y a la tercera entrevista veterinaria del PR #59 ([https://github.com/five-smart-farm-creators/ichu-report/pull/59](https://github.com/five-smart-farm-creators/ichu-report/pull/59)). El commit de Alison Arrieta en el informe actualiza las entrevistas de validación (PR #58), y sus 55 commits del controlador del abrevadero se registraron entre el 25 y el 27 de noviembre de 2026. Los 3 commits de Diego Avalos en la Landing Page incorporan el video About-the-Team desde YouTube.
 
-Las filas de Giorgio Awad y Alison Arrieta tienen corte al 3 de diciembre de 2026. Los 8 commits de Giorgio en el informe corresponden a la evidencia del Sprint 3, integrada en el PR #57, y a la tercera entrevista veterinaria del PR #59 ([https://github.com/five-smart-farm-creators/ichu-report/pull/59](https://github.com/five-smart-farm-creators/ichu-report/pull/59)). El commit de Alison en el informe actualiza las entrevistas de validación (PR #58), y sus 55 commits del controlador del abrevadero se registraron entre el 25 y el 27 de noviembre de 2026.
-
-Capturas de GitHub Insights (Contributors) de cada repositorio, con el periodo del Sprint 3 (15 de noviembre al 6 de diciembre de 2026). GitHub cuenta los commits que llegaron a `main`, sin los commits de merge, y agrupa las semanas desde el 14 de noviembre. En el informe, los commits del Sprint 3 aún están en el PR #57 y no figuran en su gráfica hasta que se fusione con `main`.
+Capturas de GitHub Insights (Contributors) de cada repositorio, con el periodo del Sprint 3 (15 de noviembre al 6 de diciembre de 2026). GitHub cuenta los commits que llegaron a `main`, sin los commits de merge, y agrupa las semanas desde el 14 de noviembre. La captura del informe se tomó después de fusionar el PR #57 con `main`.
 
 <p align="center">
   <img src="assets/images/collaboration/insights-sprint-3/ichu-report.png" alt="GitHub Insights Contributors del repositorio ichu-report durante el Sprint 3" width="640">
