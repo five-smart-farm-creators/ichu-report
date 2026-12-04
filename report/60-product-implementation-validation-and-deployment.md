@@ -1344,11 +1344,11 @@ Con esta estructura, cada entrevista comienza con el perfil del participante, co
 
 ### 6.3.2. Registro de Entrevistas
 
-El registro de validación reúne a tres ganaderos y dos médicos veterinarios. Las sesiones de Claudia Sifuentes y Alex Avila, realizadas el 3 de diciembre de 2026, incluyen preguntas de perfil, revisión de la Landing Page, consulta del monitoreo y del registro clínico en la aplicación web, y apreciaciones sobre el flujo de asesorías de la aplicación Android. La entrevistadora guía la navegación y los participantes explican cómo utilizarían la información y qué mejorarían. Durante la explicación del flujo móvil, la pantalla compartida continúa mostrando la aplicación web.
+El registro de validación reúne a tres ganaderos y tres médicos veterinarios. Las sesiones con Claudia Sifuentes, Alex Avila y Franz Toledo se realizaron el 3 de diciembre de 2026. Incluyeron preguntas de perfil, una revisión guiada de la Landing Page y de la aplicación web, y comentarios sobre el flujo de asesorías en Android. Durante la explicación del flujo móvil, la pantalla compartida continuó mostrando la aplicación web.
 
-Cada ficha incluye los datos declarados por el participante, una captura representativa, el inicio, la duración y un resumen de sus apreciaciones. En las dos sesiones nuevas, **0:00** corresponde al inicio de cada grabación individual. Sus duraciones se obtuvieron de los archivos MP4 y se redondearon al segundo. Las marcas de los tres ganaderos se conservan respecto del video enlazado en sus fichas.
+Cada ficha incluye los datos declarados por el participante, una captura representativa, el inicio, la duración y un resumen de sus apreciaciones. En las tres entrevistas a médicos veterinarios, **0:00** corresponde al inicio de cada grabación individual. Sus duraciones se obtuvieron de los archivos MP4 y se redondearon al segundo. Las marcas de los tres ganaderos se conservan respecto del video enlazado en sus fichas.
 
-El segmento de médicos veterinarios cuenta con dos entrevistas; el statement requiere entre tres y cinco por segmento. Para la entrega audiovisual, su Anexo C establece un único video MP4 de validación en Microsoft Stream/Clipchamp y señala considerar una edición de tres a cinco minutos por entrevista, con títulos que identifiquen al participante, su segmento y la fecha.
+El registro alcanza el mínimo de tres entrevistas por segmento establecido en el statement. Para la entrega audiovisual, su Anexo C establece un único video MP4 de validación en Microsoft Stream/Clipchamp y señala considerar una edición de tres a cinco minutos por entrevista, con títulos que identifiquen al participante, su segmento y la fecha.
 
 #### Segmento 1. Medianos y grandes ganaderos
 
@@ -1442,9 +1442,39 @@ Al cierre, destacó reunir la información de la vaca y sus atenciones, y propus
 
 *Figura 6.28. Alex Avila durante la revisión del formulario de periodos de retiro y su vínculo con una intervención clínica. Fotograma de 00:04:30 de la grabación individual video2259381573.mp4.*
 
+##### Entrevista a Franz Toledo
+
+**Fecha de la entrevista:** 3 de diciembre de 2026.
+
+**Segmento objetivo:** Médicos veterinarios.
+
+**Entrevistador:** Giorgio Awad.
+
+| Edad | Distrito de residencia | Inicio en el video | Duración de la grabación |
+|---|---|---|---|
+| 34 años | Pachacámac, Lima | 0:00 | 00:09:00 |
+
+**Link de entrevista completa:** [veterinario3.mp4](https://drive.google.com/file/d/1Q4AVB4aHF9_8aWYkNJe04YUuAh5sn8B5/view)
+
+Franz indicó que lleva seis años ejerciendo y que asesora cinco fundos de ganado bovino, donde realiza atenciones clínicas y controles de seguimiento. Usa un celular Android, navega con Chrome y lleva un cuaderno de campo.
+
+Al revisar la Landing Page, identificó que ICHU le permitiría consultar el historial de una vaca, revisar lo ocurrido entre visitas y compartir información con el ganadero. Para registrarse, señaló el botón de acceso a la aplicación y la opción «Crear una cuenta».
+
+En la aplicación web, buscó el animal del caso de prueba, AR-012, para revisar sus datos de los últimos siete días. Explicó que compararía temperatura, actividad y rumia para detectar cambios simultáneos, y que preguntaría al ganadero por el apetito y otros cambios observados en el fundo. Indicó que revisaría las fechas y la continuidad de las lecturas antes de usar esos datos en la visita.
+
+En el recorrido clínico se registró un tratamiento de prueba con producto y dosis. Luego se abrió la pestaña «Periodos de retiro» en Planificación sanitaria y se revisaron los campos de inicio y fin del retiro de leche. Franz señaló que, para continuar la atención de otro veterinario, necesitaría saber qué producto se aplicó, en qué dosis y hasta cuándo se indicó el retiro. Sugirió añadir una instrucción clara para el próximo control.
+
+En el bloque sobre Android, identificó el aviso de recepción y el estado «Pendiente» como señales de que la solicitud de asesoría fue enviada. Explicó que, al ver el estado «Concedida», comprobaría qué acciones le permite el ganadero y hasta cuándo. Para verificar la aceptación, volvería a iniciar sesión, seleccionaría el fundo autorizado y consultaría el estado y los permisos en el historial de asesorías. Durante la conversación se mantuvo compartida la aplicación web. Al cierre, en 00:08:47, Franz mostró por cámara la pantalla de cuenta verificada de la aplicación Android.
+
+En su valoración final, destacó la posibilidad de relacionar el historial con el seguimiento entre visitas y sugirió dar mayor visibilidad a la observación más reciente de cada animal. Recomendaría ICHU si los datos se mantienen actualizados y se facilita la gestión del acceso veterinario. Empezaría con una prueba en uno de los fundos que asesora y autorizó el uso de su opinión en el video del producto.
+
+![Franz Toledo y Giorgio Awad durante la revisión de los periodos de retiro en ICHU](assets/images/validation-interviews/franz-toledo.jpg)
+
+*Figura 6.29. Franz Toledo y Giorgio Awad durante la revisión de los periodos de retiro en la aplicación web. Fotograma de 00:05:25 de la grabación individual veterinario3.mp4.*
+
 ### 6.3.3. Evaluaciones según heurísticas
 
-En esta sección se evalúa preliminarmente la experiencia de usuario, considerando usabilidad, arquitectura de información y diseño inclusivo. La inspección de los seis hallazgos se basa en el código móvil y los contratos del servicio web. Las seis capturas corresponden a vistas de la aplicación Flutter ejecutadas en un AVD Android 17 (API 37, x86_64) y documentan los estados analizados. La inspección permite evaluar la interfaz frente a los flujos y contratos; no constituye una verificación de autenticación Firebase, integración de servicios en producción ni observación de participantes. Los hallazgos proceden de esa inspección técnica. Las entrevistas de Claudia Sifuentes y Alex Avila, registradas en 6.3.2, recogen apreciaciones sobre el flujo de asesorías móviles mediante una explicación guiada mientras se comparte la aplicación web. Las severidades son provisionales y requieren contraste en recorridos autorizados con personas usuarias.
+En esta sección se evalúa preliminarmente la experiencia de usuario, considerando usabilidad, arquitectura de información y diseño inclusivo. La inspección de los seis hallazgos se basa en el código móvil y los contratos del servicio web. Las seis capturas corresponden a vistas de la aplicación Flutter ejecutadas en un AVD Android 17 (API 37, x86_64) y documentan los estados analizados. La inspección permite evaluar la interfaz frente a los flujos y contratos; no constituye una verificación de autenticación Firebase, integración de servicios en producción ni observación de participantes. Los hallazgos proceden de esa inspección técnica. Las tres entrevistas a médicos veterinarios, registradas en 6.3.2, recogen apreciaciones sobre el flujo de asesorías móviles mientras la pantalla compartida muestra la aplicación web. Las severidades son provisionales y requieren contraste en recorridos autorizados con personas usuarias.
 
 #### ESCALA DE SEVERIDAD:
 
@@ -1498,7 +1528,7 @@ En esta sección se evalúa preliminarmente la experiencia de usuario, considera
 
 ![Vista móvil de una alerta que identifica al animal con un UUID](assets/images/implementation/mobile-heuristic-01-alert-uuid.png)
 
-*Figura 6.27. Vista móvil de alertas que identifica al animal mediante un UUID y no muestra el arete.*
+*Figura 6.30. Vista móvil de alertas que identifica al animal mediante un UUID y no muestra el arete.*
 
 ##### PROBLEMA #2: La lista no ayuda a priorizar alertas por gravedad
 
@@ -1510,7 +1540,7 @@ En esta sección se evalúa preliminarmente la experiencia de usuario, considera
 
 ![Vista móvil de los filtros de alertas disponibles](assets/images/implementation/mobile-heuristic-02-alert-filters.png)
 
-*Figura 6.28. La vista expone un filtro por estado, sin un control visible para filtrar por severidad.*
+*Figura 6.31. La vista expone un filtro por estado, sin un control visible para filtrar por severidad.*
 
 ##### PROBLEMA #3: No hay una ruta de recuperación para registros rechazados o en conflicto
 
@@ -1522,7 +1552,7 @@ En esta sección se evalúa preliminarmente la experiencia de usuario, considera
 
 ![Vista móvil de un registro de campo en conflicto sin acción de resolución](assets/images/implementation/mobile-heuristic-03-field-conflict.png)
 
-*Figura 6.29. Registro pendiente con conflicto y sin controles para corregirlo o resolverlo en esta vista.*
+*Figura 6.32. Registro pendiente con conflicto y sin controles para corregirlo o resolverlo en esta vista.*
 
 ##### PROBLEMA #4: La preparación offline requiere precargar animales uno por uno
 
@@ -1534,7 +1564,7 @@ En esta sección se evalúa preliminarmente la experiencia de usuario, considera
 
 ![Vista móvil del formulario de campo que solicita un arete exacto](assets/images/implementation/mobile-heuristic-04-field-preload.png)
 
-*Figura 6.30. Formulario de campo con búsqueda por arete exacto.*
+*Figura 6.33. Formulario de campo con búsqueda por arete exacto.*
 
 ##### PROBLEMA #5: Los flujos de acceso dependen de UUID difíciles de reconocer
 
@@ -1546,7 +1576,7 @@ En esta sección se evalúa preliminarmente la experiencia de usuario, considera
 
 ![Vista móvil de la concesión de acceso mediante identificador de cuenta](assets/images/implementation/mobile-heuristic-05-access-uuid.png)
 
-*Figura 6.31. Formulario de concesión directa que solicita el identificador de cuenta del veterinario.*
+*Figura 6.34. Formulario de concesión directa que solicita el identificador de cuenta del veterinario.*
 
 ##### PROBLEMA #6: La confirmación de revocación no identifica el acceso afectado
 
@@ -1558,7 +1588,7 @@ En esta sección se evalúa preliminarmente la experiencia de usuario, considera
 
 ![Vista móvil del diálogo de confirmación al revocar un acceso](assets/images/implementation/mobile-heuristic-06-revoke-confirmation.png)
 
-*Figura 6.32. Diálogo de confirmación presente en la app, pero sin detalles del permiso que se revocará.*
+*Figura 6.35. Diálogo de confirmación presente en la app, pero sin detalles del permiso que se revocará.*
 
 ## 6.4. Video About-the-Product
 
