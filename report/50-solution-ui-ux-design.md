@@ -460,7 +460,7 @@ La versión desplegada inicia sesión con Firebase Authentication, consulta y re
 
 ## 5.6. IoT Device Design
 
-ICHU contempla dos elementos físicos relacionados: un collar de monitoreo para el animal y un receptor local que presenta alertas al personal. Los diagramas Cirkit de esta sección son propuestas conceptuales. El firmware de ambos dispositivos se ejecuta en Wokwi; la fabricación física y la validación eléctrica siguen pendientes.
+ICHU contempla dos elementos físicos relacionados: un collar de monitoreo para el animal y un receptor local que presenta alertas al personal. Los diagramas Cirkit de esta sección son propuestas conceptuales. El firmware de ambos dispositivos se ejecuta en Wokwi. En el Sprint 3 el equipo armó un prototipo en protoboard con un ESP32 clásico, sin el MPU-6050 y con una LCD paralela en el panel; sus fotos y resultados están en 6.2.3.6. La carcasa, la autonomía con batería y la validación eléctrica siguen pendientes.
 
 ### 5.6.1. System Overview
 

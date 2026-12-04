@@ -2040,7 +2040,7 @@ En el Edge, el collar y el panel, la autoría de los commits revisados se concen
 
 ### 6.2.3. Sprint 3
 
-El informe sitúa el inicio del Sprint 3 el 15 de noviembre de 2026. El inventario del sprint identifica 12 de las 15 historias iniciales con código del Sprint 2. La incorporación de cuatro historias de EP-12, relativas al controlador del abrevadero, elevó el alcance a 19 historias y 86 Story Points. El sprint incluye la migración del collar y el panel al Modest IoT Nano Framework y las notificaciones locales de la aplicación móvil. El estado de las integraciones citado en esta sección corresponde al 1 de diciembre de 2026.
+El informe sitúa el inicio del Sprint 3 el 15 de noviembre de 2026. El inventario del sprint identifica 12 de las 15 historias iniciales con código del Sprint 2. La incorporación de cuatro historias de EP-12, relativas al controlador del abrevadero, elevó el alcance a 19 historias y 86 Story Points. El sprint incluye la migración del collar y el panel al Modest IoT Nano Framework y las notificaciones locales de la aplicación móvil. El estado de las integraciones citado en esta sección corresponde al 3 de diciembre de 2026.
 
 #### 6.2.3.1. Sprint Planning 3
 
@@ -2138,12 +2138,12 @@ URL del Sprint 3 en Jira: [https://tinyurl.com/2pyp64yh](https://tinyurl.com/2py
 
 | Historia | Estado | Evidencia | Puntos |
 |---|---|---|---:|
-| TS-02 — Operar el collar en modo de bajo consumo | En revisión | El cambio incorpora suspensión profunda, reanudación por temporizador o movimiento y una prueba de simulación. La autonomía física queda por medir. PR #17 del collar ([https://github.com/five-smart-farm-creators/ichu-cattle-band-embedded-app/pull/17](https://github.com/five-smart-farm-creators/ichu-cattle-band-embedded-app/pull/17)) | 5 |
+| TS-02 — Operar el collar en modo de bajo consumo | Hecha | El cambio incorpora suspensión profunda, reanudación por temporizador o movimiento y una prueba de simulación; se fusionó el 3 de diciembre de 2026. La autonomía física queda por medir. PR #17 del collar ([https://github.com/five-smart-farm-creators/ichu-cattle-band-embedded-app/pull/17](https://github.com/five-smart-farm-creators/ichu-cattle-band-embedded-app/pull/17)) | 5 |
 | TS-19 — Consultar indicadores autorizados desde la aplicación web | Implementada en el Sprint 2 | `GET /api/v1/ranches/{ranchId}/dashboard` | 5 |
 | US-29 — Consultar los indicadores del hato | Implementada en el Sprint 2 | Dashboard de la aplicación web | 5 |
 | US-08 — Actualizar la etapa productiva de un animal | Implementada en el Sprint 2 | `PATCH /api/v1/ranches/{ranchId}/cattle/{cattleId}/life-stage` | 2 |
 | US-09 — Registrar la baja de un animal | Implementada en el Sprint 2 | `POST /api/v1/ranches/{ranchId}/cattle/{cattleId}/deactivations` | 3 |
-| US-18 — Identificar un posible evento reproductivo | En revisión | La API calcula un indicador de posible celo a partir de telemetría y la web presenta las lecturas que lo sustentan para la evaluación profesional. PR #59 de la API ([https://github.com/five-smart-farm-creators/ichu-web-service/pull/59](https://github.com/five-smart-farm-creators/ichu-web-service/pull/59)) · PR #29 de la web ([https://github.com/five-smart-farm-creators/ichu-web-app/pull/29](https://github.com/five-smart-farm-creators/ichu-web-app/pull/29)) | 8 |
+| US-18 — Identificar un posible evento reproductivo | Hecha | La API calcula un indicador de posible celo a partir de telemetría y la web presenta las lecturas que lo sustentan para la evaluación profesional. PR #59 de la API ([https://github.com/five-smart-farm-creators/ichu-web-service/pull/59](https://github.com/five-smart-farm-creators/ichu-web-service/pull/59)) · PR #29 de la web ([https://github.com/five-smart-farm-creators/ichu-web-app/pull/29](https://github.com/five-smart-farm-creators/ichu-web-app/pull/29)) | 8 |
 | US-30 — Analizar tendencias y distribución del hato | Implementada en el Sprint 2 | `GET /api/v1/ranches/{ranchId}/trends` y `epidemiological-curves` | 5 |
 | US-31 — Exportar un reporte ejecutivo | Implementada en el Sprint 2 | `GET /api/v1/ranches/{ranchId}/reports/executive` | 5 |
 | US-39 — Solicitar autorización sobre una nueva unidad productiva | Implementada en el Sprint 2 | `POST /api/v1/veterinary-access-requests` | 3 |
@@ -2152,10 +2152,10 @@ URL del Sprint 3 en Jira: [https://tinyurl.com/2pyp64yh](https://tinyurl.com/2py
 | US-24 — Preparar una atención con información previa | Implementada en el Sprint 2 | Telemetría y operaciones del animal | 3 |
 | US-14 — Consultar el historial biométrico de un animal | Implementada en el Sprint 2 | `GET /api/v1/ranches/{ranchId}/cattle/{cattleId}/telemetry?from&to` | 5 |
 | US-26 — Programar una campaña sanitaria | Implementada en el Sprint 2 | `POST /api/v1/ranches/{ranchId}/planning-campaigns` | 5 |
-| US-27 — Recibir el recordatorio de una faena programada | En revisión | La API lista faenas próximas con animales pendientes, la web las muestra en el calendario y el móvil genera avisos locales mientras está en primer plano. PR #58 de la API ([https://github.com/five-smart-farm-creators/ichu-web-service/pull/58](https://github.com/five-smart-farm-creators/ichu-web-service/pull/58)) · PR #28 de la web ([https://github.com/five-smart-farm-creators/ichu-web-app/pull/28](https://github.com/five-smart-farm-creators/ichu-web-app/pull/28)) · PR #30 del móvil ([https://github.com/five-smart-farm-creators/ichu-mobile-app/pull/30](https://github.com/five-smart-farm-creators/ichu-mobile-app/pull/30)) | 3 |
-| TS-13 — Capturar la temperatura del agua y controlar el calentamiento | Control local publicado. Envío al Edge en revisión. | La rama principal contiene el control local. Su extensión envía las lecturas al Edge. Versión del controlador en main ([https://github.com/five-smart-farm-creators/ichu-water-temperature-controller-embedded-app/commit/773937c](https://github.com/five-smart-farm-creators/ichu-water-temperature-controller-embedded-app/commit/773937c)) · PR #3 del controlador ([https://github.com/five-smart-farm-creators/ichu-water-temperature-controller-embedded-app/pull/3](https://github.com/five-smart-farm-creators/ichu-water-temperature-controller-embedded-app/pull/3)) | 8 |
-| TS-14 — Sincronizar los registros del abrevadero desde el nodo de borde | En revisión | La prueba manual registró la recepción y el reenvío idempotente en el Edge. La API central rechazó la lectura porque faltaba registrar y asignar el controlador al abrevadero. PR #18 del Edge ([https://github.com/five-smart-farm-creators/ichu-edge-service/pull/18](https://github.com/five-smart-farm-creators/ichu-edge-service/pull/18)) | 8 |
-| US-54 — Consultar la temperatura del agua del abrevadero | En revisión | La rama `feature/restore-water-troughs` recupera la vista y agrega el estado actual y un historial de 24 horas. PR #27 de la web ([https://github.com/five-smart-farm-creators/ichu-web-app/pull/27](https://github.com/five-smart-farm-creators/ichu-web-app/pull/27)) | 3 |
+| US-27 — Recibir el recordatorio de una faena programada | Hecha | La API lista faenas próximas con animales pendientes, la web las muestra en el calendario y el móvil genera avisos locales mientras está en primer plano. PR #58 de la API ([https://github.com/five-smart-farm-creators/ichu-web-service/pull/58](https://github.com/five-smart-farm-creators/ichu-web-service/pull/58)) · PR #28 de la web ([https://github.com/five-smart-farm-creators/ichu-web-app/pull/28](https://github.com/five-smart-farm-creators/ichu-web-app/pull/28)) · PR #30 del móvil ([https://github.com/five-smart-farm-creators/ichu-mobile-app/pull/30](https://github.com/five-smart-farm-creators/ichu-mobile-app/pull/30)) | 3 |
+| TS-13 — Capturar la temperatura del agua y controlar el calentamiento | Hecha | La rama principal contiene el control local. El PR #3, fusionado el 3 de diciembre de 2026, agrega el envío de lecturas al Edge. Versión del controlador en main ([https://github.com/five-smart-farm-creators/ichu-water-temperature-controller-embedded-app/commit/773937c](https://github.com/five-smart-farm-creators/ichu-water-temperature-controller-embedded-app/commit/773937c)) · PR #3 del controlador ([https://github.com/five-smart-farm-creators/ichu-water-temperature-controller-embedded-app/pull/3](https://github.com/five-smart-farm-creators/ichu-water-temperature-controller-embedded-app/pull/3)) | 8 |
+| TS-14 — Sincronizar los registros del abrevadero desde el nodo de borde | Integrada; falta confirmar la sincronización con la API central | El PR se fusionó el 3 de diciembre de 2026. La prueba manual registró la recepción y el reenvío idempotente en el Edge. La API central rechazó la lectura porque faltaba registrar y asignar el controlador al abrevadero. PR #18 del Edge ([https://github.com/five-smart-farm-creators/ichu-edge-service/pull/18](https://github.com/five-smart-farm-creators/ichu-edge-service/pull/18)) | 8 |
+| US-54 — Consultar la temperatura del agua del abrevadero | Hecha | La rama `feature/restore-water-troughs`, fusionada el 2 de diciembre de 2026, recupera la vista y agrega el estado actual y un historial de 24 horas. PR #27 de la web ([https://github.com/five-smart-farm-creators/ichu-web-app/pull/27](https://github.com/five-smart-farm-creators/ichu-web-app/pull/27)) | 3 |
 | US-56 — Verificar el estado del abrevadero durante la faena | Implementada en el Sprint 2 | Vista de abrevaderos de la aplicación móvil | 2 |
 |  | **Total previsto** |  | **86** |
 
@@ -2165,11 +2165,11 @@ URL del Sprint 3 en Jira: [https://tinyurl.com/2pyp64yh](https://tinyurl.com/2py
 | TS-04 | Aceptar la clave del collar en la cabecera `Authorization: ApiKey` | Hecha | PR #17 de `ichu-edge-service` |
 | US-16 | Mostrar notificaciones locales de las alertas nuevas con la aplicación móvil en primer plano | Publicada en `v0.2.0` | PR #25 de la aplicación móvil ([https://github.com/five-smart-farm-creators/ichu-mobile-app/pull/25](https://github.com/five-smart-farm-creators/ichu-mobile-app/pull/25)) |
 | — | Compilar un APK de release y un IPA sin firmar configurados contra producción | Integrada en `develop` | PR #28 de la aplicación móvil ([https://github.com/five-smart-farm-creators/ichu-mobile-app/pull/28](https://github.com/five-smart-farm-creators/ichu-mobile-app/pull/28)) · Ejecución de Test builds ([https://github.com/five-smart-farm-creators/ichu-mobile-app/actions/runs/45710023437](https://github.com/five-smart-farm-creators/ichu-mobile-app/actions/runs/45710023437)) |
-| US-29 | Contar las preñeces confirmadas por diagnóstico en el dashboard | En revisión | PR #57 de la API ([https://github.com/five-smart-farm-creators/ichu-web-service/pull/57](https://github.com/five-smart-farm-creators/ichu-web-service/pull/57)) |
-| — | Mostrar dos paneles en tabletas de la aplicación móvil | En revisión | PR #29 de la aplicación móvil ([https://github.com/five-smart-farm-creators/ichu-mobile-app/pull/29](https://github.com/five-smart-farm-creators/ichu-mobile-app/pull/29)) |
-| TS-01 | Mapa de pines del ESP32 clásico para el prototipo físico del collar | En revisión | PR #15 del collar ([https://github.com/five-smart-farm-creators/ichu-cattle-band-embedded-app/pull/15](https://github.com/five-smart-farm-creators/ichu-cattle-band-embedded-app/pull/15)) |
-| TS-01 | Iniciar el contador de arranques con un valor aleatorio tras un flasheo nuevo, para no repetir identificadores de evento | En revisión | PR #16 del collar ([https://github.com/five-smart-farm-creators/ichu-cattle-band-embedded-app/pull/16](https://github.com/five-smart-farm-creators/ichu-cattle-band-embedded-app/pull/16)) |
-| TS-21 | Soportar el LCD paralelo del prototipo físico del panel | En revisión | PR #12 del panel ([https://github.com/five-smart-farm-creators/ichu-alert-panel-embedded-app/pull/12](https://github.com/five-smart-farm-creators/ichu-alert-panel-embedded-app/pull/12)) |
+| US-29 | Contar las preñeces confirmadas por diagnóstico en el dashboard | Hecha | PR #57 de la API ([https://github.com/five-smart-farm-creators/ichu-web-service/pull/57](https://github.com/five-smart-farm-creators/ichu-web-service/pull/57)) |
+| — | Mostrar dos paneles en tabletas de la aplicación móvil | Hecha | PR #29 de la aplicación móvil ([https://github.com/five-smart-farm-creators/ichu-mobile-app/pull/29](https://github.com/five-smart-farm-creators/ichu-mobile-app/pull/29)) |
+| TS-01 | Mapa de pines del ESP32 clásico para el prototipo físico del collar | Hecha | PR #15 del collar ([https://github.com/five-smart-farm-creators/ichu-cattle-band-embedded-app/pull/15](https://github.com/five-smart-farm-creators/ichu-cattle-band-embedded-app/pull/15)) |
+| TS-01 | Iniciar el contador de arranques con un valor aleatorio tras un flasheo nuevo, para no repetir identificadores de evento | Hecha | PR #16 del collar ([https://github.com/five-smart-farm-creators/ichu-cattle-band-embedded-app/pull/16](https://github.com/five-smart-farm-creators/ichu-cattle-band-embedded-app/pull/16)) |
+| TS-21 | Soportar el LCD paralelo del prototipo físico del panel | Hecha | PR #12 del panel ([https://github.com/five-smart-farm-creators/ichu-alert-panel-embedded-app/pull/12](https://github.com/five-smart-farm-creators/ichu-alert-panel-embedded-app/pull/12)) |
 | — | Corregir el informe para la entrega final | En revisión | PR #57 del informe ([https://github.com/five-smart-farm-creators/ichu-report/pull/57](https://github.com/five-smart-farm-creators/ichu-report/pull/57)) |
 
 ##### Tabla de control de estado del Sprint 3
@@ -2178,8 +2178,8 @@ La tabla de control de estado descompone cada historia del Sprint 3 en tareas po
 
 | Story Id | Story Title | Task Id | Task Title | Task Description | Estimation (Hours) | Assigned To | Status |
 |---|---|---|---|---|---:|---|---|
-| TS-02 | Operar el collar en modo de bajo consumo | TS-02-T1 | Collar: firmware | Implementar en el firmware del collar (ESP32) el comportamiento de la historia y su escenario de simulación en Wokwi. | 5 | Contreras Leon, Flor de María | To-Review |
-| TS-02 | Operar el collar en modo de bajo consumo | TS-02-T2 | Pruebas y verificación | Escribir las pruebas unitarias, de integración o de aceptación de la historia y verificar sus criterios de aceptación. | 5 | Contreras Leon, Flor de María | To-Review |
+| TS-02 | Operar el collar en modo de bajo consumo | TS-02-T1 | Collar: firmware | Implementar en el firmware del collar (ESP32) el comportamiento de la historia y su escenario de simulación en Wokwi. | 5 | Contreras Leon, Flor de María | Done |
+| TS-02 | Operar el collar en modo de bajo consumo | TS-02-T2 | Pruebas y verificación | Escribir las pruebas unitarias, de integración o de aceptación de la historia y verificar sus criterios de aceptación. | 5 | Contreras Leon, Flor de María | Done |
 | TS-19 | Consultar indicadores autorizados desde la aplicación web | TS-19-T1 | API: dominio, aplicación y endpoint | Implementar en la API central las reglas del bounded context, el servicio de comandos o consultas y el endpoint documentado en Swagger. | 5 | Contreras Leon, Flor de María | Done |
 | TS-19 | Consultar indicadores autorizados desde la aplicación web | TS-19-T2 | Pruebas y verificación | Escribir las pruebas unitarias, de integración o de aceptación de la historia y verificar sus criterios de aceptación. | 5 | Contreras Leon, Flor de María | Done |
 | US-29 | Consultar los indicadores del hato | US-29-T1 | API: dominio, aplicación y endpoint | Implementar en la API central las reglas del bounded context, el servicio de comandos o consultas y el endpoint documentado en Swagger. | 4 | Contreras Leon, Flor de María | Done |
@@ -2191,9 +2191,9 @@ La tabla de control de estado descompone cada historia del Sprint 3 en tareas po
 | US-09 | Registrar la baja de un animal | US-09-T1 | API: dominio, aplicación y endpoint | Implementar en la API central las reglas del bounded context, el servicio de comandos o consultas y el endpoint documentado en Swagger. | 2 | Contreras Leon, Flor de María | Done |
 | US-09 | Registrar la baja de un animal | US-09-T2 | Web: vista e integración | Construir la vista de la aplicación web con Angular Material, sus textos en inglés y español y la llamada al servicio correspondiente. | 2 | Contreras Leon, Flor de María | Done |
 | US-09 | Registrar la baja de un animal | US-09-T3 | Pruebas y verificación | Escribir las pruebas unitarias, de integración o de aceptación de la historia y verificar sus criterios de aceptación. | 2 | Contreras Leon, Flor de María | Done |
-| US-18 | Identificar un posible evento reproductivo | US-18-T1 | API: dominio, aplicación y endpoint | Implementar en la API central las reglas del bounded context, el servicio de comandos o consultas y el endpoint documentado en Swagger. | 6 | Contreras Leon, Flor de María | To-Review |
-| US-18 | Identificar un posible evento reproductivo | US-18-T2 | Web: vista e integración | Construir la vista de la aplicación web con Angular Material, sus textos en inglés y español y la llamada al servicio correspondiente. | 5 | Contreras Leon, Flor de María | To-Review |
-| US-18 | Identificar un posible evento reproductivo | US-18-T3 | Pruebas y verificación | Escribir las pruebas unitarias, de integración o de aceptación de la historia y verificar sus criterios de aceptación. | 5 | Contreras Leon, Flor de María | To-Review |
+| US-18 | Identificar un posible evento reproductivo | US-18-T1 | API: dominio, aplicación y endpoint | Implementar en la API central las reglas del bounded context, el servicio de comandos o consultas y el endpoint documentado en Swagger. | 6 | Contreras Leon, Flor de María | Done |
+| US-18 | Identificar un posible evento reproductivo | US-18-T2 | Web: vista e integración | Construir la vista de la aplicación web con Angular Material, sus textos en inglés y español y la llamada al servicio correspondiente. | 5 | Contreras Leon, Flor de María | Done |
+| US-18 | Identificar un posible evento reproductivo | US-18-T3 | Pruebas y verificación | Escribir las pruebas unitarias, de integración o de aceptación de la historia y verificar sus criterios de aceptación. | 5 | Contreras Leon, Flor de María | Done |
 | US-30 | Analizar tendencias y distribución del hato | US-30-T1 | API: dominio, aplicación y endpoint | Implementar en la API central las reglas del bounded context, el servicio de comandos o consultas y el endpoint documentado en Swagger. | 4 | Contreras Leon, Flor de María | Done |
 | US-30 | Analizar tendencias y distribución del hato | US-30-T2 | Web: vista e integración | Construir la vista de la aplicación web con Angular Material, sus textos en inglés y español y la llamada al servicio correspondiente. | 3 | Contreras Leon, Flor de María | Done |
 | US-30 | Analizar tendencias y distribución del hato | US-30-T3 | Pruebas y verificación | Escribir las pruebas unitarias, de integración o de aceptación de la historia y verificar sus criterios de aceptación. | 3 | Contreras Leon, Flor de María | Done |
@@ -2217,18 +2217,18 @@ La tabla de control de estado descompone cada historia del Sprint 3 en tareas po
 | US-26 | Programar una campaña sanitaria | US-26-T1 | API: dominio, aplicación y endpoint | Implementar en la API central las reglas del bounded context, el servicio de comandos o consultas y el endpoint documentado en Swagger. | 4 | Contreras Leon, Flor de María | Done |
 | US-26 | Programar una campaña sanitaria | US-26-T2 | Web: vista e integración | Construir la vista de la aplicación web con Angular Material, sus textos en inglés y español y la llamada al servicio correspondiente. | 3 | Contreras Leon, Flor de María | Done |
 | US-26 | Programar una campaña sanitaria | US-26-T3 | Pruebas y verificación | Escribir las pruebas unitarias, de integración o de aceptación de la historia y verificar sus criterios de aceptación. | 3 | Contreras Leon, Flor de María | Done |
-| US-27 | Recibir el recordatorio de una faena programada | US-27-T1 | API: dominio, aplicación y endpoint | Implementar en la API central las reglas del bounded context, el servicio de comandos o consultas y el endpoint documentado en Swagger. | 3 | Contreras Leon, Flor de María | To-Review |
-| US-27 | Recibir el recordatorio de una faena programada | US-27-T2 | Web: vista e integración | Construir la vista de la aplicación web con Angular Material, sus textos en inglés y español y la llamada al servicio correspondiente. | 1 | Contreras Leon, Flor de María | To-Review |
-| US-27 | Recibir el recordatorio de una faena programada | US-27-T3 | Móvil: pantalla e integración | Construir la pantalla de la aplicación móvil en Flutter y su integración con la API central o el Edge. | 1 | Contreras Leon, Flor de María | To-Review |
-| US-27 | Recibir el recordatorio de una faena programada | US-27-T4 | Pruebas y verificación | Escribir las pruebas unitarias, de integración o de aceptación de la historia y verificar sus criterios de aceptación. | 1 | Contreras Leon, Flor de María | To-Review |
-| TS-13 | Capturar la temperatura del agua y controlar el calentamiento | TS-13-T1 | Abrevadero: firmware del controlador | Implementar en el firmware del controlador del abrevadero el comportamiento de la historia y su envío al Edge. | 8 | Arrieta Quispe, Alison Jimena | To-Review |
-| TS-13 | Capturar la temperatura del agua y controlar el calentamiento | TS-13-T2 | Pruebas y verificación | Escribir las pruebas unitarias, de integración o de aceptación de la historia y verificar sus criterios de aceptación. | 8 | Arrieta Quispe, Alison Jimena | To-Review |
-| TS-14 | Sincronizar los registros del abrevadero desde el nodo de borde | TS-14-T1 | Edge: servicio y endpoint local | Implementar en el Edge Service (Flask) la lógica local, su persistencia en SQLite y el endpoint correspondiente. | 6 | Arrieta Quispe, Alison Jimena | To-Review |
-| TS-14 | Sincronizar los registros del abrevadero desde el nodo de borde | TS-14-T2 | API: dominio, aplicación y endpoint | Implementar en la API central las reglas del bounded context, el servicio de comandos o consultas y el endpoint documentado en Swagger. | 5 | Arrieta Quispe, Alison Jimena | To-Review |
+| US-27 | Recibir el recordatorio de una faena programada | US-27-T1 | API: dominio, aplicación y endpoint | Implementar en la API central las reglas del bounded context, el servicio de comandos o consultas y el endpoint documentado en Swagger. | 3 | Contreras Leon, Flor de María | Done |
+| US-27 | Recibir el recordatorio de una faena programada | US-27-T2 | Web: vista e integración | Construir la vista de la aplicación web con Angular Material, sus textos en inglés y español y la llamada al servicio correspondiente. | 1 | Contreras Leon, Flor de María | Done |
+| US-27 | Recibir el recordatorio de una faena programada | US-27-T3 | Móvil: pantalla e integración | Construir la pantalla de la aplicación móvil en Flutter y su integración con la API central o el Edge. | 1 | Contreras Leon, Flor de María | Done |
+| US-27 | Recibir el recordatorio de una faena programada | US-27-T4 | Pruebas y verificación | Escribir las pruebas unitarias, de integración o de aceptación de la historia y verificar sus criterios de aceptación. | 1 | Contreras Leon, Flor de María | Done |
+| TS-13 | Capturar la temperatura del agua y controlar el calentamiento | TS-13-T1 | Abrevadero: firmware del controlador | Implementar en el firmware del controlador del abrevadero el comportamiento de la historia y su envío al Edge. | 8 | Arrieta Quispe, Alison Jimena | Done |
+| TS-13 | Capturar la temperatura del agua y controlar el calentamiento | TS-13-T2 | Pruebas y verificación | Escribir las pruebas unitarias, de integración o de aceptación de la historia y verificar sus criterios de aceptación. | 8 | Arrieta Quispe, Alison Jimena | Done |
+| TS-14 | Sincronizar los registros del abrevadero desde el nodo de borde | TS-14-T1 | Edge: servicio y endpoint local | Implementar en el Edge Service (Flask) la lógica local, su persistencia en SQLite y el endpoint correspondiente. | 6 | Arrieta Quispe, Alison Jimena | Done |
+| TS-14 | Sincronizar los registros del abrevadero desde el nodo de borde | TS-14-T2 | API: dominio, aplicación y endpoint | Implementar en la API central las reglas del bounded context, el servicio de comandos o consultas y el endpoint documentado en Swagger. | 5 | Arrieta Quispe, Alison Jimena | Done |
 | TS-14 | Sincronizar los registros del abrevadero desde el nodo de borde | TS-14-T3 | Pruebas y verificación | Escribir las pruebas unitarias, de integración o de aceptación de la historia y verificar sus criterios de aceptación. | 5 | Arrieta Quispe, Alison Jimena | To-Review |
-| US-54 | Consultar la temperatura del agua del abrevadero | US-54-T1 | API: dominio, aplicación y endpoint | Implementar en la API central las reglas del bounded context, el servicio de comandos o consultas y el endpoint documentado en Swagger. | 2 | Contreras Leon, Flor de María | To-Review |
-| US-54 | Consultar la temperatura del agua del abrevadero | US-54-T2 | Web: vista e integración | Construir la vista de la aplicación web con Angular Material, sus textos en inglés y español y la llamada al servicio correspondiente. | 2 | Contreras Leon, Flor de María | To-Review |
-| US-54 | Consultar la temperatura del agua del abrevadero | US-54-T3 | Pruebas y verificación | Escribir las pruebas unitarias, de integración o de aceptación de la historia y verificar sus criterios de aceptación. | 2 | Contreras Leon, Flor de María | To-Review |
+| US-54 | Consultar la temperatura del agua del abrevadero | US-54-T1 | API: dominio, aplicación y endpoint | Implementar en la API central las reglas del bounded context, el servicio de comandos o consultas y el endpoint documentado en Swagger. | 2 | Contreras Leon, Flor de María | Done |
+| US-54 | Consultar la temperatura del agua del abrevadero | US-54-T2 | Web: vista e integración | Construir la vista de la aplicación web con Angular Material, sus textos en inglés y español y la llamada al servicio correspondiente. | 2 | Contreras Leon, Flor de María | Done |
+| US-54 | Consultar la temperatura del agua del abrevadero | US-54-T3 | Pruebas y verificación | Escribir las pruebas unitarias, de integración o de aceptación de la historia y verificar sus criterios de aceptación. | 2 | Contreras Leon, Flor de María | Done |
 | US-56 | Verificar el estado del abrevadero durante la faena | US-56-T1 | Móvil: pantalla e integración | Construir la pantalla de la aplicación móvil en Flutter y su integración con la API central o el Edge. | 2 | Contreras Leon, Flor de María | Done |
 | US-56 | Verificar el estado del abrevadero durante la faena | US-56-T2 | Pruebas y verificación | Escribir las pruebas unitarias, de integración o de aceptación de la historia y verificar sus criterios de aceptación. | 2 | Contreras Leon, Flor de María | Done |
 
@@ -2308,6 +2308,56 @@ Las capturas generadas desde las pruebas de widgets de la aplicación móvil se 
 
 <p align="center"><em>Referencia: Mi hato en la aplicación web (Figura K.1) y alertas en la aplicación móvil (Figura L.5).</em></p>
 
+##### Prototipo físico del collar y del panel de alertas
+
+Durante el Sprint 3 el equipo armó en protoboard el collar y el panel de alertas. El collar usa un ESP32 clásico (ESP32-WROOM-32) en lugar del ESP32-S3 de la simulación, con la sonda DS18B20, el GPS NEO-6M, el sensor de pulso y el MQ-2; el MPU-6050 no forma parte de este prototipo. El panel usa una LCD 1602A paralela, sin el adaptador I2C de la simulación, junto con los tres LEDs y el buzzer. El firmware de cada dispositivo selecciona sus pines según la placa, de modo que la simulación en Wokwi no cambia:
+
+| Dispositivo | Cambio para el prototipo físico | Pines en la placa física |
+|---|---|---|
+| Collar | PR #15 del collar ([https://github.com/five-smart-farm-creators/ichu-cattle-band-embedded-app/pull/15](https://github.com/five-smart-farm-creators/ichu-cattle-band-embedded-app/pull/15)), fusionado el 3 de diciembre de 2026. | DS18B20 `GPIO4`, GPS RX `GPIO16` y TX `GPIO17`, batería `GPIO33`, pulso `GPIO34`, MQ-2 `GPIO35`. |
+| Panel de alertas | PR #12 del panel ([https://github.com/five-smart-farm-creators/ichu-alert-panel-embedded-app/pull/12](https://github.com/five-smart-farm-creators/ichu-alert-panel-embedded-app/pull/12)), fusionado el 3 de diciembre de 2026. | LCD en modo de 4 bits: RS `GPIO19`, E `GPIO23`, D4 `GPIO18`, D5 `GPIO5`, D6 `GPIO13`, D7 `GPIO32`. |
+
+<p align="center">
+  <img src="assets/images/iot/physical-prototype/01-collar-and-panel-boards.jpg" alt="Protoboards del collar y del panel de alertas sobre la mesa, con la LCD del panel sostenida en la mano" width="300">
+  <img src="assets/images/iot/physical-prototype/04-collar-esp32-board.jpg" alt="Protoboard del collar con el ESP32, el GPS, el MQ-2 y el sensor de pulso encendido" width="300">
+</p>
+
+<p align="center"><em>Figura 6.41. Protoboards del collar (adelante) y del panel de alertas (atrás). Figura 6.42. Collar con el ESP32 alimentado por USB, el GPS NEO-6M, el MQ-2 y el sensor de pulso.</em></p>
+
+<p align="center">
+  <img src="assets/images/iot/physical-prototype/02-collar-sensors-close-up.jpg" alt="Detalle del sensor de pulso encendido, el MQ-2 y el GPS del collar" width="420">
+  <img src="assets/images/iot/physical-prototype/05-collar-side-view.jpg" alt="Vista lateral del collar en protoboard con el MQ-2 encendido" width="230">
+</p>
+
+<p align="center"><em>Figura 6.43. Detalle del sensor de pulso, el MQ-2 y el GPS. Figura 6.44. Vista lateral del collar con el MQ-2 encendido.</em></p>
+
+<p align="center">
+  <img src="assets/images/iot/physical-prototype/03-panel-wiring.jpg" alt="Integrante del equipo cableando el panel de alertas con LEDs, buzzer y LCD" width="300">
+  <img src="assets/images/iot/physical-prototype/06-panel-wiring-lcd.jpg" alt="Panel de alertas en protoboard con la LCD conectada por cable plano" width="300">
+</p>
+
+<p align="center"><em>Figura 6.45 y Figura 6.46. Cableado del panel de alertas: LEDs verde, amarillo y rojo, buzzer y LCD 1602A.</em></p>
+
+<p align="center">
+  <img src="assets/images/iot/physical-prototype/07-integrated-lcd-test.jpg" alt="Montaje con ESP32, MQ-2, GPS, sensor de pulso, sonda DS18B20 y LCD con el texto ICHU LCD TEST" width="620">
+</p>
+
+<p align="center"><em>Figura 6.47. Montaje con la LCD 1602A mostrando un texto de prueba (`ICHU LCD TEST`), junto con el MQ-2, el GPS, el sensor de pulso y la sonda DS18B20.</em></p>
+
+Resultados de la prueba del collar físico del 3 de diciembre de 2026, con el firmware del PR #15 cargado en la placa:
+
+| Elemento | Resultado registrado |
+|---|---|
+| Envío al Edge y a la nube | El collar se conectó por Wi-Fi a un punto de acceso móvil y envió sus lecturas al Edge por un túnel ngrok. El Edge respondió `201` y su sincronizador marcó las lecturas como `synced` en la API central. |
+| MQ-2 | Entregó un índice relativo de 19 a 27 en aire limpio, después del calentamiento de 60 s. |
+| GPS NEO-6M | Envió sus tramas NMEA al ESP32 por `GPIO16`. |
+| Sensor de pulso | Entregó lecturas analógicas en `GPIO34`. |
+| DS18B20 | Respondió en `GPIO4` en el primer escaneo. Después de recablear la alimentación del GPS dejó de detectarse; queda pendiente revisar su conexión y la resistencia pull-up de 4,7 kΩ. |
+| LCD del panel | Mostró el texto de prueba de la Figura 6.47. Queda por registrar el panel con su firmware consultando las alertas del Edge. |
+| Alimentación | Con el GPS, el MQ-2 y el Wi-Fi activos, el USB de la laptop no bastó: el GPS se reiniciaba y el puerto USB se desconectaba. El collar funcionó con el GPS en 3V3 y el MQ-2 en VIN; para la demostración con todos los sensores, la placa debe alimentarse con un cargador de 2 A o un power bank. |
+
+El perfil de bajo consumo del PR #17 del collar ([https://github.com/five-smart-farm-creators/ichu-cattle-band-embedded-app/pull/17](https://github.com/five-smart-farm-creators/ichu-cattle-band-embedded-app/pull/17)) compiló para la placa física, pero no se cargó en ella. En esa placa, el despertar por movimiento usa `GPIO36`, porque `GPIO7` pertenece a la memoria flash.
+
 Video de navegación del Sprint 3: <em>Pendiente: lo registra el equipo.</em>
 
 #### 6.2.3.7. Services Documentation Evidence for Sprint Review
@@ -2329,9 +2379,9 @@ La tabla reúne rutas de la API central que ya respaldaban historias del Sprint 
 | US-39 | `POST /api/v1/veterinary-access-requests` | Solicitud de acceso de un veterinario con el código de la unidad productiva. |
 | TS-04 | `POST /api/v1/monitoring/telemetry-readings` (Edge) | Acepta la clave del collar en `Authorization: ApiKey <clave>` además de `X-API-Key`. |
 | TS-14 | `POST /api/v1/water-controllers/{controllerId}/readings` | Recibe las lecturas de un controlador registrado en la API central. |
-| US-54 | `GET /api/v1/ranches/{ranchId}/water-troughs/status` | Consulta el estado de los abrevaderos del rancho. La ruta figura en OpenAPI y su vista web sigue en revisión. |
+| US-54 | `GET /api/v1/ranches/{ranchId}/water-troughs/status` | Consulta el estado de los abrevaderos del rancho. La ruta figura en OpenAPI y la aplicación web muestra el estado y el historial de 24 horas. |
 
-| Historia | Ruta en revisión | Parámetros y respuesta registrada | Evidencia |
+| Historia | Ruta incorporada en el sprint | Parámetros y respuesta registrada | Evidencia |
 |---|---|---|---|
 | TS-14 | `POST /api/v1/monitoring/water-readings` (Edge) | Identifica el equipo mediante `device_id` y la clave del dispositivo. Responde `201` al registrar una lectura y `200` al repetir el mismo evento. | PR #18 del Edge ([https://github.com/five-smart-farm-creators/ichu-edge-service/pull/18](https://github.com/five-smart-farm-creators/ichu-edge-service/pull/18)) |
 | US-18 | `GET /api/v1/ranches/{ranchId}/cattle/{cattleId}/heat-indicator` | Identifica el rancho y el animal. `PossibleHeat` incluye el inicio estimado y las lecturas de respaldo. El contrato también contempla `NoDeviation`, `InsufficientBaseline` y `NotEligible`. | PR #59 de la API ([https://github.com/five-smart-farm-creators/ichu-web-service/pull/59](https://github.com/five-smart-farm-creators/ichu-web-service/pull/59)) |
@@ -2341,12 +2391,12 @@ La tabla reúne rutas de la API central que ya respaldaban historias del Sprint 
 
 | Producto | Despliegue del Sprint 3 |
 |---|---|
-| Firmware del collar y del panel | Versiones `v0.2.0` publicadas en GitHub el 25 de noviembre de 2026. El cambio de suspensión del collar sigue en revisión. Collar v0.2.0 ([https://github.com/five-smart-farm-creators/ichu-cattle-band-embedded-app/tree/v0.2.0](https://github.com/five-smart-farm-creators/ichu-cattle-band-embedded-app/tree/v0.2.0)) · Panel v0.2.0 ([https://github.com/five-smart-farm-creators/ichu-alert-panel-embedded-app/tree/v0.2.0](https://github.com/five-smart-farm-creators/ichu-alert-panel-embedded-app/tree/v0.2.0)) |
-| Aplicación móvil | Versión `v0.2.0` publicada en GitHub el 25 de noviembre de 2026. El flujo `Test builds` generó un APK de release y un IPA sin firmar configurados contra la API de producción. Queda por acreditar la distribución en Firebase App Distribution y la instalación en dispositivos físicos. Versión v0.2.0 ([https://github.com/five-smart-farm-creators/ichu-mobile-app/tree/v0.2.0](https://github.com/five-smart-farm-creators/ichu-mobile-app/tree/v0.2.0)) · Ejecución de Test builds ([https://github.com/five-smart-farm-creators/ichu-mobile-app/actions/runs/45710023437](https://github.com/five-smart-farm-creators/ichu-mobile-app/actions/runs/45710023437)) |
-| Edge API | La actualización de autenticación se integró en `develop`. La recepción y sincronización de lecturas del abrevadero siguen en revisión. PR #17 ([https://github.com/five-smart-farm-creators/ichu-edge-service/pull/17](https://github.com/five-smart-farm-creators/ichu-edge-service/pull/17)) · PR #18 ([https://github.com/five-smart-farm-creators/ichu-edge-service/pull/18](https://github.com/five-smart-farm-creators/ichu-edge-service/pull/18)) |
-| Controlador del abrevadero | El control local está en la rama `main` y cuenta con simulación. El envío de lecturas al Edge sigue en revisión. Rama principal del firmware ([https://github.com/five-smart-farm-creators/ichu-water-temperature-controller-embedded-app/tree/773937c](https://github.com/five-smart-farm-creators/ichu-water-temperature-controller-embedded-app/tree/773937c)) · PR #3 ([https://github.com/five-smart-farm-creators/ichu-water-temperature-controller-embedded-app/pull/3](https://github.com/five-smart-farm-creators/ichu-water-temperature-controller-embedded-app/pull/3)) |
-| API central y aplicación web | Los despliegues de referencia están documentados en 6.2.2.8. La publicación de los cambios que siguen en revisión queda por acreditar. |
-| Landing Page | La versión `v0.1.3` se integró en `main` y actualiza el enlace principal hacia la aplicación web. PR #23 de la Landing Page ([https://github.com/five-smart-farm-creators/ichu-website/pull/23](https://github.com/five-smart-farm-creators/ichu-website/pull/23)) · Sitio publicado ([https://five-smart-farm-creators.github.io/ichu-website/](https://five-smart-farm-creators.github.io/ichu-website/)) |
+| Firmware del collar y del panel | Versiones `v0.2.0` publicadas en GitHub el 25 de noviembre de 2026. El bajo consumo del collar, su mapa de pines del ESP32 clásico y la LCD paralela del panel se integraron en `develop` el 3 de diciembre de 2026; la versión `v1.0.0` de ambos firmwares queda por publicar. Collar v0.2.0 ([https://github.com/five-smart-farm-creators/ichu-cattle-band-embedded-app/tree/v0.2.0](https://github.com/five-smart-farm-creators/ichu-cattle-band-embedded-app/tree/v0.2.0)) · Panel v0.2.0 ([https://github.com/five-smart-farm-creators/ichu-alert-panel-embedded-app/tree/v0.2.0](https://github.com/five-smart-farm-creators/ichu-alert-panel-embedded-app/tree/v0.2.0)) |
+| Aplicación móvil | Versión `v0.2.0` publicada en GitHub el 25 de noviembre de 2026. Los recordatorios de faenas (PR #30) y la vista de dos paneles en tabletas (PR #29) se integraron en `develop` el 2 de diciembre de 2026; la versión `v1.0.0` queda por publicar. El flujo `Test builds` generó un APK de release y un IPA sin firmar configurados contra la API de producción. Queda por acreditar la distribución en Firebase App Distribution y la instalación en dispositivos físicos. Versión v0.2.0 ([https://github.com/five-smart-farm-creators/ichu-mobile-app/tree/v0.2.0](https://github.com/five-smart-farm-creators/ichu-mobile-app/tree/v0.2.0)) · Ejecución de Test builds ([https://github.com/five-smart-farm-creators/ichu-mobile-app/actions/runs/45710023437](https://github.com/five-smart-farm-creators/ichu-mobile-app/actions/runs/45710023437)) |
+| Edge API | La actualización de autenticación y la recepción y sincronización de lecturas del abrevadero se integraron en `develop`; esta última, el 3 de diciembre de 2026. En la prueba del prototipo físico, el Edge se ejecutó en una laptop y el collar lo alcanzó mediante un túnel ngrok. La versión `v1.0.0` queda por publicar. PR #17 ([https://github.com/five-smart-farm-creators/ichu-edge-service/pull/17](https://github.com/five-smart-farm-creators/ichu-edge-service/pull/17)) · PR #18 ([https://github.com/five-smart-farm-creators/ichu-edge-service/pull/18](https://github.com/five-smart-farm-creators/ichu-edge-service/pull/18)) |
+| Controlador del abrevadero | El control local está en la rama `main` y cuenta con simulación. El envío de lecturas al Edge se integró el 3 de diciembre de 2026. El repositorio aún no tiene versiones publicadas. Rama principal del firmware ([https://github.com/five-smart-farm-creators/ichu-water-temperature-controller-embedded-app/tree/773937c](https://github.com/five-smart-farm-creators/ichu-water-temperature-controller-embedded-app/tree/773937c)) · PR #3 ([https://github.com/five-smart-farm-creators/ichu-water-temperature-controller-embedded-app/pull/3](https://github.com/five-smart-farm-creators/ichu-water-temperature-controller-embedded-app/pull/3)) |
+| API central y aplicación web | Versiones `v1.0.0` publicadas en GitHub el 2 de diciembre de 2026, con la API desplegada en Render y la aplicación web en Firebase Hosting (direcciones en 6.2.2.8). API v1.0.0 ([https://github.com/five-smart-farm-creators/ichu-web-service/releases/tag/v1.0.0](https://github.com/five-smart-farm-creators/ichu-web-service/releases/tag/v1.0.0)) · Web v1.0.0 ([https://github.com/five-smart-farm-creators/ichu-web-app/releases/tag/v1.0.0](https://github.com/five-smart-farm-creators/ichu-web-app/releases/tag/v1.0.0)) |
+| Landing Page | La versión `v0.1.3` se integró en `main` y actualiza el enlace principal hacia la aplicación web. La versión `v1.0.0` se publicó el 2 de diciembre de 2026 ([%sichu-website/releases/tag/v1.0.0](%sichu-website/releases/tag/v1.0.0)). PR #23 de la Landing Page ([https://github.com/five-smart-farm-creators/ichu-website/pull/23](https://github.com/five-smart-farm-creators/ichu-website/pull/23)) · Sitio publicado ([https://five-smart-farm-creators.github.io/ichu-website/](https://five-smart-farm-creators.github.io/ichu-website/)) |
 
 #### 6.2.3.9. Team Collaboration Insights during Sprint
 
@@ -2490,7 +2540,7 @@ Al revisar la Landing Page, Alberto identificó con rapidez qué ofrece ICHU y v
 
 [![Alberto Pérez durante la revisión del historial clínico en la aplicación web](assets/images/validation-interviews/alberto-perez.jpg)](https://tinyurl.com/validation-interviews-ichu)
 
-*Figura 6.41. Alberto Pérez durante la revisión de la aplicación web. El fotograma de 00:17:14 muestra la vista de historial clínico.*
+*Figura 6.48. Alberto Pérez durante la revisión de la aplicación web. El fotograma de 00:17:14 muestra la vista de historial clínico.*
 
 ##### Entrevista a Zahir Sánchez
 
@@ -2502,7 +2552,7 @@ Zahir identificó en la Landing Page el seguimiento individual mediante collares
 
 [![Zahir Sánchez revisa el panel Mi hato en la aplicación web](assets/images/validation-interviews/zahir-sanchez.jpg)](https://tinyurl.com/validation-interviews-ichu)
 
-*Figura 6.42. Zahir Sánchez durante la revisión del panel «Mi hato» después de ingresar a la aplicación. Fotograma de 00:26:42.*
+*Figura 6.49. Zahir Sánchez durante la revisión del panel «Mi hato» después de ingresar a la aplicación. Fotograma de 00:26:42.*
 
 ##### Entrevista a Jorge Chumpitaz
 
@@ -2514,7 +2564,7 @@ Durante la demostración, Jorge valoró el seguimiento de los animales por etapa
 
 [![Jorge Chumpitaz observa la vista Ubicación y cercas durante la demostración](assets/images/validation-interviews/jorge-chumpitaz.jpg)](https://tinyurl.com/validation-interviews-ichu)
 
-*Figura 6.43. Demostración de la vista «Ubicación y cercas» durante la entrevista a Jorge Chumpitaz. Fotograma de 00:32:54.*
+*Figura 6.50. Demostración de la vista «Ubicación y cercas» durante la entrevista a Jorge Chumpitaz. Fotograma de 00:32:54.*
 
 #### Segmento 2. Médicos veterinarios
 
@@ -2528,7 +2578,7 @@ En la demostración se buscó un animal por arete, se abrió su ficha y se mostr
 
 [![Formulario de intervención clínica mostrado durante la entrevista a Mia Acosta](assets/images/validation-interviews/mia-acosta.jpg)](https://tinyurl.com/validation-interviews-ichu)
 
-*Figura 6.44. Formulario de registro de una intervención clínica en la sesión con Mia Acosta. Fotograma de 00:03:55.*
+*Figura 6.51. Formulario de registro de una intervención clínica en la sesión con Mia Acosta. Fotograma de 00:03:55.*
 
 ##### Entrevista a Manuel Merino
 
@@ -2540,7 +2590,7 @@ La demostración recorrió la ficha del animal, el historial clínico y la consu
 
 [![Vista del historial clínico mostrada en la entrevista a Manuel Merino](assets/images/validation-interviews/manuel-merino.jpg)](https://tinyurl.com/validation-interviews-ichu)
 
-*Figura 6.45. Resumen de salud y línea de tiempo del historial clínico en la sesión con Manuel Merino. Fotograma de 00:10:44.*
+*Figura 6.52. Resumen de salud y línea de tiempo del historial clínico en la sesión con Manuel Merino. Fotograma de 00:10:44.*
 
 ### 6.3.3. Evaluaciones según heurísticas
 
@@ -2625,7 +2675,7 @@ Las siguientes tareas no están incluidas en esta versión de la evaluación:
   <img src="assets/images/implementation/mobile-heuristic-01-alert-uuid.png" alt="Vista móvil de una alerta que identifica al animal con un UUID" width="280">
 </p>
 
-<p align="center"><em>Figura 6.46. Vista móvil de alertas que identifica al animal mediante un UUID y no muestra el arete.</em></p>
+<p align="center"><em>Figura 6.53. Vista móvil de alertas que identifica al animal mediante un UUID y no muestra el arete.</em></p>
 
 ##### PROBLEMA #2: La lista no ayuda a priorizar alertas por gravedad
 
@@ -2639,7 +2689,7 @@ Las siguientes tareas no están incluidas en esta versión de la evaluación:
   <img src="assets/images/implementation/mobile-heuristic-02-alert-filters.png" alt="Vista móvil de los filtros de alertas disponibles" width="280">
 </p>
 
-<p align="center"><em>Figura 6.47. La vista expone un filtro por estado, sin un control visible para filtrar por severidad.</em></p>
+<p align="center"><em>Figura 6.54. La vista expone un filtro por estado, sin un control visible para filtrar por severidad.</em></p>
 
 ##### PROBLEMA #3: No hay una ruta de recuperación para registros rechazados o en conflicto
 
@@ -2653,7 +2703,7 @@ Las siguientes tareas no están incluidas en esta versión de la evaluación:
   <img src="assets/images/implementation/mobile-heuristic-03-field-conflict.png" alt="Vista móvil de un registro de campo en conflicto sin acción de resolución" width="280">
 </p>
 
-<p align="center"><em>Figura 6.48. Registro pendiente con conflicto y sin controles para corregirlo o resolverlo en esta vista.</em></p>
+<p align="center"><em>Figura 6.55. Registro pendiente con conflicto y sin controles para corregirlo o resolverlo en esta vista.</em></p>
 
 ##### PROBLEMA #4: La preparación offline requiere precargar animales uno por uno
 
@@ -2667,7 +2717,7 @@ Las siguientes tareas no están incluidas en esta versión de la evaluación:
   <img src="assets/images/implementation/mobile-heuristic-04-field-preload.png" alt="Vista móvil del formulario de campo que solicita un arete exacto" width="280">
 </p>
 
-<p align="center"><em>Figura 6.49. Formulario de campo con búsqueda por arete exacto.</em></p>
+<p align="center"><em>Figura 6.56. Formulario de campo con búsqueda por arete exacto.</em></p>
 
 ##### PROBLEMA #5: Los flujos de acceso dependen de UUID difíciles de reconocer
 
@@ -2681,7 +2731,7 @@ Las siguientes tareas no están incluidas en esta versión de la evaluación:
   <img src="assets/images/implementation/mobile-heuristic-05-access-uuid.png" alt="Vista móvil de la concesión de acceso mediante identificador de cuenta" width="280">
 </p>
 
-<p align="center"><em>Figura 6.50. Formulario de concesión directa que solicita el identificador de cuenta del veterinario.</em></p>
+<p align="center"><em>Figura 6.57. Formulario de concesión directa que solicita el identificador de cuenta del veterinario.</em></p>
 
 ##### PROBLEMA #6: La confirmación de revocación no identifica el acceso afectado
 
@@ -2695,7 +2745,7 @@ Las siguientes tareas no están incluidas en esta versión de la evaluación:
   <img src="assets/images/implementation/mobile-heuristic-06-revoke-confirmation.png" alt="Vista móvil del diálogo de confirmación al revocar un acceso" width="280">
 </p>
 
-<p align="center"><em>Figura 6.51. Diálogo de confirmación presente en la app, pero sin detalles del permiso que se revocará.</em></p>
+<p align="center"><em>Figura 6.58. Diálogo de confirmación presente en la app, pero sin detalles del permiso que se revocará.</em></p>
 
 ## 6.4. Video About-the-Product
 
@@ -2705,7 +2755,7 @@ El recorrido parte de la selección de la unidad productiva y avanza por los gru
 
 [![Fotograma del video About-the-Product en la vista Ubicación y cercas de la aplicación web](assets/images/about-the-product-video.png)](https://tinyurl.com/2yq4d4rg)
 
-*Figura 6.52. Fotograma del video About-the-Product en el minuto 01:18, en la vista Ubicación y cercas de la aplicación web.*
+*Figura 6.59. Fotograma del video About-the-Product en el minuto 01:18, en la vista Ubicación y cercas de la aplicación web.*
 
 | Dato | Valor |
 |---|---|
