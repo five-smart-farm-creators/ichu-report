@@ -2266,6 +2266,10 @@ La tabla reúne los principales commits de desarrollo desde el 15 de noviembre d
 | ichu-mobile-app | `feature/planning-reminders` | [https://github.com/five-smart-farm-creators/ichu-mobile-app/commit/33ab9e5](https://github.com/five-smart-farm-creators/ichu-mobile-app/commit/33ab9e5) | feat(planning): announce each due planning reminder once | — | 2026-12-01 |
 | ichu-cattle-band-embedded-app | `feature/low-power-profile` | [https://github.com/five-smart-farm-creators/ichu-cattle-band-embedded-app/commit/1f9cbda](https://github.com/five-smart-farm-creators/ichu-cattle-band-embedded-app/commit/1f9cbda) | feat(connectivity): sleep after rest and wake on the timer | — | 2026-12-01 |
 | ichu-cattle-band-embedded-app | `feature/low-power-profile` | [https://github.com/five-smart-farm-creators/ichu-cattle-band-embedded-app/commit/cec039d](https://github.com/five-smart-farm-creators/ichu-cattle-band-embedded-app/commit/cec039d) | feat(sensors): wake the collar from deep sleep on motion | — | 2026-12-01 |
+| ichu-cattle-band-embedded-app | `feature/fresh-flash-event-ids` | [https://github.com/five-smart-farm-creators/ichu-cattle-band-embedded-app/commit/ba16d3b](https://github.com/five-smart-farm-creators/ichu-cattle-band-embedded-app/commit/ba16d3b) | fix(clock): start the boot counter at a random value on a fresh flash | — | 2026-11-27 |
+| ichu-cattle-band-embedded-app | `feature/classic-esp32-pins` | [https://github.com/five-smart-farm-creators/ichu-cattle-band-embedded-app/commit/58baf68](https://github.com/five-smart-farm-creators/ichu-cattle-band-embedded-app/commit/58baf68) | feat(config): add the classic esp32 pin map for the physical prototype | — | 2026-11-30 |
+| ichu-alert-panel-embedded-app | `feature/parallel-lcd-panel` | [https://github.com/five-smart-farm-creators/ichu-alert-panel-embedded-app/commit/e3b72ea](https://github.com/five-smart-farm-creators/ichu-alert-panel-embedded-app/commit/e3b72ea) | feat(display): support the parallel lcd of the physical prototype | — | 2026-11-30 |
+| ichu-cattle-band-embedded-app | `feature/low-power-profile` | [https://github.com/five-smart-farm-creators/ichu-cattle-band-embedded-app/commit/50f564d](https://github.com/five-smart-farm-creators/ichu-cattle-band-embedded-app/commit/50f564d) | Merge remote-tracking branch 'origin/develop' into feature/low-power-profile | — | 2026-12-03 |
 
 #### 6.2.3.5. Testing Suite Evidence for Sprint Review
 
@@ -2273,7 +2277,7 @@ La versión `v0.2.0` de la aplicación móvil incluye pruebas de widgets y de un
 
 | Historia | Comprobación | Resultado registrado |
 |---|---|---|
-| TS-02 | Compilación ESP32-S3 y nuevo escenario `tests/collar-power.test.yaml` | En CI, el firmware compiló y el escenario de Wokwi registró la suspensión, el despertar por temporizador y el rechazo de un intervalo fuera de límites. La prueba de extremo a extremo con el Edge no se ejecutó porque el servicio público de túneles `bore.pub` estaba caído desde el 1 de diciembre de 2026. PR #17 del collar ([https://github.com/five-smart-farm-creators/ichu-cattle-band-embedded-app/pull/17](https://github.com/five-smart-farm-creators/ichu-cattle-band-embedded-app/pull/17)) · Ejecución de CI ([https://github.com/five-smart-farm-creators/ichu-cattle-band-embedded-app/actions/runs/46811609058](https://github.com/five-smart-farm-creators/ichu-cattle-band-embedded-app/actions/runs/46811609058)) |
+| TS-02 | Compilación ESP32-S3 y nuevo escenario `tests/collar-power.test.yaml` | En CI, el firmware compiló y el escenario de Wokwi registró la suspensión, el despertar por temporizador y el rechazo de un intervalo fuera de límites. La prueba de extremo a extremo con el Edge no se ejecutó porque el servicio público de túneles `bore.pub` estaba caído desde el 1 de diciembre de 2026. En la ejecución previa a la fusión, el 3 de diciembre, la simulación no corrió porque se agotaron los minutos gratuitos de CI de Wokwi del mes; el firmware sí compiló en local para el ESP32 clásico. PR #17 del collar ([https://github.com/five-smart-farm-creators/ichu-cattle-band-embedded-app/pull/17](https://github.com/five-smart-farm-creators/ichu-cattle-band-embedded-app/pull/17)) · Ejecución de CI ([https://github.com/five-smart-farm-creators/ichu-cattle-band-embedded-app/actions/runs/46811609058](https://github.com/five-smart-farm-creators/ichu-cattle-band-embedded-app/actions/runs/46811609058)) |
 | US-18 | Pruebas unitarias del indicador de posible celo | El PR de la API informa que las unitarias pasaron. Las pruebas de integración y BDD quedaron a cargo de CI. PR #59 de la API ([https://github.com/five-smart-farm-creators/ichu-web-service/pull/59](https://github.com/five-smart-farm-creators/ichu-web-service/pull/59)) |
 | US-27 | Pruebas unitarias de Planning y escenario BDD `ReceivePlanningReminders.feature` | El PR de la API informa 107 pruebas unitarias aprobadas en local. La integración y el escenario BDD quedaron a cargo de CI. PR #58 de la API ([https://github.com/five-smart-farm-creators/ichu-web-service/pull/58](https://github.com/five-smart-farm-creators/ichu-web-service/pull/58)) |
 | TS-13 | Pruebas nativas de regulación y verificación del firmware | El PR informa que las pruebas nativas pasaron en local. El flujo Firmware checks finalizó correctamente. PR #3 del controlador ([https://github.com/five-smart-farm-creators/ichu-water-temperature-controller-embedded-app/pull/3](https://github.com/five-smart-farm-creators/ichu-water-temperature-controller-embedded-app/pull/3)) · Ejecución de CI ([https://github.com/five-smart-farm-creators/ichu-water-temperature-controller-embedded-app/actions/runs/46605975320](https://github.com/five-smart-farm-creators/ichu-water-temperature-controller-embedded-app/actions/runs/46605975320)) |
@@ -2357,6 +2361,60 @@ Resultados de la prueba del collar físico del 3 de diciembre de 2026, con el fi
 | Alimentación | Con el GPS, el MQ-2 y el Wi-Fi activos, el USB de la laptop no bastó: el GPS se reiniciaba y el puerto USB se desconectaba. El collar funcionó con el GPS en 3V3 y el MQ-2 en VIN; para la demostración con todos los sensores, la placa debe alimentarse con un cargador de 2 A o un power bank. |
 
 El perfil de bajo consumo del PR #17 del collar ([https://github.com/five-smart-farm-creators/ichu-cattle-band-embedded-app/pull/17](https://github.com/five-smart-farm-creators/ichu-cattle-band-embedded-app/pull/17)) compiló para la placa física, pero no se cargó en ella. En esa placa, el despertar por movimiento usa `GPIO36`, porque `GPIO7` pertenece a la memoria flash.
+
+##### Entorno de la prueba del collar físico
+
+La prueba usó el mismo Edge API del repositorio `ichu-edge-service`, ejecutado en una laptop con Windows 11 en lugar de un gateway dedicado. Para que el firmware no dependiera de la dirección IP local de la laptop, que cambia con cada red, el Edge se publicó en Internet con un túnel de ngrok. El collar envió sus lecturas a la dirección pública del túnel; ngrok las reenvió al puerto local del Edge, y el sincronizador del Edge las subió a la API central en Render.
+
+```mermaid
+flowchart LR
+  C["Collar físico<br/>ESP32 + sensores"] -- "Wi-Fi 2,4 GHz" --> H["Punto de acceso<br/>de un celular"]
+  H -- "HTTP POST /api/v1/monitoring/telemetry-readings<br/>Authorization: ApiKey" --> N["Túnel ngrok<br/>dominio estático gratuito"]
+  N -- "localhost:5000" --> E["Edge API (Flask)<br/>SQLite en la laptop"]
+  E -- "Sincronizador cada 15 s<br/>clave del gateway" --> A["API central<br/>ichu-web-service en Render"]
+  A --> W["Aplicación web<br/>y aplicación móvil"]
+```
+
+*Figura 6.48. Recorrido de una lectura del collar físico hasta la API central durante la prueba del 3 de diciembre de 2026.*
+
+El script de arranque abre tres ventanas que deben quedar abiertas durante la prueba:
+
+| Ventana | Comando | Función |
+|---|---|---|
+| 1 EDGE | `python app.py` con `HOST=0.0.0.0` y `PORT=5000` | Recibe las lecturas del collar, valida la clave del dispositivo, evalúa las reglas de alerta y guarda cada lectura en SQLite con su estado de sincronización. |
+| 2 SINCRONIZADOR | `flask --app app synchronize` | Cada 15 s envía a la API central hasta 100 registros pendientes con la clave del gateway y marca cada lectura como `synced`; ante una falla de red deja la lectura pendiente y la reintenta, hasta 5 intentos. |
+| 3 NGROK | `ngrok http --url <dominio estático> 5000` | Publica el puerto 5000 de la laptop en un dominio fijo de ngrok, de modo que el firmware compilado no cambia entre sesiones. |
+
+Al terminar de abrir las ventanas, el script consulta `GET /api/v1/status` a través del túnel para confirmar que el Edge responde desde Internet.
+
+**Componentes y herramientas utilizados**
+
+| Elemento | Detalle | Uso en la prueba |
+|---|---|---|
+| Placa del collar | ESP32 DevKit con chip ESP32-D0WD-V3, puente USB-serie CP210x y conector USB-C | Ejecuta el firmware del collar; se alimentó desde el USB de la laptop. |
+| Sonda DS18B20 | Versión sumergible, con resistencia pull-up de 4,7 kΩ entre `DQ` y 3V3 | Temperatura en `GPIO4` (bus OneWire). |
+| GPS NEO-6M | Módulo u-blox con antena cerámica, alimentado desde 3V3 | Tramas NMEA por UART2 (`GPIO16` RX, `GPIO17` TX). |
+| Sensor de pulso | Sensor óptico (PPG) de salida analógica | Pulso en `GPIO34` (ADC1). |
+| MQ-2 | Módulo con salida analógica, alimentado desde VIN (5 V) | Índice relativo de gas en `GPIO35` (ADC1), tras 60 s de calentamiento. |
+| Panel de alertas | LCD 1602A paralela, LEDs verde, amarillo y rojo con resistencias, y buzzer | Prueba de texto en la LCD (Figura 6.47). |
+| Controlador USB | Silicon Labs CP210x, instalado en Windows | Permite programar la placa y leer su monitor serie en `COM5`. |
+| MicroPython 1.29 | Firmware temporal | Escanear los buses I2C y OneWire, la UART del GPS y las entradas analógicas antes de cargar el firmware del collar. |
+| arduino-cli 1.1.1 con el núcleo `esp32:esp32` 3.3.4 | Compilación con `--fqbn esp32:esp32:esp32` | Compilar el firmware del collar con el mapa de pines del ESP32 clásico. |
+| esptool 5.7 | `write-flash 0x0` con la imagen combinada (`merged.bin`) | Cargar el firmware en la placa. |
+| Modest IoT Nano Framework 1.3.0 | Biblioteca del firmware | Planificación de tareas, sensores y conectividad del collar. |
+| Python 3.13 y Flask | Entorno virtual del Edge | Ejecutar el Edge API y su sincronizador. |
+| ngrok 3.39 | Plan gratuito con dominio estático | Exponer el Edge local a Internet. |
+
+**Configuración del firmware.** La red Wi-Fi, la dirección del túnel, el identificador del collar y su clave se escriben en `CollarSecrets.h`, un archivo que Git ignora; el repositorio solo publica una plantilla con valores de ejemplo. El collar toma una lectura cada 10 s y la envía con la cabecera `Authorization: ApiKey`. Si el envío falla, guarda la lectura en LittleFS, con capacidad para 60 lecturas, y la reenvía cuando recupera la conexión.
+
+**Procedimiento seguido**
+
+1. Instalar el controlador CP210x y confirmar que la placa aparece como `COM5`.
+2. Cargar MicroPython y escanear cada sensor por separado para confirmar sus pines.
+3. Cargar el firmware del collar y revisar en el monitor serie la conexión Wi-Fi y el envío de cada lectura.
+4. Comprobar en la ventana del Edge las respuestas `201` y, en la base SQLite, el cambio de las lecturas a `synced` después del ciclo del sincronizador.
+
+**Limitaciones de este entorno.** El tramo entre el collar y el túnel usa HTTP sin cifrar, por lo que la clave del dispositivo viaja en texto plano; un despliegue real requiere HTTPS o una red local del predio. El plan gratuito de ngrok depende de que la laptop y las tres ventanas sigan activas. La dirección del túnel no se publica en este informe porque permite enviar lecturas al Edge.
 
 Video de navegación del Sprint 3: <em>Pendiente: lo registra el equipo.</em>
 
@@ -2544,7 +2602,7 @@ Al revisar la Landing Page, Alberto identificó con rapidez qué ofrece ICHU y v
 
 [![Alberto Pérez durante la revisión del historial clínico en la aplicación web](assets/images/validation-interviews/alberto-perez.jpg)](https://tinyurl.com/validation-interviews-ichu)
 
-*Figura 6.48. Alberto Pérez durante la revisión de la aplicación web. El fotograma de 00:17:14 muestra la vista de historial clínico.*
+*Figura 6.49. Alberto Pérez durante la revisión de la aplicación web. El fotograma de 00:17:14 muestra la vista de historial clínico.*
 
 ##### Entrevista a Zahir Sánchez
 
@@ -2556,7 +2614,7 @@ Zahir identificó en la Landing Page el seguimiento individual mediante collares
 
 [![Zahir Sánchez revisa el panel Mi hato en la aplicación web](assets/images/validation-interviews/zahir-sanchez.jpg)](https://tinyurl.com/validation-interviews-ichu)
 
-*Figura 6.49. Zahir Sánchez durante la revisión del panel «Mi hato» después de ingresar a la aplicación. Fotograma de 00:26:42.*
+*Figura 6.50. Zahir Sánchez durante la revisión del panel «Mi hato» después de ingresar a la aplicación. Fotograma de 00:26:42.*
 
 ##### Entrevista a Jorge Chumpitaz
 
@@ -2568,7 +2626,7 @@ Durante la demostración, Jorge valoró el seguimiento de los animales por etapa
 
 [![Jorge Chumpitaz observa la vista Ubicación y cercas durante la demostración](assets/images/validation-interviews/jorge-chumpitaz.jpg)](https://tinyurl.com/validation-interviews-ichu)
 
-*Figura 6.50. Demostración de la vista «Ubicación y cercas» durante la entrevista a Jorge Chumpitaz. Fotograma de 00:32:54.*
+*Figura 6.51. Demostración de la vista «Ubicación y cercas» durante la entrevista a Jorge Chumpitaz. Fotograma de 00:32:54.*
 
 #### Segmento 2. Médicos veterinarios
 
@@ -2596,7 +2654,7 @@ En su valoración final destacó relacionar el historial con el seguimiento entr
 
 ![Claudia Sifuentes durante la revisión de los periodos de retiro de AR-012 en la aplicación web](assets/images/validation-interviews/claudia-sifuentes.jpg)
 
-*Figura 6.51. Claudia Sifuentes durante la revisión de los periodos de retiro en ICHU. Fotograma de 00:07:30 de la grabación individual video1130779209.mp4.*
+*Figura 6.52. Claudia Sifuentes durante la revisión de los periodos de retiro en ICHU. Fotograma de 00:07:30 de la grabación individual video1130779209.mp4.*
 
 ##### Entrevista a Alex Avila
 
@@ -2622,7 +2680,7 @@ Al cierre, destacó reunir la información de la vaca y sus atenciones, y propus
 
 ![Alex Avila durante la revisión del formulario de periodos de retiro de AR-012](assets/images/validation-interviews/alex-avila.jpg)
 
-*Figura 6.52. Alex Avila durante la revisión del formulario de periodos de retiro y su vínculo con una intervención clínica. Fotograma de 00:04:30 de la grabación individual video2259381573.mp4.*
+*Figura 6.53. Alex Avila durante la revisión del formulario de periodos de retiro y su vínculo con una intervención clínica. Fotograma de 00:04:30 de la grabación individual video2259381573.mp4.*
 
 ##### Entrevista a Franz Toledo
 
@@ -2652,7 +2710,7 @@ En su valoración final, destacó la posibilidad de relacionar el historial con 
 
 ![Franz Toledo y Giorgio Awad durante la revisión de los periodos de retiro en ICHU](assets/images/validation-interviews/franz-toledo.jpg)
 
-*Figura 6.53. Franz Toledo y Giorgio Awad durante la revisión de los periodos de retiro en la aplicación web. Fotograma de 00:05:25 de la grabación individual veterinario3.mp4.*
+*Figura 6.54. Franz Toledo y Giorgio Awad durante la revisión de los periodos de retiro en la aplicación web. Fotograma de 00:05:25 de la grabación individual veterinario3.mp4.*
 
 ### 6.3.3. Evaluaciones según heurísticas
 
@@ -2737,7 +2795,7 @@ Las siguientes tareas no están incluidas en esta versión de la evaluación:
   <img src="assets/images/implementation/mobile-heuristic-01-alert-uuid.png" alt="Vista móvil de una alerta que identifica al animal con un UUID" width="280">
 </p>
 
-*Figura 6.54. Vista móvil de alertas que identifica al animal mediante un UUID y no muestra el arete.*
+*Figura 6.55. Vista móvil de alertas que identifica al animal mediante un UUID y no muestra el arete.*
 
 ##### PROBLEMA #2: La lista no ayuda a priorizar alertas por gravedad
 
@@ -2751,7 +2809,7 @@ Las siguientes tareas no están incluidas en esta versión de la evaluación:
   <img src="assets/images/implementation/mobile-heuristic-02-alert-filters.png" alt="Vista móvil de los filtros de alertas disponibles" width="280">
 </p>
 
-*Figura 6.55. La vista expone un filtro por estado, sin un control visible para filtrar por severidad.*
+*Figura 6.56. La vista expone un filtro por estado, sin un control visible para filtrar por severidad.*
 
 ##### PROBLEMA #3: No hay una ruta de recuperación para registros rechazados o en conflicto
 
@@ -2765,7 +2823,7 @@ Las siguientes tareas no están incluidas en esta versión de la evaluación:
   <img src="assets/images/implementation/mobile-heuristic-03-field-conflict.png" alt="Vista móvil de un registro de campo en conflicto sin acción de resolución" width="280">
 </p>
 
-*Figura 6.56. Registro pendiente con conflicto y sin controles para corregirlo o resolverlo en esta vista.*
+*Figura 6.57. Registro pendiente con conflicto y sin controles para corregirlo o resolverlo en esta vista.*
 
 ##### PROBLEMA #4: La preparación offline requiere precargar animales uno por uno
 
@@ -2779,7 +2837,7 @@ Las siguientes tareas no están incluidas en esta versión de la evaluación:
   <img src="assets/images/implementation/mobile-heuristic-04-field-preload.png" alt="Vista móvil del formulario de campo que solicita un arete exacto" width="280">
 </p>
 
-*Figura 6.57. Formulario de campo con búsqueda por arete exacto.*
+*Figura 6.58. Formulario de campo con búsqueda por arete exacto.*
 
 ##### PROBLEMA #5: Los flujos de acceso dependen de UUID difíciles de reconocer
 
@@ -2793,7 +2851,7 @@ Las siguientes tareas no están incluidas en esta versión de la evaluación:
   <img src="assets/images/implementation/mobile-heuristic-05-access-uuid.png" alt="Vista móvil de la concesión de acceso mediante identificador de cuenta" width="280">
 </p>
 
-*Figura 6.58. Formulario de concesión directa que solicita el identificador de cuenta del veterinario.*
+*Figura 6.59. Formulario de concesión directa que solicita el identificador de cuenta del veterinario.*
 
 ##### PROBLEMA #6: La confirmación de revocación no identifica el acceso afectado
 
@@ -2807,7 +2865,7 @@ Las siguientes tareas no están incluidas en esta versión de la evaluación:
   <img src="assets/images/implementation/mobile-heuristic-06-revoke-confirmation.png" alt="Vista móvil del diálogo de confirmación al revocar un acceso" width="280">
 </p>
 
-*Figura 6.59. Diálogo de confirmación presente en la app, pero sin detalles del permiso que se revocará.*
+*Figura 6.60. Diálogo de confirmación presente en la app, pero sin detalles del permiso que se revocará.*
 
 ## 6.4. Video About-the-Product
 
@@ -2817,7 +2875,7 @@ El recorrido parte de la selección de la unidad productiva y avanza por los gru
 
 [![Fotograma del video About-the-Product en la vista Ubicación y cercas de la aplicación web](assets/images/about-the-product-video.png)](https://tinyurl.com/2yq4d4rg)
 
-*Figura 6.60. Fotograma del video About-the-Product en el minuto 01:18, en la vista Ubicación y cercas de la aplicación web.*
+*Figura 6.61. Fotograma del video About-the-Product en el minuto 01:18, en la vista Ubicación y cercas de la aplicación web.*
 
 | Dato | Valor |
 |---|---|
