@@ -2348,6 +2348,13 @@ Durante el Sprint 3 el equipo armó en protoboard el collar y el panel de alerta
 
 <p align="center"><em>Figura 6.47. Montaje con la LCD 1602A mostrando un texto de prueba (`ICHU LCD TEST`), junto con el MQ-2, el GPS, el sensor de pulso y la sonda DS18B20.</em></p>
 
+<p align="center">
+  <img src="assets/images/iot/physical-prototype/08-collar-and-panel-powered.jpg" alt="Collar y panel de alertas encendidos en dos protoboards, con la LCD del panel iluminada" width="420">
+  <img src="assets/images/iot/physical-prototype/09-panel-lcd-backlight.jpg" alt="Panel de alertas con el ESP32 alimentado por USB, la LCD 1602A iluminada, los tres LEDs y el buzzer" width="315">
+</p>
+
+<p align="center"><em>Figura 6.48. Collar (izquierda) y panel de alertas (derecha) encendidos al mismo tiempo, cada uno con su ESP32 alimentado por USB. Figura 6.49. Panel de alertas con la LCD 1602A iluminada, los LEDs verde, amarillo y rojo y el buzzer.</em></p>
+
 Resultados de la prueba del collar físico del 3 de diciembre de 2026, con el firmware del PR #15 cargado en la placa:
 
 | Elemento | Resultado registrado |
@@ -2375,7 +2382,7 @@ flowchart LR
   A --> W["Aplicación web<br/>y aplicación móvil"]
 ```
 
-*Figura 6.48. Recorrido de una lectura del collar físico hasta la API central durante la prueba del 3 de diciembre de 2026.*
+*Figura 6.50. Recorrido de una lectura del collar físico hasta la API central durante la prueba del 3 de diciembre de 2026.*
 
 El script de arranque abre tres ventanas que deben quedar abiertas durante la prueba:
 
@@ -2607,7 +2614,7 @@ Al revisar la Landing Page, Alberto identificó con rapidez qué ofrece ICHU y v
 
 [![Alberto Pérez durante la revisión del historial clínico en la aplicación web](assets/images/validation-interviews/alberto-perez.jpg)](https://tinyurl.com/validation-interviews-ichu)
 
-*Figura 6.49. Alberto Pérez durante la revisión de la aplicación web. El fotograma de 00:17:14 muestra la vista de historial clínico.*
+*Figura 6.51. Alberto Pérez durante la revisión de la aplicación web. El fotograma de 00:17:14 muestra la vista de historial clínico.*
 
 ##### Entrevista a Zahir Sánchez
 
@@ -2619,7 +2626,7 @@ Zahir identificó en la Landing Page el seguimiento individual mediante collares
 
 [![Zahir Sánchez revisa el panel Mi hato en la aplicación web](assets/images/validation-interviews/zahir-sanchez.jpg)](https://tinyurl.com/validation-interviews-ichu)
 
-*Figura 6.50. Zahir Sánchez durante la revisión del panel «Mi hato» después de ingresar a la aplicación. Fotograma de 00:26:42.*
+*Figura 6.52. Zahir Sánchez durante la revisión del panel «Mi hato» después de ingresar a la aplicación. Fotograma de 00:26:42.*
 
 ##### Entrevista a Jorge Chumpitaz
 
@@ -2631,7 +2638,7 @@ Durante la demostración, Jorge valoró el seguimiento de los animales por etapa
 
 [![Jorge Chumpitaz observa la vista Ubicación y cercas durante la demostración](assets/images/validation-interviews/jorge-chumpitaz.jpg)](https://tinyurl.com/validation-interviews-ichu)
 
-*Figura 6.51. Demostración de la vista «Ubicación y cercas» durante la entrevista a Jorge Chumpitaz. Fotograma de 00:32:54.*
+*Figura 6.53. Demostración de la vista «Ubicación y cercas» durante la entrevista a Jorge Chumpitaz. Fotograma de 00:32:54.*
 
 #### Segmento 2. Médicos veterinarios
 
@@ -2659,7 +2666,7 @@ En su valoración final destacó relacionar el historial con el seguimiento entr
 
 ![Claudia Sifuentes durante la revisión de los periodos de retiro de AR-012 en la aplicación web](assets/images/validation-interviews/claudia-sifuentes.jpg)
 
-*Figura 6.52. Claudia Sifuentes durante la revisión de los periodos de retiro en ICHU. Fotograma de 00:07:30 de la grabación individual video1130779209.mp4.*
+*Figura 6.54. Claudia Sifuentes durante la revisión de los periodos de retiro en ICHU. Fotograma de 00:07:30 de la grabación individual video1130779209.mp4.*
 
 ##### Entrevista a Alex Avila
 
@@ -2685,7 +2692,7 @@ Al cierre, destacó reunir la información de la vaca y sus atenciones, y propus
 
 ![Alex Avila durante la revisión del formulario de periodos de retiro de AR-012](assets/images/validation-interviews/alex-avila.jpg)
 
-*Figura 6.53. Alex Avila durante la revisión del formulario de periodos de retiro y su vínculo con una intervención clínica. Fotograma de 00:04:30 de la grabación individual video2259381573.mp4.*
+*Figura 6.55. Alex Avila durante la revisión del formulario de periodos de retiro y su vínculo con una intervención clínica. Fotograma de 00:04:30 de la grabación individual video2259381573.mp4.*
 
 ##### Entrevista a Franz Toledo
 
@@ -2715,7 +2722,7 @@ Como aspecto más valioso señaló conectar el historial con el seguimiento entr
 
 ![Franz Toledo y Giorgio Awad durante la revisión de los periodos de retiro en ICHU](assets/images/validation-interviews/franz-toledo.jpg)
 
-*Figura 6.54. Franz Toledo y Giorgio Awad durante la revisión de los periodos de retiro en la aplicación web. Fotograma de 00:05:25 de la grabación individual veterinario3.mp4.*
+*Figura 6.56. Franz Toledo y Giorgio Awad durante la revisión de los periodos de retiro en la aplicación web. Fotograma de 00:05:25 de la grabación individual veterinario3.mp4.*
 
 ### 6.3.3. Evaluaciones según heurísticas
 
@@ -2800,7 +2807,7 @@ Las siguientes tareas no están incluidas en esta versión de la evaluación:
   <img src="assets/images/implementation/mobile-heuristic-01-alert-uuid.png" alt="Vista móvil de una alerta que identifica al animal con un UUID" width="280">
 </p>
 
-*Figura 6.55. Vista móvil de alertas que identifica al animal mediante un UUID y no muestra el arete.*
+*Figura 6.57. Vista móvil de alertas que identifica al animal mediante un UUID y no muestra el arete.*
 
 ##### PROBLEMA #2: La lista no ayuda a priorizar alertas por gravedad
 
@@ -2814,7 +2821,7 @@ Las siguientes tareas no están incluidas en esta versión de la evaluación:
   <img src="assets/images/implementation/mobile-heuristic-02-alert-filters.png" alt="Vista móvil de los filtros de alertas disponibles" width="280">
 </p>
 
-*Figura 6.56. La vista expone un filtro por estado, sin un control visible para filtrar por severidad.*
+*Figura 6.58. La vista expone un filtro por estado, sin un control visible para filtrar por severidad.*
 
 ##### PROBLEMA #3: No hay una ruta de recuperación para registros rechazados o en conflicto
 
@@ -2828,7 +2835,7 @@ Las siguientes tareas no están incluidas en esta versión de la evaluación:
   <img src="assets/images/implementation/mobile-heuristic-03-field-conflict.png" alt="Vista móvil de un registro de campo en conflicto sin acción de resolución" width="280">
 </p>
 
-*Figura 6.57. Registro pendiente con conflicto y sin controles para corregirlo o resolverlo en esta vista.*
+*Figura 6.59. Registro pendiente con conflicto y sin controles para corregirlo o resolverlo en esta vista.*
 
 ##### PROBLEMA #4: La preparación offline requiere precargar animales uno por uno
 
@@ -2842,7 +2849,7 @@ Las siguientes tareas no están incluidas en esta versión de la evaluación:
   <img src="assets/images/implementation/mobile-heuristic-04-field-preload.png" alt="Vista móvil del formulario de campo que solicita un arete exacto" width="280">
 </p>
 
-*Figura 6.58. Formulario de campo con búsqueda por arete exacto.*
+*Figura 6.60. Formulario de campo con búsqueda por arete exacto.*
 
 ##### PROBLEMA #5: Los flujos de acceso dependen de UUID difíciles de reconocer
 
@@ -2856,7 +2863,7 @@ Las siguientes tareas no están incluidas en esta versión de la evaluación:
   <img src="assets/images/implementation/mobile-heuristic-05-access-uuid.png" alt="Vista móvil de la concesión de acceso mediante identificador de cuenta" width="280">
 </p>
 
-*Figura 6.59. Formulario de concesión directa que solicita el identificador de cuenta del veterinario.*
+*Figura 6.61. Formulario de concesión directa que solicita el identificador de cuenta del veterinario.*
 
 ##### PROBLEMA #6: La confirmación de revocación no identifica el acceso afectado
 
@@ -2870,7 +2877,7 @@ Las siguientes tareas no están incluidas en esta versión de la evaluación:
   <img src="assets/images/implementation/mobile-heuristic-06-revoke-confirmation.png" alt="Vista móvil del diálogo de confirmación al revocar un acceso" width="280">
 </p>
 
-*Figura 6.60. Diálogo de confirmación presente en la app, pero sin detalles del permiso que se revocará.*
+*Figura 6.62. Diálogo de confirmación presente en la app, pero sin detalles del permiso que se revocará.*
 
 ## 6.4. Video About-the-Product
 
@@ -2880,7 +2887,7 @@ El recorrido parte de la selección de la unidad productiva y avanza por los gru
 
 [![Fotograma del video About-the-Product en la vista Ubicación y cercas de la aplicación web](assets/images/about-the-product-video.png)](https://tinyurl.com/2yq4d4rg)
 
-*Figura 6.61. Fotograma del video About-the-Product en el minuto 01:18, en la vista Ubicación y cercas de la aplicación web.*
+*Figura 6.63. Fotograma del video About-the-Product en el minuto 01:18, en la vista Ubicación y cercas de la aplicación web.*
 
 | Dato | Valor |
 |---|---|
