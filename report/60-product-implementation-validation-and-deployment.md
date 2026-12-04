@@ -2423,7 +2423,7 @@ Al terminar de abrir las ventanas, el script consulta `GET /api/v1/status` a tra
 
 **Limitaciones de este entorno.** El tramo entre el collar y el túnel usa HTTP sin cifrar, por lo que la clave del dispositivo viaja en texto plano; un despliegue real requiere HTTPS o una red local del predio. El plan gratuito de ngrok depende de que la laptop y las tres ventanas sigan activas. La dirección del túnel no se publica en este informe porque permite enviar lecturas al Edge.
 
-Video de navegación del Sprint 3: <em>Pendiente: lo registra el equipo.</em>
+Video de navegación del Sprint 3 en la aplicación móvil Android, de 1 minuto 58 segundos: [https://tinyurl.com/292bp2vb](https://tinyurl.com/292bp2vb). Recorre el inicio de sesión, la cuenta verificada, la elección de la unidad productiva, las asesorías veterinarias, la ficha del animal con la información de su collar, las alertas del fundo, las alertas sincronizadas desde el Edge, los registros de campo sin conexión, los bebederos y el cambio de idioma a inglés. Los correos y la contraseña aparecen difuminados.
 
 #### 6.2.3.7. Services Documentation Evidence for Sprint Review
 
