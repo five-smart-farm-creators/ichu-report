@@ -2130,9 +2130,9 @@ La distribución se deriva de los commits de autoría de cada repositorio desde 
 
 La primera tabla muestra el estado de las 19 historias que el Capítulo III asigna al Sprint 3, con la evidencia que lo respalda. La segunda reúne el trabajo técnico que el equipo incorporó al sprint.
 
-![Sprint 3 en Jira](assets/images/collaboration/jira-sprint-3-board.png)
+![Backlog del Sprint 3 en Jira](assets/images/collaboration/jira-sprint-3-backlog.png)
 
-*Figura 6.40. Tablero del sprint activo ICHU Sprint 3 en Jira, con las historias en curso y terminadas y el avance de sus subtareas.*
+*Figura 6.40. Backlog del sprint ICHU Sprint 3 (15 de noviembre al 6 de diciembre de 2026) en Jira, con 22 actividades. El contador del sprint marca 0 puntos por hacer, 23 en curso y 78 terminados; las historias visibles figuran en Listo.*
 
 URL del Sprint 3 en Jira: [https://tinyurl.com/2pyp64yh](https://tinyurl.com/2pyp64yh)
 
