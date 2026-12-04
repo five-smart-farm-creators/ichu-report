@@ -2423,7 +2423,29 @@ Al terminar de abrir las ventanas, el script consulta `GET /api/v1/status` a tra
 
 **Limitaciones de este entorno.** El tramo entre el collar y el túnel usa HTTP sin cifrar, por lo que la clave del dispositivo viaja en texto plano; un despliegue real requiere HTTPS o una red local del predio. El plan gratuito de ngrok depende de que la laptop y las tres ventanas sigan activas. La dirección del túnel no se publica en este informe porque permite enviar lecturas al Edge.
 
-Video de navegación del Sprint 3 en la aplicación móvil Android, de 1 minuto 58 segundos: [https://tinyurl.com/292bp2vb](https://tinyurl.com/292bp2vb). Recorre el inicio de sesión, la cuenta verificada, la elección de la unidad productiva, las asesorías veterinarias, la ficha del animal con la información de su collar, las alertas del fundo, las alertas sincronizadas desde el Edge, los registros de campo sin conexión, los bebederos y el cambio de idioma a inglés. Los correos y la contraseña aparecen difuminados.
+**Video de navegación del Sprint 3:** aplicación móvil Android, publicado en YouTube con el título «Interfaz movil Ichu-2026» (1 minuto 58 segundos): [https://tinyurl.com/292bp2vb](https://tinyurl.com/292bp2vb).
+
+Resumen del recorrido:
+
+| Tramo | Qué se muestra |
+|---|---|
+| 0:00 a 0:17 | Inicio de sesión y tarjeta de cuenta verificada, con el rol y las unidades productivas autorizadas. |
+| 0:17 a 0:24 | Elección de la unidad productiva Fundo ICHU para la sesión. |
+| 0:25 a 0:39 | Asesorías veterinarias: concesión directa de acceso con alcance y fecha de vencimiento, e historial de asesorías. |
+| 0:40 a 0:52 | Animales y ficha del animal PE-0003, con su etapa productiva, el collar asignado y el historial de etapas. |
+| 0:53 a 1:03 | Alertas del fundo con su severidad, estado de gestión, detalle del evento y la opción de reconocerlas en la nube. |
+| 1:04 a 1:15 | Alertas sincronizadas desde el Edge Gateway, con el valor detectado y el rango de umbral evaluado. |
+| 1:15 a 1:40 | Registro de un evento de campo sin conexión y la sección para sincronizar los registros pendientes. |
+| 1:40 a 1:45 | Bebederos de la unidad productiva. |
+| 1:46 a 1:58 | Cambio de idioma a inglés y cierre de sesión. |
+
+Los correos y la contraseña del inicio de sesión aparecen difuminados en el video.
+
+<p align="center">
+  <a href="https://tinyurl.com/292bp2vb"><img src="assets/images/user-guide/mobile/sprint-3-navigation-video-youtube.jpg" alt="Video «Interfaz movil Ichu-2026» publicado en YouTube, con la pantalla de inicio de sesión de ICHU y los campos difuminados" width="260"></a>
+</p>
+
+<p align="center"><em>Figura 6.51. Video de navegación del Sprint 3 publicado en YouTube, con los campos de inicio de sesión difuminados.</em></p>
 
 #### 6.2.3.7. Services Documentation Evidence for Sprint Review
 
@@ -2614,7 +2636,7 @@ Al revisar la Landing Page, Alberto identificó con rapidez qué ofrece ICHU y v
 
 [![Alberto Pérez durante la revisión del historial clínico en la aplicación web](assets/images/validation-interviews/alberto-perez.jpg)](https://tinyurl.com/validation-interviews-ichu)
 
-*Figura 6.51. Alberto Pérez durante la revisión de la aplicación web. El fotograma de 00:17:14 muestra la vista de historial clínico.*
+*Figura 6.52. Alberto Pérez durante la revisión de la aplicación web. El fotograma de 00:17:14 muestra la vista de historial clínico.*
 
 ##### Entrevista a Zahir Sánchez
 
@@ -2626,7 +2648,7 @@ Zahir identificó en la Landing Page el seguimiento individual mediante collares
 
 [![Zahir Sánchez revisa el panel Mi hato en la aplicación web](assets/images/validation-interviews/zahir-sanchez.jpg)](https://tinyurl.com/validation-interviews-ichu)
 
-*Figura 6.52. Zahir Sánchez durante la revisión del panel «Mi hato» después de ingresar a la aplicación. Fotograma de 00:26:42.*
+*Figura 6.53. Zahir Sánchez durante la revisión del panel «Mi hato» después de ingresar a la aplicación. Fotograma de 00:26:42.*
 
 ##### Entrevista a Jorge Chumpitaz
 
@@ -2638,7 +2660,7 @@ Durante la demostración, Jorge valoró el seguimiento de los animales por etapa
 
 [![Jorge Chumpitaz observa la vista Ubicación y cercas durante la demostración](assets/images/validation-interviews/jorge-chumpitaz.jpg)](https://tinyurl.com/validation-interviews-ichu)
 
-*Figura 6.53. Demostración de la vista «Ubicación y cercas» durante la entrevista a Jorge Chumpitaz. Fotograma de 00:32:54.*
+*Figura 6.54. Demostración de la vista «Ubicación y cercas» durante la entrevista a Jorge Chumpitaz. Fotograma de 00:32:54.*
 
 #### Segmento 2. Médicos veterinarios
 
@@ -2666,7 +2688,7 @@ En su valoración final destacó relacionar el historial con el seguimiento entr
 
 ![Claudia Sifuentes durante la revisión de los periodos de retiro de AR-012 en la aplicación web](assets/images/validation-interviews/claudia-sifuentes.jpg)
 
-*Figura 6.54. Claudia Sifuentes durante la revisión de los periodos de retiro en ICHU. Fotograma de 00:07:30 de la grabación individual video1130779209.mp4.*
+*Figura 6.55. Claudia Sifuentes durante la revisión de los periodos de retiro en ICHU. Fotograma de 00:07:30 de la grabación individual video1130779209.mp4.*
 
 ##### Entrevista a Alex Avila
 
@@ -2692,7 +2714,7 @@ Al cierre, destacó reunir la información de la vaca y sus atenciones, y propus
 
 ![Alex Avila durante la revisión del formulario de periodos de retiro de AR-012](assets/images/validation-interviews/alex-avila.jpg)
 
-*Figura 6.55. Alex Avila durante la revisión del formulario de periodos de retiro y su vínculo con una intervención clínica. Fotograma de 00:04:30 de la grabación individual video2259381573.mp4.*
+*Figura 6.56. Alex Avila durante la revisión del formulario de periodos de retiro y su vínculo con una intervención clínica. Fotograma de 00:04:30 de la grabación individual video2259381573.mp4.*
 
 ##### Entrevista a Franz Toledo
 
@@ -2722,7 +2744,7 @@ Como aspecto más valioso señaló conectar el historial con el seguimiento entr
 
 ![Franz Toledo y Giorgio Awad durante la revisión de los periodos de retiro en ICHU](assets/images/validation-interviews/franz-toledo.jpg)
 
-*Figura 6.56. Franz Toledo y Giorgio Awad durante la revisión de los periodos de retiro en la aplicación web. Fotograma de 00:05:25 de la grabación individual veterinario3.mp4.*
+*Figura 6.57. Franz Toledo y Giorgio Awad durante la revisión de los periodos de retiro en la aplicación web. Fotograma de 00:05:25 de la grabación individual veterinario3.mp4.*
 
 ### 6.3.3. Evaluaciones según heurísticas
 
@@ -2807,7 +2829,7 @@ Las siguientes tareas no están incluidas en esta versión de la evaluación:
   <img src="assets/images/implementation/mobile-heuristic-01-alert-uuid.png" alt="Vista móvil de una alerta que identifica al animal con un UUID" width="280">
 </p>
 
-*Figura 6.57. Vista móvil de alertas que identifica al animal mediante un UUID y no muestra el arete.*
+*Figura 6.58. Vista móvil de alertas que identifica al animal mediante un UUID y no muestra el arete.*
 
 ##### PROBLEMA #2: La lista no ayuda a priorizar alertas por gravedad
 
@@ -2821,7 +2843,7 @@ Las siguientes tareas no están incluidas en esta versión de la evaluación:
   <img src="assets/images/implementation/mobile-heuristic-02-alert-filters.png" alt="Vista móvil de los filtros de alertas disponibles" width="280">
 </p>
 
-*Figura 6.58. La vista expone un filtro por estado, sin un control visible para filtrar por severidad.*
+*Figura 6.59. La vista expone un filtro por estado, sin un control visible para filtrar por severidad.*
 
 ##### PROBLEMA #3: No hay una ruta de recuperación para registros rechazados o en conflicto
 
@@ -2835,7 +2857,7 @@ Las siguientes tareas no están incluidas en esta versión de la evaluación:
   <img src="assets/images/implementation/mobile-heuristic-03-field-conflict.png" alt="Vista móvil de un registro de campo en conflicto sin acción de resolución" width="280">
 </p>
 
-*Figura 6.59. Registro pendiente con conflicto y sin controles para corregirlo o resolverlo en esta vista.*
+*Figura 6.60. Registro pendiente con conflicto y sin controles para corregirlo o resolverlo en esta vista.*
 
 ##### PROBLEMA #4: La preparación offline requiere precargar animales uno por uno
 
@@ -2849,7 +2871,7 @@ Las siguientes tareas no están incluidas en esta versión de la evaluación:
   <img src="assets/images/implementation/mobile-heuristic-04-field-preload.png" alt="Vista móvil del formulario de campo que solicita un arete exacto" width="280">
 </p>
 
-*Figura 6.60. Formulario de campo con búsqueda por arete exacto.*
+*Figura 6.61. Formulario de campo con búsqueda por arete exacto.*
 
 ##### PROBLEMA #5: Los flujos de acceso dependen de UUID difíciles de reconocer
 
@@ -2863,7 +2885,7 @@ Las siguientes tareas no están incluidas en esta versión de la evaluación:
   <img src="assets/images/implementation/mobile-heuristic-05-access-uuid.png" alt="Vista móvil de la concesión de acceso mediante identificador de cuenta" width="280">
 </p>
 
-*Figura 6.61. Formulario de concesión directa que solicita el identificador de cuenta del veterinario.*
+*Figura 6.62. Formulario de concesión directa que solicita el identificador de cuenta del veterinario.*
 
 ##### PROBLEMA #6: La confirmación de revocación no identifica el acceso afectado
 
@@ -2877,7 +2899,7 @@ Las siguientes tareas no están incluidas en esta versión de la evaluación:
   <img src="assets/images/implementation/mobile-heuristic-06-revoke-confirmation.png" alt="Vista móvil del diálogo de confirmación al revocar un acceso" width="280">
 </p>
 
-*Figura 6.62. Diálogo de confirmación presente en la app, pero sin detalles del permiso que se revocará.*
+*Figura 6.63. Diálogo de confirmación presente en la app, pero sin detalles del permiso que se revocará.*
 
 ## 6.4. Video About-the-Product
 
@@ -2887,7 +2909,7 @@ El recorrido parte de la selección de la unidad productiva y avanza por los gru
 
 [![Fotograma del video About-the-Product en la vista Ubicación y cercas de la aplicación web](assets/images/about-the-product-video.png)](https://tinyurl.com/2yq4d4rg)
 
-*Figura 6.63. Fotograma del video About-the-Product en el minuto 01:18, en la vista Ubicación y cercas de la aplicación web.*
+*Figura 6.64. Fotograma del video About-the-Product en el minuto 01:18, en la vista Ubicación y cercas de la aplicación web.*
 
 | Dato | Valor |
 |---|---|
