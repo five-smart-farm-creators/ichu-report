@@ -2504,7 +2504,61 @@ Los 33 commits de autoría contabilizados para el informe pertenecen al PR #57 (
 
 Las filas de Giorgio Awad y Alison Arrieta tienen corte al 3 de diciembre de 2026. Los 8 commits de Giorgio en el informe corresponden a la evidencia del Sprint 3, integrada en el PR #57, y a la tercera entrevista veterinaria del PR #59 ([https://github.com/five-smart-farm-creators/ichu-report/pull/59](https://github.com/five-smart-farm-creators/ichu-report/pull/59)). El commit de Alison en el informe actualiza las entrevistas de validación (PR #58), y sus 55 commits del controlador del abrevadero se registraron entre el 25 y el 27 de noviembre de 2026.
 
-<em>Pendiente: lo registra el equipo.</em> Capturas de GitHub Insights del sprint.
+Capturas de GitHub Insights (Contributors) de cada repositorio, con el periodo del Sprint 3 (15 de noviembre al 6 de diciembre de 2026). GitHub cuenta los commits que llegaron a `main`, sin los commits de merge, y agrupa las semanas desde el 14 de noviembre. En el informe, los commits del Sprint 3 aún están en el PR #57 y no figuran en su gráfica hasta que se fusione con `main`.
+
+<p align="center">
+  <img src="assets/images/collaboration/insights-sprint-3/ichu-report.png" alt="GitHub Insights Contributors del repositorio ichu-report durante el Sprint 3" width="640">
+</p>
+
+<p align="center"><em>Figura 6.52. GitHub Insights del repositorio <code>ichu-report</code> (informe) durante el Sprint 3.</em></p>
+
+<p align="center">
+  <img src="assets/images/collaboration/insights-sprint-3/ichu-website.png" alt="GitHub Insights Contributors del repositorio ichu-website durante el Sprint 3" width="640">
+</p>
+
+<p align="center"><em>Figura 6.53. GitHub Insights del repositorio <code>ichu-website</code> (Landing Page) durante el Sprint 3.</em></p>
+
+<p align="center">
+  <img src="assets/images/collaboration/insights-sprint-3/ichu-web-app.png" alt="GitHub Insights Contributors del repositorio ichu-web-app durante el Sprint 3" width="640">
+</p>
+
+<p align="center"><em>Figura 6.54. GitHub Insights del repositorio <code>ichu-web-app</code> (aplicación web) durante el Sprint 3.</em></p>
+
+<p align="center">
+  <img src="assets/images/collaboration/insights-sprint-3/ichu-web-service.png" alt="GitHub Insights Contributors del repositorio ichu-web-service durante el Sprint 3" width="640">
+</p>
+
+<p align="center"><em>Figura 6.55. GitHub Insights del repositorio <code>ichu-web-service</code> (API central) durante el Sprint 3.</em></p>
+
+<p align="center">
+  <img src="assets/images/collaboration/insights-sprint-3/ichu-mobile-app.png" alt="GitHub Insights Contributors del repositorio ichu-mobile-app durante el Sprint 3" width="640">
+</p>
+
+<p align="center"><em>Figura 6.56. GitHub Insights del repositorio <code>ichu-mobile-app</code> (aplicación móvil) durante el Sprint 3.</em></p>
+
+<p align="center">
+  <img src="assets/images/collaboration/insights-sprint-3/ichu-edge-service.png" alt="GitHub Insights Contributors del repositorio ichu-edge-service durante el Sprint 3" width="640">
+</p>
+
+<p align="center"><em>Figura 6.57. GitHub Insights del repositorio <code>ichu-edge-service</code> (Edge API) durante el Sprint 3.</em></p>
+
+<p align="center">
+  <img src="assets/images/collaboration/insights-sprint-3/ichu-cattle-band-embedded-app.png" alt="GitHub Insights Contributors del repositorio ichu-cattle-band-embedded-app durante el Sprint 3" width="640">
+</p>
+
+<p align="center"><em>Figura 6.58. GitHub Insights del repositorio <code>ichu-cattle-band-embedded-app</code> (firmware del collar) durante el Sprint 3.</em></p>
+
+<p align="center">
+  <img src="assets/images/collaboration/insights-sprint-3/ichu-alert-panel-embedded-app.png" alt="GitHub Insights Contributors del repositorio ichu-alert-panel-embedded-app durante el Sprint 3" width="640">
+</p>
+
+<p align="center"><em>Figura 6.59. GitHub Insights del repositorio <code>ichu-alert-panel-embedded-app</code> (firmware del panel de alertas) durante el Sprint 3.</em></p>
+
+<p align="center">
+  <img src="assets/images/collaboration/insights-sprint-3/ichu-water-temperature-controller-embedded-app.png" alt="GitHub Insights Contributors del repositorio ichu-water-temperature-controller-embedded-app durante el Sprint 3" width="640">
+</p>
+
+<p align="center"><em>Figura 6.60. GitHub Insights del repositorio <code>ichu-water-temperature-controller-embedded-app</code> (firmware del controlador del abrevadero) durante el Sprint 3.</em></p>
 
 ## 6.3. Validation Interviews
 
@@ -2636,7 +2690,7 @@ Al revisar la Landing Page, Alberto identificó con rapidez qué ofrece ICHU y v
 
 [![Alberto Pérez durante la revisión del historial clínico en la aplicación web](assets/images/validation-interviews/alberto-perez.jpg)](https://tinyurl.com/validation-interviews-ichu)
 
-*Figura 6.52. Alberto Pérez durante la revisión de la aplicación web. El fotograma de 00:17:14 muestra la vista de historial clínico.*
+*Figura 6.61. Alberto Pérez durante la revisión de la aplicación web. El fotograma de 00:17:14 muestra la vista de historial clínico.*
 
 ##### Entrevista a Zahir Sánchez
 
@@ -2648,7 +2702,7 @@ Zahir identificó en la Landing Page el seguimiento individual mediante collares
 
 [![Zahir Sánchez revisa el panel Mi hato en la aplicación web](assets/images/validation-interviews/zahir-sanchez.jpg)](https://tinyurl.com/validation-interviews-ichu)
 
-*Figura 6.53. Zahir Sánchez durante la revisión del panel «Mi hato» después de ingresar a la aplicación. Fotograma de 00:26:42.*
+*Figura 6.62. Zahir Sánchez durante la revisión del panel «Mi hato» después de ingresar a la aplicación. Fotograma de 00:26:42.*
 
 ##### Entrevista a Jorge Chumpitaz
 
@@ -2660,7 +2714,7 @@ Durante la demostración, Jorge valoró el seguimiento de los animales por etapa
 
 [![Jorge Chumpitaz observa la vista Ubicación y cercas durante la demostración](assets/images/validation-interviews/jorge-chumpitaz.jpg)](https://tinyurl.com/validation-interviews-ichu)
 
-*Figura 6.54. Demostración de la vista «Ubicación y cercas» durante la entrevista a Jorge Chumpitaz. Fotograma de 00:32:54.*
+*Figura 6.63. Demostración de la vista «Ubicación y cercas» durante la entrevista a Jorge Chumpitaz. Fotograma de 00:32:54.*
 
 #### Segmento 2. Médicos veterinarios
 
@@ -2674,7 +2728,7 @@ Durante la demostración, Jorge valoró el seguimiento de los animales por etapa
 |---|---|---|---|
 | 34 años | Pachacámac, Lima | 0:00 | 00:08:41 |
 
-**Link de entrevista completa:** ___
+**Link de entrevista completa:** video de validación de entrevistas ([https://tinyurl.com/validation-interviews-ichu](https://tinyurl.com/validation-interviews-ichu))
 
 Claudia indicó que lleva seis años ejerciendo y asesora cinco fundos de ganado bovino, donde realiza atenciones clínicas y controles de seguimiento. Utiliza un celular Android y el navegador Chrome. Lleva un cuaderno de campo y organiza los controles de cada fundo en Excel.
 
@@ -2688,7 +2742,7 @@ En su valoración final destacó relacionar el historial con el seguimiento entr
 
 ![Claudia Sifuentes durante la revisión de los periodos de retiro de AR-012 en la aplicación web](assets/images/validation-interviews/claudia-sifuentes.jpg)
 
-*Figura 6.55. Claudia Sifuentes durante la revisión de los periodos de retiro en ICHU. Fotograma de 00:07:30 de la grabación individual video1130779209.mp4.*
+*Figura 6.64. Claudia Sifuentes durante la revisión de los periodos de retiro en ICHU. Fotograma de 00:07:30 de la grabación individual video1130779209.mp4.*
 
 ##### Entrevista a Alex Avila
 
@@ -2700,7 +2754,7 @@ En su valoración final destacó relacionar el historial con el seguimiento entr
 |---|---|---|---|
 | 29 años | Lurín, Lima | 0:00 | 00:08:21 |
 
-**Link de entrevista completa:** ___
+**Link de entrevista completa:** video de validación de entrevistas ([https://tinyurl.com/validation-interviews-ichu](https://tinyurl.com/validation-interviews-ichu))
 
 Alex indicó que lleva seis años ejerciendo y asesora cuatro fundos de ganado bovino lechero, donde realiza atenciones clínicas y controles sanitarios. Utiliza Android y Chrome. Registra las atenciones en un cuaderno y después traslada parte de la información a Excel.
 
@@ -2714,7 +2768,7 @@ Al cierre, destacó reunir la información de la vaca y sus atenciones, y propus
 
 ![Alex Avila durante la revisión del formulario de periodos de retiro de AR-012](assets/images/validation-interviews/alex-avila.jpg)
 
-*Figura 6.56. Alex Avila durante la revisión del formulario de periodos de retiro y su vínculo con una intervención clínica. Fotograma de 00:04:30 de la grabación individual video2259381573.mp4.*
+*Figura 6.65. Alex Avila durante la revisión del formulario de periodos de retiro y su vínculo con una intervención clínica. Fotograma de 00:04:30 de la grabación individual video2259381573.mp4.*
 
 ##### Entrevista a Franz Toledo
 
@@ -2744,7 +2798,7 @@ Como aspecto más valioso señaló conectar el historial con el seguimiento entr
 
 ![Franz Toledo y Giorgio Awad durante la revisión de los periodos de retiro en ICHU](assets/images/validation-interviews/franz-toledo.jpg)
 
-*Figura 6.57. Franz Toledo y Giorgio Awad durante la revisión de los periodos de retiro en la aplicación web. Fotograma de 00:05:25 de la grabación individual veterinario3.mp4.*
+*Figura 6.66. Franz Toledo y Giorgio Awad durante la revisión de los periodos de retiro en la aplicación web. Fotograma de 00:05:25 de la grabación individual veterinario3.mp4.*
 
 ### 6.3.3. Evaluaciones según heurísticas
 
@@ -2829,7 +2883,7 @@ Las siguientes tareas no están incluidas en esta versión de la evaluación:
   <img src="assets/images/implementation/mobile-heuristic-01-alert-uuid.png" alt="Vista móvil de una alerta que identifica al animal con un UUID" width="280">
 </p>
 
-*Figura 6.58. Vista móvil de alertas que identifica al animal mediante un UUID y no muestra el arete.*
+*Figura 6.67. Vista móvil de alertas que identifica al animal mediante un UUID y no muestra el arete.*
 
 ##### PROBLEMA #2: La lista no ayuda a priorizar alertas por gravedad
 
@@ -2843,7 +2897,7 @@ Las siguientes tareas no están incluidas en esta versión de la evaluación:
   <img src="assets/images/implementation/mobile-heuristic-02-alert-filters.png" alt="Vista móvil de los filtros de alertas disponibles" width="280">
 </p>
 
-*Figura 6.59. La vista expone un filtro por estado, sin un control visible para filtrar por severidad.*
+*Figura 6.68. La vista expone un filtro por estado, sin un control visible para filtrar por severidad.*
 
 ##### PROBLEMA #3: No hay una ruta de recuperación para registros rechazados o en conflicto
 
@@ -2857,7 +2911,7 @@ Las siguientes tareas no están incluidas en esta versión de la evaluación:
   <img src="assets/images/implementation/mobile-heuristic-03-field-conflict.png" alt="Vista móvil de un registro de campo en conflicto sin acción de resolución" width="280">
 </p>
 
-*Figura 6.60. Registro pendiente con conflicto y sin controles para corregirlo o resolverlo en esta vista.*
+*Figura 6.69. Registro pendiente con conflicto y sin controles para corregirlo o resolverlo en esta vista.*
 
 ##### PROBLEMA #4: La preparación offline requiere precargar animales uno por uno
 
@@ -2871,7 +2925,7 @@ Las siguientes tareas no están incluidas en esta versión de la evaluación:
   <img src="assets/images/implementation/mobile-heuristic-04-field-preload.png" alt="Vista móvil del formulario de campo que solicita un arete exacto" width="280">
 </p>
 
-*Figura 6.61. Formulario de campo con búsqueda por arete exacto.*
+*Figura 6.70. Formulario de campo con búsqueda por arete exacto.*
 
 ##### PROBLEMA #5: Los flujos de acceso dependen de UUID difíciles de reconocer
 
@@ -2885,7 +2939,7 @@ Las siguientes tareas no están incluidas en esta versión de la evaluación:
   <img src="assets/images/implementation/mobile-heuristic-05-access-uuid.png" alt="Vista móvil de la concesión de acceso mediante identificador de cuenta" width="280">
 </p>
 
-*Figura 6.62. Formulario de concesión directa que solicita el identificador de cuenta del veterinario.*
+*Figura 6.71. Formulario de concesión directa que solicita el identificador de cuenta del veterinario.*
 
 ##### PROBLEMA #6: La confirmación de revocación no identifica el acceso afectado
 
@@ -2899,7 +2953,7 @@ Las siguientes tareas no están incluidas en esta versión de la evaluación:
   <img src="assets/images/implementation/mobile-heuristic-06-revoke-confirmation.png" alt="Vista móvil del diálogo de confirmación al revocar un acceso" width="280">
 </p>
 
-*Figura 6.63. Diálogo de confirmación presente en la app, pero sin detalles del permiso que se revocará.*
+*Figura 6.72. Diálogo de confirmación presente en la app, pero sin detalles del permiso que se revocará.*
 
 ## 6.4. Video About-the-Product
 
@@ -2909,7 +2963,7 @@ El recorrido parte de la selección de la unidad productiva y avanza por los gru
 
 [![Fotograma del video About-the-Product en la vista Ubicación y cercas de la aplicación web](assets/images/about-the-product-video.png)](https://tinyurl.com/2yq4d4rg)
 
-*Figura 6.64. Fotograma del video About-the-Product en el minuto 01:18, en la vista Ubicación y cercas de la aplicación web.*
+*Figura 6.73. Fotograma del video About-the-Product en el minuto 01:18, en la vista Ubicación y cercas de la aplicación web.*
 
 | Dato | Valor |
 |---|---|
