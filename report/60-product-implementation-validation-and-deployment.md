@@ -2357,7 +2357,7 @@ Resultados de la prueba del collar físico del 3 de diciembre de 2026, con el fi
 | GPS NEO-6M | Envió sus tramas NMEA al ESP32 por `GPIO16`. |
 | Sensor de pulso | Entregó lecturas analógicas en `GPIO34`. |
 | DS18B20 | Respondió en `GPIO4` en el primer escaneo. Después de recablear la alimentación del GPS dejó de detectarse; queda pendiente revisar su conexión y la resistencia pull-up de 4,7 kΩ. |
-| LCD del panel | Mostró el texto de prueba de la Figura 6.47. Queda por registrar el panel con su firmware consultando las alertas del Edge. |
+| LCD del panel | Mostró el texto de prueba de la Figura 6.47. |
 | Alimentación | Con el GPS, el MQ-2 y el Wi-Fi activos, el USB de la laptop no bastó: el GPS se reiniciaba y el puerto USB se desconectaba. El collar funcionó con el GPS en 3V3 y el MQ-2 en VIN; para la demostración con todos los sensores, la placa debe alimentarse con un cargador de 2 A o un power bank. |
 
 El perfil de bajo consumo del PR #17 del collar ([https://github.com/five-smart-farm-creators/ichu-cattle-band-embedded-app/pull/17](https://github.com/five-smart-farm-creators/ichu-cattle-band-embedded-app/pull/17)) compiló para la placa física, pero no se cargó en ella. En esa placa, el despertar por movimiento usa `GPIO36`, porque `GPIO7` pertenece a la memoria flash.
@@ -2467,8 +2467,13 @@ Commits de autoría por repositorio desde el 15 de noviembre de 2026, sin contar
 | `ichu-edge-service` | Contreras Leon, Flor de María | 1 |
 | `ichu-mobile-app` | Contreras Leon, Flor de María | 7 |
 | `ichu-report`, commits del PR #57 | Contreras Leon, Flor de María (`FlorDeMa`) | 33 |
+| `ichu-report` | Awad Vargas, Giorgio Marzouk (`GiorgioAwad`) | 8 |
+| `ichu-report` | Arrieta Quispe, Alison Jimena | 1 |
+| `ichu-water-temperature-controller-embedded-app` | Arrieta Quispe, Alison Jimena | 55 |
 
 Los 33 commits de autoría contabilizados para el informe pertenecen al PR #57 ([https://github.com/five-smart-farm-creators/ichu-report/pull/57/commits](https://github.com/five-smart-farm-creators/ichu-report/pull/57/commits)), con corte al 1 de diciembre de 2026.
+
+Las filas de Giorgio Awad y Alison Arrieta tienen corte al 3 de diciembre de 2026. Los 8 commits de Giorgio en el informe corresponden a la evidencia del Sprint 3, integrada en el PR #57, y a la tercera entrevista veterinaria del PR #59 ([https://github.com/five-smart-farm-creators/ichu-report/pull/59](https://github.com/five-smart-farm-creators/ichu-report/pull/59)). El commit de Alison en el informe actualiza las entrevistas de validación (PR #58), y sus 55 commits del controlador del abrevadero se registraron entre el 25 y el 27 de noviembre de 2026.
 
 <em>Pendiente: lo registra el equipo.</em> Capturas de GitHub Insights del sprint.
 
@@ -2694,19 +2699,19 @@ Al cierre, destacó reunir la información de la vaca y sus atenciones, y propus
 |---|---|---|---|
 | 34 años | Pachacámac, Lima | 0:00 | 00:09:00 |
 
-**Link de entrevista completa:** [veterinario3.mp4](https://drive.google.com/file/d/1Q4AVB4aHF9_8aWYkNJe04YUuAh5sn8B5/view)
+**Link de entrevista completa:** veterinario3.mp4 en Google Drive ([https://tinyurl.com/24y7c9ce](https://tinyurl.com/24y7c9ce))
 
-Franz indicó que lleva seis años ejerciendo y que asesora cinco fundos de ganado bovino, donde realiza atenciones clínicas y controles de seguimiento. Usa un celular Android, navega con Chrome y lleva un cuaderno de campo.
+Franz es médico veterinario con seis años de ejercicio. Atiende cinco fundos de ganado bovino, donde realiza atenciones clínicas y controles de seguimiento, y anota su trabajo en un cuaderno de campo. Trabaja con un celular Android y el navegador Chrome.
 
-Al revisar la Landing Page, identificó que ICHU le permitiría consultar el historial de una vaca, revisar lo ocurrido entre visitas y compartir información con el ganadero. Para registrarse, señaló el botón de acceso a la aplicación y la opción «Crear una cuenta».
+En la Landing Page reconoció tres usos para su trabajo: consultar el historial de una vaca, saber qué ocurrió entre una visita y otra, y compartir esa información con el ganadero. Para crear su cuenta, fue al botón de acceso a la aplicación y eligió «Crear una cuenta».
 
-En la aplicación web, buscó el animal del caso de prueba, AR-012, para revisar sus datos de los últimos siete días. Explicó que compararía temperatura, actividad y rumia para detectar cambios simultáneos, y que preguntaría al ganadero por el apetito y otros cambios observados en el fundo. Indicó que revisaría las fechas y la continuidad de las lecturas antes de usar esos datos en la visita.
+Con el caso de prueba AR-012 abierto en la aplicación web, revisó las lecturas de los últimos siete días. Su criterio fue buscar cambios simultáneos en temperatura, actividad y rumia, y complementarlos con lo que el ganadero haya observado en el fundo, como el apetito. Antes de llevar esos datos a una visita, comprobaría sus fechas y que la serie de lecturas no tenga interrupciones.
 
-En el recorrido clínico se registró un tratamiento de prueba con producto y dosis. Luego se abrió la pestaña «Periodos de retiro» en Planificación sanitaria y se revisaron los campos de inicio y fin del retiro de leche. Franz señaló que, para continuar la atención de otro veterinario, necesitaría saber qué producto se aplicó, en qué dosis y hasta cuándo se indicó el retiro. Sugirió añadir una instrucción clara para el próximo control.
+En el recorrido clínico se registró un tratamiento de prueba con producto y dosis, y se abrió la pestaña «Periodos de retiro» de Planificación sanitaria con las fechas de inicio y fin del retiro de leche. Franz explicó que, cuando continúa la atención de otro veterinario, lo primero que necesita es el producto, la dosis y la fecha final del retiro, y pidió que la ficha incluya una instrucción explícita para el siguiente control.
 
-En el bloque sobre Android, identificó el aviso de recepción y el estado «Pendiente» como señales de que la solicitud de asesoría fue enviada. Explicó que, al ver el estado «Concedida», comprobaría qué acciones le permite el ganadero y hasta cuándo. Para verificar la aceptación, volvería a iniciar sesión, seleccionaría el fundo autorizado y consultaría el estado y los permisos en el historial de asesorías. Durante la conversación se mantuvo compartida la aplicación web. Al cierre, en 00:08:47, Franz mostró por cámara la pantalla de cuenta verificada de la aplicación Android.
+Sobre la solicitud de asesoría en Android, tomó el aviso de recepción y el estado «Pendiente» como prueba del envío. Con el estado «Concedida», revisaría qué acciones le habilitó el ganadero y por cuánto tiempo; para confirmarlo, iniciaría sesión otra vez, elegiría el fundo y abriría el historial de asesorías. La pantalla compartida siguió mostrando la aplicación web, y en 00:08:47 Franz mostró a la cámara su cuenta verificada en la aplicación Android.
 
-En su valoración final, destacó la posibilidad de relacionar el historial con el seguimiento entre visitas y sugirió dar mayor visibilidad a la observación más reciente de cada animal. Recomendaría ICHU si los datos se mantienen actualizados y se facilita la gestión del acceso veterinario. Empezaría con una prueba en uno de los fundos que asesora y autorizó el uso de su opinión en el video del producto.
+Como aspecto más valioso señaló conectar el historial con el seguimiento entre visitas; como mejora, pidió destacar la última observación registrada de cada animal. Recomendaría ICHU siempre que los datos estén al día y el acceso veterinario sea sencillo de gestionar, y su primer paso sería probarlo en uno de sus fundos. Autorizó el uso de su opinión en el video del producto.
 
 ![Franz Toledo y Giorgio Awad durante la revisión de los periodos de retiro en ICHU](assets/images/validation-interviews/franz-toledo.jpg)
 
