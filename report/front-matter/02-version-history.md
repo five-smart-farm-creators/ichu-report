@@ -100,5 +100,20 @@ Esta sección resume las modificaciones relevantes realizadas al informe durante
 | 0.20.27 | 2026-11-15 | Avalos Cordova, Diego Andres | Actualicé la distribución transversal de Jira a 21 tareas simuladas, retirando la tarea del abrevadero. |
 | 0.20.28 | 2026-11-15 | Avalos Cordova, Diego Andres | Alineé las referencias de fuentes y dispositivos de los Anexos G y J con el alcance vigente. |
 | 0.20.29 | 2026-11-15 | Avalos Cordova, Diego Andres | Actualicé el índice para retirar las referencias de secciones fuera del alcance vigente. |
+| 1.0.0 | 2026-11-15 | Avalos Cordova, Diego Andres | Publicación de la entrega AV2 (release `v1.0.0`), con la auditoría del Capítulo VI del Sprint 2 y el segundo reporte de avance (PR #53 a #56). |
+| 1.0.0 | 2026-11-15 | Arrieta Quispe, Alison Jimena | Incorporación de las evidencias de documentación de servicios del Sprint 2 (PR #48). |
+| 1.0.0 | 2026-11-15 | Sanchez Arenas, Manuel Angel | Incorporación de las evidencias de ejecución y documentación del Sprint 2 y de la evaluación heurística (PR #49). |
+| 1.0.0 | 2026-11-15 | Contreras Leon, Flor de María | Incorporación de las evidencias de implementación IoT y de la demostración con la API desplegada (PR #50 a #52). |
+| 1.1.0 | 2026-11-25 | Contreras Leon, Flor de María | Alineación de los capítulos I a VI con la solución construida: sensores de pulso y metano, panel de alertas, pagos con Stripe, historias técnicas con rol Developer, supuestos e hipótesis uno a uno, Ubiquitous Language en inglés y bibliografía en APA 7. |
+| 1.1.0 | 2026-11-25 | Contreras Leon, Flor de María | Regeneración del modelo C4, los diagramas de clases y de base de datos desde el código, y de la sección 4.2 por bounded context. |
+| 1.1.0 | 2026-11-25 | Contreras Leon, Flor de María | Incorporación del diseño de la aplicación móvil (wireframes, wireflows, mockups y user flows), del código Gherkin, de las tablas de commits con rama y cuerpo, del Sprint 3 y de las conclusiones finales. |
+| 1.2.0 | 2026-11-29 | Contreras Leon, Flor de María | Incorporación de las guías de usuario paso a paso de la aplicación web y de la aplicación móvil, reescritura de los objetivos de sprint desde la vista del Product Owner y enlaces visibles y acortados en todo el informe. |
+| 1.3.0 | 2026-12-01 | Contreras Leon, Flor de María | Reincorporación del controlador del abrevadero al alcance, con su descripción en el Anexo J y sus commits en la evidencia del Sprint 3; líderes y colaboradores del sprint según el historial de commits. |
+| 1.3.0 | 2026-12-01 | Awad Vargas, Giorgio Marzouk | Conciliación del Sprint Planning y del backlog del Sprint 3, con los commits de desarrollo, los endpoints de servicios, las pruebas, el estado del despliegue y la evidencia de colaboración TB2. |
+| 1.4.0 | 2026-12-02 | Contreras Leon, Flor de María | Incorporación de los tableros de Jira y del desglose de tareas de cada sprint, el acta del Sprint Planning 3 y la retrospectiva, y los videos About-the-Team y About-the-Product con su resumen. |
+| 1.5.0 | 2026-12-03 | Arrieta Quispe, Alison Jimena | Actualización de los registros de las entrevistas de validación (PR #58). |
+| 1.5.0 | 2026-12-03 | Awad Vargas, Giorgio Marzouk | Incorporación de la tercera entrevista de validación a un médico veterinario (PR #59). |
+| 1.5.0 | 2026-12-03 | Contreras Leon, Flor de María | Incorporación del Student Outcome TB2 de cada integrante, de la evidencia del prototipo físico del collar y de su entorno de prueba, y del conteo de commits del equipo. |
+| 1.6.0 | 2026-12-04 | Contreras Leon, Flor de María | Actualización del backlog del Sprint 3 en Jira, crédito del cableado físico a Diego Avalos, fotos del prototipo encendido, video de navegación del Sprint 3 con su resumen y capturas de GitHub Insights de cada repositorio. |
 
 <div style="break-after: page; page-break-after: always;"></div>

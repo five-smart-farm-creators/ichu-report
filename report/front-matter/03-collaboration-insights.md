@@ -92,7 +92,7 @@ El resumen anterior corresponde al corte de TB1: el Capítulo V documentó el di
 | PR #7: correcciones generales ([https://tinyurl.com/29xuo2km](https://tinyurl.com/29xuo2km)) | Lean UX, investigación, requisitos y referencias. |
 | PR #8: Big Picture EventStorming ([https://tinyurl.com/2yvnp8lu](https://tinyurl.com/2yvnp8lu)) | Modelo As-Is y capturas de FigJam. |
 
-Las capturas de commits de la sección AV1 se conservan como evidencia histórica de esa entrega. Para TB1, las filas de contribución en Student Outcome ([https://tinyurl.com/2ycsp3br](https://tinyurl.com/2ycsp3br)) y el Registro de Versiones ([https://tinyurl.com/2aohjlzu](https://tinyurl.com/2aohjlzu)) enlazan los aportes con sus commits y Pull Requests.
+Las capturas de commits de la sección AV1 se conservan como evidencia histórica de esa entrega. Para TB1, las filas de contribución en Student Outcome ([https://tinyurl.com/2dnts5eb](https://tinyurl.com/2dnts5eb)) y el Registro de Versiones ([https://tinyurl.com/2aohjlzu](https://tinyurl.com/2aohjlzu)) enlazan los aportes con sus commits y Pull Requests.
 
 ### Corrección de requisitos a partir de la revisión del profesor
 
@@ -141,5 +141,21 @@ La reunión de planificación se realizó de forma virtual el 4 de noviembre de 
 | Website | Giorgio Awad | Alison Arrieta y Manuel Sanchez |
 
 La revisión del alcance mantuvo las 30 historias del Sprint 2 y organizó el backlog completo en 72 historias y 334 SP. El trabajo conjunto permitió relacionar las necesidades de los usuarios con los requisitos, el diseño técnico y la planificación. La distribución por entregable ayudó a definir quién coordina cada área y con quién colabora para mantener alineados los avances del producto y del informe.
+
+## TB2
+
+### Organización del trabajo
+
+Para la entrega final, las correcciones del informe se organizaron por capítulo en la rama `feature/tb2-report-corrections`. El PR #57 ([https://github.com/five-smart-farm-creators/ichu-report/pull/57](https://github.com/five-smart-farm-creators/ichu-report/pull/57)) estaba abierto con destino a `develop` al 1 de diciembre de 2026. Los cambios incluyen diagramas de componentes, de clases y de base de datos generados desde el código de `ichu-web-service`.
+
+### Actividad registrada en el repositorio del informe
+
+| Integrante | Commits de autoría del PR #57 | Aporte |
+|---|---:|---|
+| Contreras Leon, Flor de María (`FlorDeMa`) | 64 | Alineación de los capítulos I a VI, regeneración de diagramas, diseño móvil, Sprint 3, conclusiones, registro de versiones, guías de uso y documentación del abrevadero. |
+
+El recuento usa los commits del PR #57 ([https://github.com/five-smart-farm-creators/ichu-report/pull/57/commits](https://github.com/five-smart-farm-creators/ichu-report/pull/57/commits)) hasta el 4 de diciembre de 2026 y excluye los commits de fusión. La sección registra la actividad atribuible a esa rama.
+
+Gráfico de colaboradores del repositorio ([https://github.com/five-smart-farm-creators/ichu-report/graphs/contributors](https://github.com/five-smart-farm-creators/ichu-report/graphs/contributors))
 
 <div style="break-after: page; page-break-after: always;"></div>

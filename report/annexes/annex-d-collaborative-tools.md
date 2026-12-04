@@ -11,3 +11,5 @@ Abrir tablero de diseño en Miro ([https://tinyurl.com/24of7apm](https://tinyurl
 **UXPressia**<br>
 User Personas, User Journey Maps, Empathy Maps, As-Is e Impact Mapping.<br>
 Abrir artefactos de experiencia en UXPressia ([https://uxpressia.com/w/v8FzI/t/AIZ5N](https://uxpressia.com/w/v8FzI/t/AIZ5N))
+
+<div style="break-after: page; page-break-after: always;"></div>

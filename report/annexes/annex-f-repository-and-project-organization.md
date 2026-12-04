@@ -5,8 +5,8 @@ Fuente versionada del Project Report y sus artefactos.<br>
 [https://tinyurl.com/2dhmo9ou](https://tinyurl.com/2dhmo9ou)
 
 **Organización**<br>
-Organización pública de GitHub de SmartFarm-8733.<br>
-[https://github.com/SmartFarm-8733](https://github.com/SmartFarm-8733)
+Organización pública de GitHub de SmartFarm (antes SmartFarm-8733).<br>
+[https://github.com/five-smart-farm-creators](https://github.com/five-smart-farm-creators)
 
 **Registro de versiones**<br>
 [https://tinyurl.com/232jde4k](https://tinyurl.com/232jde4k)
@@ -28,3 +28,5 @@ Versión utilizada para la rama de auditoría, con los Capítulos V y VI integra
 **Convenciones de contribución**<br>
 Flujo de ramas, commits, revisión y organización de archivos.<br>
 CONTRIBUTING.md ([https://tinyurl.com/2yusurh6](https://tinyurl.com/2yusurh6))
+
+<div style="break-after: page; page-break-after: always;"></div>
